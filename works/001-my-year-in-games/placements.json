@@ -1,0 +1,11 @@
+{
+  "00-poster.png": {"x": 64.8, "y": 61.7, "width": 20, "angle": 13, "ink": "light", "opacity": 0.79},
+  "01-claude-code.png": {"x": 53.2, "y": 44.9, "width": 19, "angle": -12, "ink": "dark", "opacity": 0.74},
+  "02-codex-direction.png": {"x": 54.6, "y": 46.45, "width": 20, "angle": -11, "ink": "dark", "opacity": 0.74},
+  "03-dots.png": {"x": 54.4, "y": 46.05, "width": 19, "angle": -10, "ink": "dark", "opacity": 0.74},
+  "04-gemini.png": {"x": 50.8, "y": 45.1, "width": 20, "angle": -12, "ink": "light", "opacity": 0.79},
+  "05-chatgpt-images.png": {"x": 58.2, "y": 45.85, "width": 19, "angle": -9, "ink": "light", "opacity": 0.78},
+  "06-codex-music.png": {"x": 34.95, "y": 67.2, "width": 19, "angle": -11, "ink": "dark", "opacity": 0.74},
+  "07-deepseek.png": {"x": 37.1, "y": 54.6, "width": 19, "angle": -11, "ink": "light", "opacity": 0.8},
+  "08-skydive.png": {"x": 55.1, "y": 46.3, "width": 19, "angle": -11, "ink": "dark", "opacity": 0.74}
+}

@@ -1,0 +1,7 @@
+{
+  "name": "manga-watermark",
+  "private": true,
+  "dependencies": {
+    "sharp": "0.35.5"
+  }
+}
