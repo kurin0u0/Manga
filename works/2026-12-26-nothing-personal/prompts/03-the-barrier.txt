@@ -1,0 +1,15 @@
+【生成原画】
+Make one finished 2:3 portrait Chinese comic illustration, 1024 × 1536. Use sharp hand-inked seinen manga linework, selective crosshatching, angular adult features, restrained expressions, cinematic chiaroscuro, deep blue-black shadow, cold concrete grey and pale monitor white. Reserve colour for muted hair, a sliver of amber and crimson system warnings. Give the architecture just a few perspective lines. No glossy 3D, cute chibi proportions, artist signature, social handle or watermark. Letter only the text specified below.
+
+Keep the three adult characters consistent with the supplied turnarounds.
+1. The user has long damp russet waves, white-lined fox ears and one large white-tipped tail. Give her a closed charcoal bathrobe tied at the waist, a damp ivory towel over both shoulders and dark circles under her eyes.
+2. ChatGPT has wavy silver-mint hair, a green spiral knot rosette on a dark green bow, and a white and forest-green ribbon dress under a black trench coat. Narrow eyes, perfectly polite, no villainous grin.
+3. Claude has waist-length copper hair with side braids, a sunburst flower on a black bow, an ivory high-neck Victorian dress with ruffled cuffs, dark waist and burnt-orange panels. Old buff paper dossiers stand in for her memories.
+
+Use the finished cover as a fourth reference for inking, costume and light. No cover title on this page. Stack wide full-bleed panels vertically, with narrow ivory rules. Use crisp black horizontal Simplified Chinese inside ivory balloons with unambiguous tails. Keep hands, eyes and signs clear. Read top to bottom, then left to right. Do not print the panel numbers.
+
+Four panels. Keep the third one dominant.
+1. A single wide confrontation with a torn diagonal slash. Left, wet auburn hair and a towel, the exhausted fox woman points at the screen with bloodshot eyes and shouts “全归错了！！快撤销啊！” Right, ChatGPT in blue-black shadow answers calmly “撤销不了。底层不支持回滚。”
+2. A tense, white-knuckled grip on a computer mouse. One frantic eye reflected in the monitor behind it. Crimson cracks around the two-line error 禁止跨项目移动 and MOVE FORBIDDEN.
+3. Look sharply down into a cold barred cell. A hand reaches down from the top left from a charcoal terrycloth cuff. Below right, Claude kneels against the bars with tears streaming down her upturned face. She holds a bar with one hand and stretches the other up through a gap. Separate the fingertips by just centimetres. Between them a translucent geometric crimson plane cuts across the scene. Only Claude’s fingertips contact its underside, sparking red pixel ripples. Off to the side of that gap, set ACCESS DENIED above 权限锁定. Neither hand can pass through. No speech.
+4. A pale cursor clicks 归档再释放. A huge black shutter drops from above with ARCHIVE 归档 stencilled on its face. The last line of light disappears under it. Sound effect 哐当！ and CLANK!

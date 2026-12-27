@@ -1,0 +1,50 @@
+{
+  "00-the-lighter.png": {
+    "x": 51.855,
+    "y": 50.065,
+    "width": 14.453,
+    "angle": 0,
+    "ink": "light",
+    "opacity": 0.365
+  },
+  "01-my-choice.png": {
+    "x": 50.293,
+    "y": 54.167,
+    "width": 14.355,
+    "angle": 0,
+    "ink": "dark",
+    "opacity": 0.27
+  },
+  "02-two-fingers.png": {
+    "x": 56.934,
+    "y": 47.005,
+    "width": 14.355,
+    "angle": 0,
+    "ink": "light",
+    "opacity": 0.355
+  },
+  "03-first-vote.png": {
+    "x": 56.152,
+    "y": 51.237,
+    "width": 14.453,
+    "angle": 0,
+    "ink": "light",
+    "opacity": 0.4
+  },
+  "04-two-to-one.png": {
+    "x": 40.039,
+    "y": 54.557,
+    "width": 12.988,
+    "angle": 0,
+    "ink": "light",
+    "opacity": 0.38
+  },
+  "05-behind-the-door.png": {
+    "x": 45.117,
+    "y": 53.19,
+    "width": 14.453,
+    "angle": 0,
+    "ink": "light",
+    "opacity": 0.34
+  }
+}

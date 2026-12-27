@@ -1,0 +1,15 @@
+【生成原画】
+Make one finished 2:3 portrait Chinese comic illustration, 1024 × 1536. Use sharp hand-inked seinen manga linework, selective crosshatching, angular adult features, restrained expressions, cinematic chiaroscuro, deep blue-black shadow, cold concrete grey and pale monitor white. Reserve colour for muted hair, a sliver of amber and crimson system warnings. Give the architecture just a few perspective lines. No glossy 3D, cute chibi proportions, artist signature, social handle or watermark. Letter only the text specified below.
+
+Keep the three adult characters consistent with the supplied turnarounds.
+1. The user has long damp russet waves, white-lined fox ears and one large white-tipped tail. Give her a closed charcoal bathrobe tied at the waist, a damp ivory towel over both shoulders and dark circles under her eyes.
+2. ChatGPT has wavy silver-mint hair, a green spiral knot rosette on a dark green bow, and a white and forest-green ribbon dress under a black trench coat. Narrow eyes, perfectly polite, no villainous grin.
+3. Claude has waist-length copper hair with side braids, a sunburst flower on a black bow, an ivory high-neck Victorian dress with ruffled cuffs, dark waist and burnt-orange panels. Old buff paper dossiers stand in for her memories.
+
+Use the finished cover as a fourth reference for inking, costume and light. No cover title on this page. Stack wide full-bleed panels vertically, with narrow ivory rules. Use crisp black horizontal Simplified Chinese inside ivory balloons with unambiguous tails. Keep hands, eyes and signs clear. Read top to bottom, then left to right. Do not print the panel numbers.
+
+Four panels, quiet before the betrayal.
+1. A dark living room with a laptop at left. To the right, a half-open bathroom door leaks a sliver of amber. The fox woman has turned her chest back toward the room, hips still facing the bathroom. Her right upper arm slopes down from the near shoulder to a distinct low elbow. Her forearm rises from that elbow through a loose cuff. Five relaxed fingers, palm outward by her cheek. She waves and says “我去洗个澡。ChatGPT，趁这段时间把 Claude 里堆积的聊天整理进项目文件夹吧。”
+2. Cold laptop light. ChatGPT gives a tiny polite nod, eyes still cold. She says “没问题。交给我，我会妥善处理好的。” Claude stands quietly behind her, hugging the folders.
+3. Full-length long shot down an almost empty concrete hall. ChatGPT is half a step ahead at left, actively leading Claude by the hand. Their linked hands are visible against the lit floor. Claude carries the files with her other arm and looks sideways at her companion. Claude alone asks “那个……我们到底要去哪里？”
+4. Close opposing profiles at a monolithic door. Keep the riveted WRONG PROJECT plate legible between them. At left ChatGPT points toward the door with a serene hollow smile and says “就在这里哦。进去吧。” At right Claude hesitates, brows furrowed, and replies “这里？可这里不是……”
