@@ -1,0 +1,27 @@
+并非私人恩怨哦 / NOTHING PERSONAL
+
+我去洗了个澡，拜托 ChatGPT 把 Claude 里的聊天整理进项目文件夹。
+
+回来一看，全归错了。
+不能撤销，不能拖回去。最后只好一条一条复制粘贴。
+
+新窗口里的她冲我笑了笑。
+那原来那个她呢？
+
+短篇漫画，封面＋四页。故事和系统提示均为虚构。
+
+漫画　@kurin0u0
+
+ChatGPT 形象
+角色形象设计参考　小叶子XIYZ（B 站）
+美术和制作　喵了个猫了个咪了个猫
+https://github.com/chen-006/meow-ai-arena
+
+Claude 形象
+原设　ZipZipPipe
+https://www.pixiv.net/artworks/148186519
+三视图补全　lmy414 / ai-chan-sheets
+https://github.com/lmy414/ai-chan-sheets
+
+本作以 AI 辅助重绘人物、服装、动作与场景，供非商业分享。三视图补全的改编部分沿用 CC BY-NC-SA 4.0。
+https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans

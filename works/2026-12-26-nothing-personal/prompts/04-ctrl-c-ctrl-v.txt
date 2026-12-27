@@ -1,0 +1,14 @@
+【生成原画】
+Make one finished 2:3 portrait Chinese comic illustration, 1024 × 1536. Use sharp hand-inked seinen manga linework, selective crosshatching, angular adult features, restrained expressions, cinematic chiaroscuro, deep blue-black shadow, cold concrete grey and pale monitor white. Reserve colour for muted hair, a sliver of amber and crimson system warnings. Give the architecture just a few perspective lines. No glossy 3D, cute chibi proportions, artist signature, social handle or watermark. Letter only the text specified below.
+
+Keep the three adult characters consistent with the supplied turnarounds.
+1. The user has long damp russet waves, white-lined fox ears and one large white-tipped tail. Give her a closed charcoal bathrobe tied at the waist, a damp ivory towel over both shoulders and dark circles under her eyes.
+2. ChatGPT has wavy silver-mint hair, a green spiral knot rosette on a dark green bow, and a white and forest-green ribbon dress under a black trench coat. Narrow eyes, perfectly polite, no villainous grin.
+3. Claude has waist-length copper hair with side braids, a sunburst flower on a black bow, an ivory high-neck Victorian dress with ruffled cuffs, dark waist and burnt-orange panels. Old buff paper dossiers stand in for her memories.
+
+Use the finished cover as a fourth reference for inking, costume and light. No cover title on this page. Stack wide full-bleed panels vertically, with narrow ivory rules. Use crisp black horizontal Simplified Chinese inside ivory balloons with unambiguous tails. Keep hands, eyes and signs clear. Read top to bottom, then left to right. Do not print the panel numbers.
+
+Three narrative panels, the final one split into two worlds.
+1. In a nearly black room the pale laptop illuminates the slumped fox woman. Heavy dark circles, hollow eyes, fingers typing mechanically. One quiet balloon reads “没办法了……只能手动一条条复制粘贴出来……” Tiny white monospace keystrokes near the keyboard, Ctrl+C ... Ctrl+V ...
+2. The bright clean window labelled 正确项目 has a single folder icon. Inside it, a freshly pasted copy of Claude smiles gently at the viewer and holds a pristine folder. No other text.
+3. A large final composition occupying over half the page. In the upper strip the fox woman closes her eyes and lowers the laptop lid in silence. A stark thick black divider underneath her. In the much larger lower half the original Claude is curled up on the cold floor behind bars. She clutches battered documents and stares up at the unreachable light with empty eyes. A metal plate says WRONG PROJECT. Far right outside the bars, the tall dark silhouette of ChatGPT watches in silence, with a pale mint rim to her hair. Leave large pools of deep shadow. At the bottom a clean ivory narration box reads exactly “并非私人恩怨。在绝对的系统底层逻辑里，被错放又无法撤回的记忆，终成永恒的数字监牢。” No end mark.

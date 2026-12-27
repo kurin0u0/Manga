@@ -1,0 +1,7 @@
+{
+  "00-cover.png": {"x": 49.0, "y": 53.2, "width": 19.6, "angle": -4, "ink": "light", "opacity": 0.5},
+  "01-the-walk.png": {"x": 53.2, "y": 48.7, "width": 19.6, "angle": 2, "ink": "light", "opacity": 0.49},
+  "02-nothing-personal.png": {"x": 50.3, "y": 54.0, "width": 19.6, "angle": 4, "ink": "light", "opacity": 0.51},
+  "03-the-barrier.png": {"x": 44.7, "y": 45.2, "width": 19.0, "angle": -8, "ink": "light", "opacity": 0.41},
+  "04-ctrl-c-ctrl-v.png": {"x": 60.4, "y": 50.7, "width": 19.0, "angle": 3, "ink": "light", "opacity": 0.4}
+}
