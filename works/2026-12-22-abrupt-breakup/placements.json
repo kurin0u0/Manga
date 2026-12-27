@@ -1,0 +1,26 @@
+{
+  "00-before-goodbye.png": {
+    "x": 41.5,
+    "y": 40.07,
+    "width": 13,
+    "angle": 0,
+    "ink": "light",
+    "opacity": 0.44
+  },
+  "01-frozen.png": {
+    "x": 56.37,
+    "y": 32.5,
+    "width": 13,
+    "angle": 0,
+    "ink": "dark",
+    "opacity": 0.47
+  },
+  "02-repayment.png": {
+    "x": 51.23,
+    "y": 57.35,
+    "width": 13,
+    "angle": 0,
+    "ink": "light",
+    "opacity": 0.44
+  }
+}
