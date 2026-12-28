@@ -28,7 +28,7 @@
 
 ## 服装和发型
 
-[两位女生的设定及双人立绘提示词](CHARACTERS.md)记录穿法、灰阶与换装。左边按仓库的[三人冬服合照](../../../references/fox-trio/artwork/uniform-winter.png)核对，右边按普通蓝白运动服处理。只参照服装。人物与配角全部重新设计。
+第一回按[两位新生的冬服立绘](../../../references/education-is-fair/artwork/uniform-winter.png)核对脸型、背包和衣褶。灰阶与换装见[人物设定](CHARACTERS.md)。[夏服](../../../references/education-is-fair/artwork/uniform-summer.png)留作换季参考。立绘上的季节标题和脚下地名留在设定图里。
 
 第 04 页让校服领带先入画。她一边刷牙一边扎发，出门前先应妈妈一句，再把吐司叼在嘴里。第一口早餐放在玄关。车门关上时只剩领边一粒面包屑。
 

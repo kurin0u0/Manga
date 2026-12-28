@@ -25,7 +25,7 @@
 
 ## 两位女生的造型
 
-校服参考取自本仓库自有角色资料中的[冬服合照](../../../references/fox-trio/artwork/uniform-winter.png)、[对应提示词](../../../references/fox-trio/prompts/uniform-winter.txt)和[来源记录](../../../references/fox-trio/SOURCES.md)。作者指定沿用合照中的冬季校服。两位女生均独立设计，未套用合照角色的相貌。合照只供核对衣服，本稿没有复制或修改图像。
+北京女生的校服沿用本仓库三人立绘中的[冬服](../../../references/fox-trio/artwork/uniform-winter.png)和[夏服](../../../references/fox-trio/artwork/uniform-summer.png)。两位新生的造型、服装来源与绘制说明见[双人立绘](../../../references/education-is-fair/SOURCES.md)。河北女生夏服的短袖配长裤由作者指定，白底、蓝肩和蓝色翻领按冬服配色设计。
 
 北京女生的齐肩发、到校扎起、空气刘海，以及河北女生的露额妹妹头、厚圆框与常见蓝白运动服来自作者设定。黑发圈、早餐用吐司、体育课衣裤和具体拼色由本回补足。衣着和发型要求只描述漫画人物。[人物设定与立绘提示词](CHARACTERS.md)供后续核对。
 

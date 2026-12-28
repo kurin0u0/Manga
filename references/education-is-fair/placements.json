@@ -1,0 +1,4 @@
+{
+  "uniform-winter.png": {"x": 32.8, "y": 53.4, "width": 17.8, "angle": 4, "ink": "dark", "opacity": 0.55},
+  "uniform-summer.png": {"x": 32.8, "y": 52.0, "width": 17.8, "angle": -4, "ink": "dark", "opacity": 0.55}
+}
