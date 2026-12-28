@@ -46,4 +46,4 @@
 
 每张 PNG 都是 1122 × 1402 像素。[本地脚本](../../tools/README.md)按[逐图配置](placements.json)将 X 商标和 `@kurin0u0` 印在角色身上。下图金框标明位置，右侧是带水印成图的局部。
 
-[![九幅画的水印落点与原图局部](previews/watermarks.png)](previews/watermarks.png)
+[![九幅画的水印落点与署名成图局部](previews/watermarks.png)](previews/watermarks.png)

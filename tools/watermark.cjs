@@ -3,6 +3,7 @@
 const fs = require('node:fs/promises')
 const path = require('node:path')
 const sharp = require('sharp')
+const { remember } = require('./check-public.cjs')
 
 async function stamp(name, pos, svg, source, target) {
   const { x, y, width, angle = 0, ink = 'light', opacity } = pos
@@ -12,7 +13,12 @@ async function stamp(name, pos, svg, source, target) {
       !(width > 0 && width < 100) || !['light', 'dark'].includes(ink)) {
     throw Error('Invalid PNG or placement: ' + name)
   }
-  const input = sharp(path.join(source, name))
+  const file = await fs.realpath(path.join(source, name))
+  const relative = path.relative(path.resolve(__dirname, '..'), file)
+  if (!relative.startsWith('..' + path.sep) && !path.isAbsolute(relative)) {
+    throw Error('原图必须放在仓库外 ' + name)
+  }
+  const input = sharp(file)
   const { width: w, height: h, format, channels, depth, space } = await input.metadata()
   if (format !== 'png' || ![3, 4].includes(channels) || depth !== 'uchar' || space !== 'srgb') {
     throw Error('Expected 8-bit sRGB or RGBA PNG: ' + name)
@@ -32,6 +38,9 @@ async function stamp(name, pos, svg, source, target) {
     .png().toBuffer({ resolveWithObject: true })
   const mark = await sharp(rotated.data).resize(Math.round(rotated.info.width / 4))
     .png().toBuffer({ resolveWithObject: true })
+  // A positive SVG opacity can still round to a fully transparent 8-bit bitmap.
+  const alpha = await sharp(mark.data).extractChannel('alpha').raw().toBuffer()
+  if (!alpha.some(value => value > 0)) throw Error('水印完全透明 ' + name)
   const left = Math.round(w * x / 100 - mark.info.width / 2)
   const top = Math.round(h * y / 100 - mark.info.height / 2)
   if (left < 0 || top < 0 || left + mark.info.width > w || top + mark.info.height > h) {
@@ -42,6 +51,7 @@ async function stamp(name, pos, svg, source, target) {
   if (channels === 3) result.removeAlpha()
   const bytes = await result.png({ adaptiveFiltering: true, compressionLevel: 8 }).toBuffer()
   await fs.writeFile(path.join(target, name), bytes, { flag: 'wx' })
+  remember(name, bytes)
   console.log(name, left, top, mark.info.width, mark.info.height)
 }
 
