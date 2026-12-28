@@ -3,7 +3,7 @@
   "liwen.png": {"x": 79.4, "y": 37.5, "width": 17.5, "angle": 5, "ink": "light", "opacity": 0.64},
   "yunshan.png": {"x": 77.8, "y": 42.3, "width": 16.2, "angle": -5, "ink": "dark", "opacity": 0.59},
   "uniform-winter.png": {"x": 51.0, "y": 54.4, "width": 17, "angle": 4, "ink": "dark", "opacity": 0.55},
-  "uniform-summer.png": {"x": 50.9, "y": 51.7, "width": 16.8, "angle": -4, "ink": "dark", "opacity": 0.55},
+  "uniform-summer.png": {"x": 53.7, "y": 54.4, "width": 14.6, "angle": -4, "ink": "dark", "opacity": 0.55},
   "liwen-design.png": {"x": 50.1, "y": 61.3, "width": 16.8, "angle": -5, "ink": "light", "opacity": 0.65},
   "yansong-design.png": {"x": 49.2, "y": 60.3, "width": 16.4, "angle": 6, "ink": "light", "opacity": 0.65}
 }
