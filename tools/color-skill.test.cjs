@@ -73,3 +73,13 @@ test('missing references and leaked publishing instructions fail closed', t => {
     assert.equal(result.stdout, '')
   }
 })
+
+test('entry routes shape and continuity checks without importing the evaluation scenes', () => {
+  const entry = fs.readFileSync(path.join(skill, 'SKILL.md'), 'utf8')
+  const handoff = fs.readFileSync(path.join(skill, 'references/handoff.md'), 'utf8')
+  assert.match(entry, /外轮廓/)
+  assert.match(entry, /够得着/)
+  assert.match(handoff, /剪影/)
+  assert.match(handoff, /镜像/)
+  assert.doesNotMatch(entry + handoff, /洗衣店|连指手套|砖红外套|黄色长柄伞/)
+})
