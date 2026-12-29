@@ -10,6 +10,8 @@
 
 [![周一开学第一天。六点，手机在画外振动，北京女孩抱着兔子熟睡，河北女孩抬手抵住床架。六点半，左边手机旁放着镜盒、粉底液和三色遮瑕盘，右边的圆眼镜已经出现在课本上方。七点，一个按闹钟，一个折书角。](artwork/02-dawn.png)](artwork/02-dawn.png)
 
+[![07:04 至 07:30。左边女孩扎起头发，戴上隐形，趁妈妈没看见用粉扑点了点脸。右边女孩挤在早饭队伍里，蒸汽糊住一片眼镜。左边的笑脸映上车窗，右边镜片上的雾已经散了，她垂眼找到早读折起的书角。](artwork/03-mirror.png)](artwork/03-mirror.png)
+
 [人物立绘](../../references/education-is-fair/) · [彩色分镜手记](DIRECTION.md) · [原画提示词与排字](PROMPTS.md) · [创作记录](SOURCES.md) · [第一回分镜](../.planning/2026-12-28-education-is-fair/STORYBOARD.md)
 
-本回计划 17 页。已画至第 03 页《第一声铃》，第 04–17 页为分镜稿。
+第一回含封面共 10 页。已画至第 04 页《就一点点》，第 05–10 页为[分镜稿](../.planning/2026-12-28-education-is-fair/STORYBOARD.md)。
