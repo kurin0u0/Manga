@@ -1,3 +1,4 @@
 {
-  "00-cover.png": {"x": 23.6, "y": 73.5, "width": 18.8, "angle": -5, "ink": "light", "opacity": 0.66}
+  "00-cover.png": {"x": 23.6, "y": 73.5, "width": 18.8, "angle": -5, "ink": "light", "opacity": 0.66},
+  "01-admission.png": {"x": 71.4, "y": 48.86, "width": 17.3, "angle": 1, "ink": "light", "opacity": 0.6}
 }

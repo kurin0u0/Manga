@@ -6,6 +6,8 @@
 
 [![第一回《第一课》封面。左侧北京女生回头笑，左手握着一部浅紫壳手机，藏蓝书包上挂着一只小兔子。右侧河北女生勾住背带，手还撑在试卷上。两个教室共用一个 17:00。](artwork/00-cover.png)](artwork/00-cover.png)
 
-[人物立绘](../../references/education-is-fair/) · [彩色分镜手记](DIRECTION.md) · [封面绘制与排字](PROMPTS.md) · [创作记录](SOURCES.md) · [第一回分镜](../.planning/2026-12-28-education-is-fair/STORYBOARD.md)
+[![前一天，16:40 到 18:05。本学期学费，北京女生 800 元，河北女生 700 元。左边笑着回头，接着抢选修课、选数学老师。右边收好校服，在行李箱旁回身抱住妈妈。](artwork/01-admission.png)](artwork/01-admission.png)
 
-本回计划 17 页。第 01 页为封面，第 02–17 页目前是分镜稿。
+[人物立绘](../../references/education-is-fair/) · [彩色分镜手记](DIRECTION.md) · [原画提示词与排字](PROMPTS.md) · [创作记录](SOURCES.md) · [第一回分镜](../.planning/2026-12-28-education-is-fair/STORYBOARD.md)
+
+本回计划 17 页。封面和第 02 页《明天就开学了》已绘制，第 03–17 页为分镜稿。
