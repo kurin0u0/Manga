@@ -88,12 +88,33 @@ function evaluate(rows, first = false) {
   return report
 }
 
-module.exports = { count, rates, delta, readRecords, evaluate }
+function compareReader(rows, reader) {
+  const author = readRecords(rows)
+  const blind = readRecords(reader)
+  assert.equal(blind.size, 6)
+  const disagreements = {}
+  let total = 0, agree = 0
+  for (const g of ['A','B','C']) {
+    for (const set of ['D1','D2']) {
+      const key = g + '/' + set
+      const a = author.get(key), b = blind.get(key)
+      const c = count(a, b)
+      total += a.length
+      agree += c.tp + c.tn
+      if (a !== b) disagreements[key] = delta(gold[set], a, b)
+    }
+  }
+  return { agree, total, disagreements }
+}
+
+module.exports = { count, rates, delta, readRecords, evaluate, compareReader }
 if (require.main === module) {
   const args = process.argv.slice(2)
   assert.ok(args.length === 0 || (args.length === 1 && args[0] === '--first'), 'expected [--first]')
   const first = !!args.length
   const rows = ['first', ...(first ? [] : ['retest'])].flatMap(name =>
     JSON.parse(fs.readFileSync(path.join(base,name+'.json'),'utf8')))
-  console.log(JSON.stringify(evaluate(rows, first), null, 2))
+  const report = evaluate(rows, first)
+  if (!first) report.reader = compareReader(rows, require(path.join(base, 'reader.json')))
+  console.log(JSON.stringify(report, null, 2))
 }

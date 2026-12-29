@@ -24,4 +24,4 @@
 
 [彩色分镜 Skill · 藤本树漫画研究](skills/fujimoto-color/SKILL.md) · [两页示例《开得挺稳》](skills/fujimoto-color/examples/ride.md) · [使用与安装](docs/README.md)
 
-[全彩分镜对照测试 · 题目和评分范围](docs/color-eval/spec-astra.md)
+[全彩分镜实测 · 两只红手套和一把黄伞](docs/color-eval/report-astra.md) · [测试题与复算方法](eval/color/README.md)
