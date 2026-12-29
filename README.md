@@ -18,6 +18,6 @@
 
 [《我们的教育》双人立绘 · 北京、河北 · 冬服与夏服](references/education-is-fair/)
 
-[漫画立绘参考 · 俨凇、苈文、韵珊 · 三视图、冬夏校服与四季穿搭](references/fox-trio/)
+[漫画立绘参考 · 俨凇、苈文、韵珊 · 三视图、冬夏校服与四季穿搭](references/fox-trio/) · [俨凇的人类形象](references/fox-trio/#俨凇的人类形象)
 
 [默认提示词](templates/default-prompt.txt) · [矢量署名](templates/watermark.svg) · [水印与年表工具](tools/README.md)
