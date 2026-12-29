@@ -57,3 +57,11 @@
 右栏餐盘的圆角和分格参考[央视网的河北易县校园餐报道](https://local.cctv.com/2026/12/15/ARTIHkLUTBT8rKk866D3fohK261215.shtml)。汤碗与餐盘的大小和摆放参考[千龙网 Hou Jiqing 拍摄的校园午餐照片](https://www.gettyimages.com/detail/news-photo/students-have-lunch-at-tables-with-plastic-partitions-in-a-news-photo/1388713226)及[央视网转载的深圳校园午餐报道](https://news.cctv.com/2018/10/10/ARTI9QZFVw07sC226rWnJ3TQ181010.shtml)。照片只用于核对餐具。米饭、一荤一素和一碗蛋花汤按作者的剧情要求绘制。人物、学校与当日菜单均为虚构。
 
 食堂背景里的学生沿用主角的藏青格纹校服。午休时，同桌仍拿着第五页语文课用的 Kindle。主角手中 iPhone 的浅紫壳和四角星沿用第四页地铁里的设计。右边午睡时折起的袖口接到下一页的脸颊压痕。时间签与对白后排，按[本页位置](placements.json)在跑步的衣袖上叠印一次署名。
+
+## 第 07 页　放学以后
+
+数学 B2、体育、生涯班会和 17:05 的放学铃取自作者提供的周一课表与作息表。13:51 取开课后一分钟。河北一栏沿用本回[改编作息](../.planning/2026-12-28-education-is-fair/SCHEDULE.md)。16:00 为第二次跑操，17:05 为第八节下课。球场上的传球、班会提问和纸条均为剧情设计。
+
+数学老师沿用[选课照片](artwork/01-admission.png)里的白衬衫与细方框。球架、围墙和树梢参考[上午的操场](artwork/04-school.png)。右边的外套、眼镜盒和第二次跑操的队列间距接续[上一页](artwork/05-lunch.png)。最后一排沿用[封面](artwork/00-cover.png)的提包姿势，另画两间教室和椅面。河北女生的鬓角、袖褶与指关节加了几笔干涩的复线，教室仍用午后的自然光。
+
+班会纸上，北京女生的笔迹沿用第二页的[龙藏体](https://github.com/google/fonts/tree/main/ofl/longcang)，同桌用[志莽行书](https://github.com/google/fonts/tree/main/ofl/zhimangxing)。按笔势逐字调整字号、间距与倾斜方向。时间签、对白和笔迹后排，按[本页位置](placements.json)沿球场围墙叠印一次署名。
