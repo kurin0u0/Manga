@@ -22,6 +22,6 @@
 
 [![20:15 至 24:00。北京女生戴着一只耳机，在方程 x²＝3x 旁停笔，问「ChatGPT，这题怎么解？」河北女生写下「I go home after school every day.」。左边的手机里，一头鲸游过云海。她洗完澡，拿毛巾擦干头发。右边从几何题写到满纸乱线。十一点，左边已经熄灯，右边刚下晚自习。女生宿舍门口，雨丝掠过她的眼镜。楼廊和人群弯进四周的暗影里，她睁大眼睛，神情木然。午夜，左边的女孩抱着布兔翻了个身，右边的女孩盖着被子仰卧在上铺，安静地望着天花板发呆。](artwork/08-homework.png)](artwork/08-homework.png)
 
-[人物立绘](../../references/education-is-fair/) · [彩色分镜手记](DIRECTION.md) · [原画提示词与排字](PROMPTS.md) · [创作记录](SOURCES.md) · [第一回分镜](../.planning/2026-12-28-education-is-fair/STORYBOARD.md)
+[人物立绘](../../references/education-is-fair/) · [彩色分镜手记](DIRECTION.md) · [原画提示词与排字](PROMPTS.md) · [创作记录](SOURCES.md) · [发布配文](POST.txt) · [第一回分镜](../.planning/2026-12-28-education-is-fair/STORYBOARD.md)
 
 第一回含封面共 9 页，已全部定稿。见[全回分镜](../.planning/2026-12-28-education-is-fair/STORYBOARD.md)。
