@@ -35,3 +35,15 @@
 左栏 07:10 画的是公寓楼内的公共走廊。07:30 的车窗横框、青绿色连椅和弧形扶杆参考了北京地铁四号线 SFM05 型车厢的两张实拍，分别由 [XiaYZ2023](https://commons.wikimedia.org/wiki/File:Interior_of_SFM05_040_%282%29.jpg) 和 [N509FZ](https://commons.wikimedia.org/wiki/File:Interior_of_001Tc1_%2820210218162304%29.jpg) 拍摄。两张照片均以 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授权，仅用于核对内饰。人物和倒影沿用原分镜的近景构图。
 
 07:07 是两步晨妆共用的叙事时刻。整页四个时刻为漫画编排，地铁通勤时长及寄宿作息的改动见[作息表](../.planning/2026-12-28-education-is-fair/SCHEDULE.md)。末句心声使用[龙藏体](https://github.com/google/fonts/tree/main/ofl/longcang)。按[本页位置](placements.json)叠印署名。
+
+## 第 05 页　换间教室
+
+用第四页、冬服立绘和校园实景作画面参考，分四幅生成后按时刻拼回双栏。地铁口的菱形窗、灰墙和扶梯参考 [Wcr1993 拍摄的四号线出入口](https://commons.wikimedia.org/wiki/File:Exit_C,_Xinjiekou_Station,_Beijing_Subway.jpg)，实拍采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 许可。站牌和校门镂空图案在漫画里做了简化。门洞、走廊和梯形桌的取景见[校园笔记](../.planning/2026-12-28-education-is-fair/CAMPUS.md)。
+
+08:00 北京一格取自作者的课堂回忆。学校发了纸质课本，两人把课文扫进各自的设备，直接在屏上写笔记。北京女生用普通款 iPad，同桌用支持手写的 Kindle Scribe。按手掌和桌面的比例调整大小，墨水屏在画面中比 iPad 小一圈。两块屏幕按同一篇陶渊明《归园田居·其一》重新排版，插图、界面和手写批注为本篇创作。
+
+09:30 的北京操场取景参考校方 2016 年 9 月 5 日开学典礼报道、2019 年 4 月 30 日升旗仪式报道和 2022 年 4 月 1 日高一趣味运动会报道。用正面照片核对三根旗杆、黑石台座和金色栏杆，用运动会照片核对篮球架、场灯和围墙。旗面次序沿用 2019 年的照片，侧旗图案简化。人物、日照和取景为本回设计，省去活动横幅。
+
+右侧参考作者的[《并非私人恩怨哦》第三幕](../2026-12-26-nothing-personal/artwork/03-the-barrier.png)调整眼睑、发梢、袖口和指节的落笔，保留上午的自然光。07:50 至 08:00 用重描的试墨圈、交叉排线和笔尖下的墨迹表现手抖。右栏用[龙藏体](https://github.com/google/fonts/tree/main/ofl/longcang)排入陶渊明《归园田居·其一》，从篇名抄到「榆柳荫后檐，桃李」。选篇与动作是剧情安排。便携锁柜的分槽、姓名牌和走班时的米白色裙裤按作者回忆修订。姓名牌仅作道具，上面的人名均为虚构。
+
+07:45 的河北教室参考[《重庆晨报》2014 年 4 月 23 日第 6 版的课堂照片](https://web.archive.org/web/20140714183026/http://cqcbepaper.cqnews.net/cqcb/html/2014-04/23/content_1737126.htm)里课桌、书堆和过道的距离。画面只截取邻座和身后几排。每班约五六十人、学生统一露额是本篇虚构学校的设定。07:45 窗外的薄霾与 09:30 的河北操场相接。对白和时间签后排，署名按[本页位置](placements.json)合入发布图。

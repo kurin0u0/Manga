@@ -12,6 +12,8 @@
 
 [![07:04 至 07:30。左边女孩扎起头发，戴上隐形，趁妈妈没看见用粉扑点了点脸。右边女孩挤在早饭队伍里，蒸汽糊住一片眼镜。左边的笑脸映上车窗，右边镜片上的雾已经散了，她垂眼找到早读折起的书角。](artwork/03-mirror.png)](artwork/03-mirror.png)
 
+[![07:41 至 09:30。北京女生走出地铁，穿过校门，把标有「模型」的黑手机插进便携锁柜的海绵槽。她按课表走班，和新同桌相视一笑。两人分别用触控笔在 iPad 和 Kindle 墨水屏上批注同一篇课文。河北女生在纸角试了三个圈，窗外的教学楼隐在薄霾里。墨圈越描越重，写到「桃李」时，手抖得停了笔。升旗时，两人一起抬头，左边是蓝天，右边远处仍有薄霾。](artwork/04-school.png)](artwork/04-school.png)
+
 [人物立绘](../../references/education-is-fair/) · [彩色分镜手记](DIRECTION.md) · [原画提示词与排字](PROMPTS.md) · [创作记录](SOURCES.md) · [第一回分镜](../.planning/2026-12-28-education-is-fair/STORYBOARD.md)
 
-第一回含封面共 10 页。已画至第 04 页《就一点点》，第 05–10 页为[分镜稿](../.planning/2026-12-28-education-is-fair/STORYBOARD.md)。
+第一回含封面共 10 页。已画至第 05 页《换间教室》，第 06–10 页为[分镜稿](../.planning/2026-12-28-education-is-fair/STORYBOARD.md)。
