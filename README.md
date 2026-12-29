@@ -23,3 +23,5 @@
 [默认提示词](templates/default-prompt.txt) · [矢量署名](templates/watermark.svg) · [水印与年表工具](tools/README.md)
 
 [彩色分镜 Skill · 藤本树漫画研究](skills/fujimoto-color/SKILL.md) · [两页示例《开得挺稳》](skills/fujimoto-color/examples/ride.md) · [使用与安装](docs/README.md)
+
+[全彩分镜对照测试 · 题目和评分范围](docs/color-eval/spec-astra.md)

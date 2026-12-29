@@ -1,6 +1,10 @@
 # 变更记录
 
 ## 未发布
+### 2026-12-29 · 全彩分镜对照测试 · [#18](https://github.com/kurin0u0/Manga/issues/18)
+
+- 增加独立对话、实际生图和离线计分的测试约定。
+
 
 ### 2026-12-29 · 彩色分镜 Skill · [#16](https://github.com/kurin0u0/Manga/issues/16)
 
