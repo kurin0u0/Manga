@@ -19,3 +19,11 @@
 16:40 的左格重绘了窗边和通知书，去掉屏幕、书架。两位女生的本学期学费按作者提供的数额设定，北京 800 元，河北 700 元，均只计学费。公办高中分档和可核实的范围见[学费取材记录](../.planning/2026-12-28-education-is-fair/SOURCES.md#学费能说到哪一步)。
 
 原画分格后统一排入时间、对白和道具文字。17:00 的便笺以 [龙藏体](https://github.com/google/fonts/tree/main/ofl/longcang) 排写，逐字调整笔势。六项是她自己想选的课和社团，便笺上的「战争史」沿用她自己的记法。成图的[署名](placements.json)落在右侧第二格的箱沿。
+
+## 第 03 页　第一声铃
+
+以第二页和封面为人物参考，用 ChatGPT 图像生成工具绘制三排六格，局部修订抬手扶床架的手指。九月晨光版重绘北京卧室的光线和床头静物。六点先听见手机振动，七点她才起身。寝室布局、布兔和折页是故事设计。
+
+床头用品按作者指定的款式绘制。瓶身形状参考[雅诗兰黛 Double Wear 经典款](https://www.esteelauder.com/product/643/22830/product-catalog/makeup/face/foundation/double-wear/stay-in-place-makeup)，三色遮瑕盘的分区与配色参考[歌剧魅影 Ultra Foundation Trio 的 G 色](https://global.kryolan.com/product/ultra-foundation-trio)。产品实拍只作外观参考。
+
+钟点、对白与拟声后排。拟声采用[龙藏体](https://github.com/google/fonts/tree/main/ofl/longcang)。按[本页位置](placements.json)在早读课本上叠印一次署名。
