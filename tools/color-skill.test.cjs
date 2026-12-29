@@ -22,7 +22,7 @@ test('repository entry and portable copy both work', t => {
   assert.equal(fs.realpathSync(path.join(root, '.agents/skills/fujimoto-color')), skill)
   const { run } = fixture(t)
   assert.equal(run().status, 0)
-  for (const id of ['ride/1', 'ride/2', 'ride/3', 'variations/1', 'variations/2']) {
+  for (const id of ['ride/1', 'ride/2', 'ride/3', 'variations/1', 'variations/2', 'line/1']) {
     const { status, stdout } = run('--print', id)
     assert.equal(status, 0)
     assert.match(stdout, /全彩/)
@@ -31,7 +31,30 @@ test('repository entry and portable copy both work', t => {
   assert.doesNotMatch(run('--print', 'ride/1').stdout, /脚垫|鞋|踏板|脚尖/)
   assert.match(run('--print', 'ride/2').stdout, /副驾没有踏板/)
   assert.match(run('--print', 'ride/3').stdout, /无分格/)
+  const line = run('--print', 'line/1').stdout
+  assert.match(line, /四道横格/)
+  assert.match(line, /泵筒底部连到右边车轮气嘴/)
+  assert.match(line, /横过白粉笔线一次/)
+  assert.doesNotMatch(line, /各修各的|归谁|散伙|藤本|VIZ|取自哪里/)
   assert.equal(run('--print', '../AGENTS.md').status, 1)
+})
+
+test('reading notes identify source language and separate the illustrator credit', () => {
+  const notes = fs.readFileSync(path.join(skill, 'references/readings.md'), 'utf8')
+  const index = fs.readFileSync(path.join(skill, 'references/catalog.md'), 'utf8')
+  const entry = fs.readFileSync(path.join(skill, 'SKILL.md'), 'utf8')
+  // Text regression only. A person must verify the edition inside each cited image.
+  assert.match(entry, /只用中文或英文版漫画/)
+  for (const section of notes.split(/^## /m).slice(1).filter(x => x.startsWith('《'))) {
+    assert.match(section, /内页证据 · (?:中文|英文)/)
+    assert.match(section, /https:\/\//)
+  }
+  for (const locator of ['goodbye_eri_02.jpg', 'plot_6.jpg', 'spread-viral.webp',
+    'spread-ending.webp', 'ending-train.webp']) assert.ok(notes.includes(locator), locator)
+  for (const body of [index, notes]) {
+    assert.match(body, /藤本树[^。\n]{1,12}Oto Tōda[^。\n]{0,5}作画/)
+    assert.doesNotMatch(body, /shonenjumpplus\.com|bgm\.tv\/subject|AabCoding|title-jp\.webp/)
+  }
 })
 
 test('missing references and leaked publishing instructions fail closed', t => {

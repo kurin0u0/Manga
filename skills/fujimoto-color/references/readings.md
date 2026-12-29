@@ -58,7 +58,7 @@
 
 ## 四张英文漫画封面 · 彩色画面把力气花在哪里
 
-[封面展示中的第 9、10、11 张](https://github.com/Aditya-aot/Art-portfolio/blob/af78805a43dab2503faf8c4b309697d64c59a10d/chainsaw%20man.html#L220-L229)对应 `images/blog image/chainsaw man/` 下的三个同号 JPG。三图均可辨英文书名和作者署名。《电锯人》另据[英文第 1 卷封面](https://github.com/arvilays/shopping-cart/blob/3737989878925f1baeff652d2845ba844e4e4bcf/public/covers/CSM-V1.jpg)，题名、卷号与英文故事及作画署名可读。只看封绘的相对关系，不把封面效果外推到整部内页。
+[书评配图 9、10、11](https://github.com/Aditya-aot/Art-portfolio/blob/af78805a43dab2503faf8c4b309697d64c59a10d/chainsaw%20man.html#L220-L229)对应 `images/blog image/chainsaw man/` 下的三个同号 JPG。三图均可辨英文书名和作者署名。《电锯人》另据[英文第 1 卷封面](https://github.com/arvilays/shopping-cart/blob/3737989878925f1baeff652d2845ba844e4e4bcf/public/covers/CSM-V1.jpg)，题名、卷号与英文故事及作画署名可读。只看封绘的相对关系，不把封面效果外推到整部内页。
 
 | 封面 | 看到的简繁和光色 | 改成连续页时的画法 |
 | --- | --- | --- |

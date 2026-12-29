@@ -40,7 +40,7 @@
 
 **作画视角**　以手机宽度看主轮廓，再看原尺寸的接触点、服装、左右、视线、受光和台词。给已通过的部分列保留项。修稿时重述保留项，再写“只改哪里、改到什么状态、用什么验证”。运动方向不清先改站位，叙事不成立先改脚本，最后才调色。
 
-[完整两页练习](../examples/ride.md) · [其他题材与改稿](../examples/variations.md)
+[《散伙》四格](../examples/line.md) · [完整两页练习](../examples/ride.md) · [其他题材与改稿](../examples/variations.md)
 
 ## 可选的离线检查
 
@@ -56,3 +56,4 @@ node scripts/check.cjs --print ride/2
 | `ride/1`、`ride/2` | 试车的第一页、第二页 |
 | `ride/3` | 试车的单张改编 |
 | `variations/1`、`variations/2` | 伞架封面、冰雕动作页 |
+| `line/1` | 《散伙》的四格整页，台词另见导演稿 |
