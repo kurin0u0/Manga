@@ -71,3 +71,11 @@
 右边的蓝白外套和眼镜盒接续[上一页](artwork/05-lunch.png)。封面上的提包动作留在封面。正文里，河北女生一直坐着，最后两格只有她的手势、表情和发梢的线条有明显变化。
 
 班会纸上，北京女生的笔迹沿用第二页的[龙藏体](https://github.com/google/fonts/tree/main/ofl/longcang)，同桌用[志莽行书](https://github.com/google/fonts/tree/main/ofl/zhimangxing)。按笔势逐字调整字号、间距与倾斜方向。时间签、对白和笔迹后排，按[本页位置](placements.json)在体育馆地板上叠印一次署名。
+
+## 第 08 页　超级开心
+
+地铁挑照片、发朋友圈和在家吃晚饭取自作者的开学日设想。北京女生的披发和布兔接[早上七点](artwork/02-dawn.png)，车窗倒影和青绿色座椅接[早班地铁](artwork/03-mirror.png)。相册里的灰砖门与水边自拍分别从[早晨进校](artwork/04-school.png)和[放学合照](artwork/06-bell.png)换到手机镜头重画。
+
+河北女生的蓝白外套、铁餐盘和钢桌接[午餐](artwork/05-lunch.png)。按[改编作息](../.planning/2026-12-28-education-is-fair/SCHEDULE.md)，17:45 还在第九节课上，18:45 是晚饭，19:30 开始晚自习。筷子包装纸捏的兔子和家里桌上的菜是剧情细节。晚自习取侧后方的视角，纸兔留在笔袋前，给后面的镜头作参照。
+
+四组分镜原画与整页排字稿分开归档。时间签与饭桌对白后排，按[本页位置](placements.json)只在发布副本上叠印一次署名。
