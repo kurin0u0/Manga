@@ -6,5 +6,6 @@
   "04-school.png": {"x": 39.82, "y": 40.63, "width": 16.8, "angle": -3.5, "ink": "light", "opacity": 0.61},
   "05-lunch.png": {"x": 67.5, "y": 38.05, "width": 16.8, "angle": -9, "ink": "light", "opacity": 0.64},
   "06-bell.png": {"x": 12.1, "y": 39.2, "width": 16.3, "angle": -1.6, "ink": "dark", "opacity": 0.57},
-  "07-home.png": {"x": 59.95, "y": 44.82, "width": 15.8, "angle": -6.5, "ink": "light", "opacity": 0.64}
+  "07-home.png": {"x": 59.95, "y": 44.82, "width": 15.8, "angle": -6.5, "ink": "light", "opacity": 0.64},
+  "08-homework.png": {"x": 89.9, "y": 46.76, "width": 16, "angle": -12, "ink": "light", "opacity": 0.7}
 }
