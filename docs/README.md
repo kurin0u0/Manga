@@ -8,6 +8,8 @@
 
 对照[《开得挺稳》](../skills/fujimoto-color/examples/ride.md)看两种剪法、两页导演稿和单图压缩。只想把背景画得有重点，可看[伞架、冰雕和局部返修](../skills/fujimoto-color/examples/variations.md)。
 
+想看英文漫画内页的观察如何落到一个新故事，可以先读[车厢末页](../skills/fujimoto-color/references/readings.md)，再看[《散伙》](../skills/fujimoto-color/examples/line.md)。两位修车师傅划线分家，打气筒的软管却还横在中间。
+
 ## 使用与安装
 
 - **在本仓库**　用支持 Agent Skills 的客户端打开包含本次改动的目录。项目入口 `.agents/skills/fujimoto-color` 指向同一份 [skills/fujimoto-color](../skills/fujimoto-color/)。若检出环境不保留符号链接，可直接让 Agent 读取 SKILL.md。
@@ -17,6 +19,7 @@
 ```sh
 node skills/fujimoto-color/scripts/check.cjs
 node skills/fujimoto-color/scripts/check.cjs --print ride/2
+node skills/fujimoto-color/scripts/check.cjs --print line/1
 node --test tools/color-skill.test.cjs
 ```
 
