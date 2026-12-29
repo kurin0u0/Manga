@@ -60,8 +60,10 @@
 
 ## 第 07 页　放学以后
 
-数学 B2、体育、生涯班会和 17:05 的放学铃取自作者提供的周一课表与作息表。13:51 取开课后一分钟。河北一栏沿用本回[改编作息](../.planning/2026-12-28-education-is-fair/SCHEDULE.md)。16:00 为第二次跑操，17:05 为第八节下课。球场上的传球、班会提问和纸条均为剧情设计。
+数学 B2、体育、生涯班会和 17:05 的放学铃取自作者提供的周一课表与作息表。13:51 取开课后一分钟。河北一栏沿用本回[改编作息](../.planning/2026-12-28-education-is-fair/SCHEDULE.md)，第七节延至 16:05，16:00 仍在听课。17:05 第八节下课，17:15 第九节开始。班会提问和纸条为剧情设计。
 
-数学老师沿用[选课照片](artwork/01-admission.png)里的白衬衫与细方框。球架、围墙和树梢参考[上午的操场](artwork/04-school.png)。右边的外套、眼镜盒和第二次跑操的队列间距接续[上一页](artwork/05-lunch.png)。最后一排沿用[封面](artwork/00-cover.png)的提包姿势，另画两间教室和椅面。河北女生的鬓角、袖褶与指关节加了几笔干涩的复线，教室仍用午后的自然光。
+校方[高一体育节赛程](https://www.bj35zx.cn/detail?id=28&nextId=29&detailID=11366)列有羽毛球决赛。室内馆的木色立柱、方格顶棚、紫色运动短袖和白色长裤取自[高中课程介绍](https://www.bj35zx.cn/detail?id=28&nextId=29&detailID=10850)中的篮球训练照片。周一这节体育课打羽毛球是剧情安排。
 
-班会纸上，北京女生的笔迹沿用第二页的[龙藏体](https://github.com/google/fonts/tree/main/ofl/longcang)，同桌用[志莽行书](https://github.com/google/fonts/tree/main/ofl/zhimangxing)。按笔势逐字调整字号、间距与倾斜方向。时间签、对白和笔迹后排，按[本页位置](placements.json)沿球场围墙叠印一次署名。
+数学老师沿用[选课照片](artwork/01-admission.png)里的白衬衫与细方框。右边的蓝白外套和眼镜盒接续[上一页](artwork/05-lunch.png)。校门的灰砖、铁环和镂空顶板沿用[清晨的取景](artwork/04-school.png)。封面上的提包动作留在封面。正文里，河北女生一直坐着，最后两格只有她的手势、表情和发梢的线条有明显变化。
+
+班会纸上，北京女生的笔迹沿用第二页的[龙藏体](https://github.com/google/fonts/tree/main/ofl/longcang)，同桌用[志莽行书](https://github.com/google/fonts/tree/main/ofl/zhimangxing)。按笔势逐字调整字号、间距与倾斜方向。时间签、对白和笔迹后排，按[本页位置](placements.json)在体育馆地板上叠印一次署名。
