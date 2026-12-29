@@ -27,3 +27,11 @@
 床头用品按作者指定的款式绘制。瓶身形状参考[雅诗兰黛 Double Wear 经典款](https://www.esteelauder.com/product/643/22830/product-catalog/makeup/face/foundation/double-wear/stay-in-place-makeup)，三色遮瑕盘的分区与配色参考[歌剧魅影 Ultra Foundation Trio 的 G 色](https://global.kryolan.com/product/ultra-foundation-trio)。产品实拍只作外观参考。
 
 钟点、对白与拟声后排。拟声采用[龙藏体](https://github.com/google/fonts/tree/main/ofl/longcang)。按[本页位置](placements.json)在早读课本上叠印一次署名。
+
+## 第 04 页　就一点点
+
+以本作封面与第三页为参考，用 ChatGPT 图像生成工具分上下两幅作画，另修牙刷和食堂队列。人物与色调衔接上一页。右侧参考作者此前的[《并非私人恩怨哦》](../2026-12-26-nothing-personal/PROMPTS.md)里长廊的透视、层叠的黑影和反白，取景仍为寄宿学校食堂与教室。修订时加深了食堂肩背和钢桌下的排线，重绘 07:30 的双眼，去掉遮住眼睛的整片反光。
+
+左栏 07:10 画的是公寓楼内的公共走廊。07:30 的车窗横框、青绿色连椅和弧形扶杆参考了北京地铁四号线 SFM05 型车厢的两张实拍，分别由 [XiaYZ2023](https://commons.wikimedia.org/wiki/File:Interior_of_SFM05_040_%282%29.jpg) 和 [N509FZ](https://commons.wikimedia.org/wiki/File:Interior_of_001Tc1_%2820210218162304%29.jpg) 拍摄。两张照片均以 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授权，仅用于核对内饰。人物和倒影沿用原分镜的近景构图。
+
+07:07 是两步晨妆共用的叙事时刻。整页四个时刻为漫画编排，地铁通勤时长及寄宿作息的改动见[作息表](../.planning/2026-12-28-education-is-fair/SCHEDULE.md)。末句心声使用[龙藏体](https://github.com/google/fonts/tree/main/ofl/longcang)。按[本页位置](placements.json)叠印署名。
