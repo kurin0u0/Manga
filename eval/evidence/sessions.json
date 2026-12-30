@@ -1,0 +1,22 @@
+[
+  {
+    "paper": {
+      "input": "444e216f14ebcf8f66a385430d63a43a1aaa5ada3585caab34bcb20bf9aa4127",
+      "output": "0ee8ea218b6da6586c26db02574ccf89028fe9c4d30bc71050635ea77a79d107"
+    },
+    "screen": {
+      "input": "f33b36a5663eae69b4b54627444345f9ee106b5ac47d4be2670d6e2e5bb96953",
+      "output": "e2bed7b213ae9649d920904ecd3fdf7c34d5686ecca89fc275625f213ec9f6d4"
+    }
+  },
+  {
+    "paper": {
+      "input": "40a76da3cae895342ba2cd83ac1109026d45334f4ce265a3d71d027aa34cf15b",
+      "output": "5662e7e87a239ccfbf5639244973555c0d47ce749ec82bb6c319adfe8d889838"
+    },
+    "screen": {
+      "input": "20bbe453a99befb55104455f634c6875789fdec96e26c69d8718a47e190190ab",
+      "output": "f8a40285d87f41e204b502c3be0f988de03844f0ea2401034e7986e1037444d0"
+    }
+  }
+]
