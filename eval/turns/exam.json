@@ -1,0 +1,24 @@
+{
+  "version": "v1",
+  "digest": "26a09c718fd23b0a50a67e97229bcd7122c816c06c8a4eb2a44cec96207d9539",
+  "skill": "375c9dcc1a912fe2b6bdead42db532b73c08604ca594c864ce15acd1134834b5",
+  "tasks": 6,
+  "pages": 30,
+  "hardErrors": 0,
+  "axes": [
+    10,
+    11,
+    12,
+    12,
+    12
+  ],
+  "sum": 57,
+  "agree": 29,
+  "comparisons": 30,
+  "passed": true,
+  "artifactDigests": [
+    "86d350d48f0eddedf46410e82bb04008ef055a83559781cb5478fe85c92c2808",
+    "81fb4b2b37becd4c3319d87fad8906b9bb5ab172cc0311a26f0b2b90dddf68c7",
+    "67ea3d26de10844854caa1dcc2b4536024c8d5145d1484319b0ae669cf2c2cab"
+  ]
+}
