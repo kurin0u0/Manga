@@ -1,0 +1,7 @@
+interface:
+  display_name: "藤本树漫画研究 · 彩色分镜"
+  short_description: "用人物动作、画外音与翻页写戏，控制全彩漫画的视觉重点和疏密"
+  default_prompt: "用 $fujimoto-color 把「父亲坐副驾，夸女儿开车稳」画成两页全彩分镜。第二页再揭底，给我每页独立的原画提示词。"
+
+policy:
+  allow_implicit_invocation: true
