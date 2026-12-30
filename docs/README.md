@@ -53,3 +53,7 @@ node --test tools/color-skill.test.cjs
 [从中英文漫画补进了什么](fujimoto-study/recheck-astra.md) · [《末班》四页示例](../skills/fujimoto-color/examples/ticket.md) · [《当班》《免冠》实测报告](turns/report-astra.md)
 
 [规格](turns/spec-astra.md) · [验收条件](turns/ac-astra.md) · [隔离、验证和回滚](turns/selection-astra.md) · [可复算的试验目录](../eval/turns/README.md)
+
+## 第六轮 · 初读与接戏
+
+[对照与终验](transfer/report-astra.md) · [逐页自查与色样](transfer/review-astra.md) · [验收门槛](transfer/ac-astra.md) · [匿名判票和复算](../eval/transfer/README.md)
