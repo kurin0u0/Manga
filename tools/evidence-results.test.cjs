@@ -58,6 +58,15 @@ test('both readers locked an opening, turn and end for every story, in reverse o
   }
 })
 
+test('the single final reaches the total floor but misses two independent floors', () => {
+  const exam=cycle('verify',root)
+  assert.equal(exam.skill,load('base').sha256)
+  assert.deepEqual([exam.tasks,exam.pages,exam.hardErrors],[9,45,0])
+  assert.deepEqual(exam.axes,[12,12,16,14,18])
+  assert.deepEqual([exam.sum,exam.agree,exam.comparisons],[72,39,45])
+  assert.equal(exam.passed,false)
+})
+
 test('first drawings, later proof and boxing diagnostic remain separate', () => {
   const pages=load('pages'), digest=load('artifacts'), proof=load('gesture')
   assert.equal(pages.length,16)

@@ -2,6 +2,11 @@
 
 ## 未发布
 
+### 2026-12-30 · 画面证据与首读 · [#30](https://github.com/kurin0u0/Manga/issues/30)
+
+- 依据第二批研究改写一次[候选包](https://github.com/kurin0u0/Manga/commit/f9baaf5eb5ad369562676a2d8b6a76f17855e65d)。7 篇验证、2 篇实图与 9 题封存验收见[第五轮报告](docs/evidence/report-astra.md)。
+- 验证 62 → 67，实图 16 → 19，翻页证据 14 → 12。预定门槛未过，活动包恢复主线。主线终验 72/90，因果与动作均未过线。保留[首稿判读和五张事后诊断图的文本记录](eval/evidence/README.md)。
+
 ### 2026-12-30 · 核心区 · [#28](https://github.com/kurin0u0/Manga/issues/28)
 
 - 汇集[工具维护流程](docs/core/README.md)、[立项模板](docs/core/template-astra.md)和[可复算的版本选择](docs/core/evaluation-astra.md)，保持已验收的创作包和历史试验不变。

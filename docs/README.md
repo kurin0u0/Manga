@@ -48,6 +48,10 @@ node --test tools/color-skill.test.cjs
 
 [首轮自评](color-eval/first-astra.md) · [修订与复测报告](color-eval/report-astra.md) · [Spec](color-eval/spec-astra.md) · [验收](color-eval/ac-astra.md) · [题目、判分与重跑](../eval/color/README.md)
 
+## 第五轮 · 画面证据与首读
+
+[对照报告](evidence/report-astra.md) · [训练观察](evidence/training-astra.md) · [冻结验收](evidence/ac-astra.md) · [匿名判读和离线复算](../eval/evidence/README.md)
+
 ## 连续页与新一轮评测
 
 [从中英文漫画补进了什么](fujimoto-study/recheck-astra.md) · [《末班》四页示例](../skills/fujimoto-color/examples/ticket.md) · [《当班》《免冠》实测报告](turns/report-astra.md)
