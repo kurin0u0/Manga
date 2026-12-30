@@ -83,3 +83,15 @@ test('entry routes shape and continuity checks without importing the evaluation 
   assert.match(handoff, /镜像/)
   assert.doesNotMatch(entry + handoff, /洗衣店|连指手套|砖红外套|黄色长柄伞/)
 })
+
+test('the portable skill routes cinematic cuts and contains no benchmark answers', t => {
+  const {copy,run} = fixture(t)
+  const entry = fs.readFileSync(path.join(copy, 'SKILL.md'),'utf8')
+  assert.ok(entry.includes('(./references/cutting.md)'))
+  const file = path.join(copy,'references/cutting.md')
+  const cuts = fs.readFileSync(file,'utf8')
+  for (const topic of ['删格','路径','群像','跨章','画外','留白']) assert.ok(cuts.includes(topic),topic)
+  assert.doesNotMatch(entry + cuts,/西瓜|鱼形风向袋|蓝围裙|魔术师|婚宴|大活鱼|11111100/)
+  fs.renameSync(file,file+'.moved')
+  assert.match(run().stderr,/cutting\.md/)
+})
