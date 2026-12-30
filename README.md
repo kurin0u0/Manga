@@ -21,3 +21,7 @@
 [漫画立绘参考 · 俨凇、苈文、韵珊 · 三视图、冬夏校服与四季穿搭](references/fox-trio/) · [俨凇的人类形象](references/fox-trio/#俨凇的人类形象)
 
 [默认提示词](templates/default-prompt.txt) · [矢量署名](templates/watermark.svg) · [水印与年表工具](tools/README.md)
+
+[彩色分镜 Skill · 藤本树漫画研究](skills/fujimoto-color/SKILL.md) · [两页示例《开得挺稳》](skills/fujimoto-color/examples/ride.md) · [使用与安装](docs/README.md)
+
+[全彩分镜实测 · 两只红手套和一把黄伞](docs/color-eval/report-astra.md) · [测试题与复算方法](eval/color/README.md)
