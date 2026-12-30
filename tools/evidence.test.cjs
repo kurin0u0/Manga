@@ -1,6 +1,23 @@
 const test = require('node:test')
 const assert = require('node:assert/strict')
 const { micro, validatePrompts, fixture, parts } = require('./evidence.cjs')
+const { walk } = require('./evidence-read.cjs')
+const { mkdtempSync, writeFileSync, rmSync } = require('node:fs')
+const { tmpdir } = require('node:os')
+const path = require('node:path')
+test('cold read records the opening before handing out the reveal, rejects rewrites', t => {
+  const dir = mkdtempSync(path.join(tmpdir(),'cold-read-'))
+  t.after(() => rmSync(dir,{ recursive:true, force:true }))
+  writeFileSync(path.join(dir,'route.json'), JSON.stringify([{id:'K10', files:['p1','p2','p3','p4']}]))
+  assert.deepEqual(walk(dir).current.files,['p1','p2'])
+  assert.throws(() => walk(dir,' '))
+  assert.deepEqual(walk(dir,'初读').current.files,['p3'])
+  assert.deepEqual(walk(dir,'揭示').current.files,['p4'])
+  assert.equal(walk(dir,'结尾').current.complete, true)
+  assert.throws(() => walk(dir,'不重写'))
+  writeFileSync(path.join(dir,'note-01.json'), '{}')
+  assert.throws(() => walk(dir))
+})
 const labels = [
   {id:'M1',family:'T1',fault:true,why:'a'}, {id:'M2',family:'T1',fault:false,why:'b'},
   {id:'M3',family:'T2',fault:true,why:'a'}, {id:'M4',family:'T2',fault:false,why:'b'}
