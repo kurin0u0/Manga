@@ -3,11 +3,25 @@ const fs = require('node:fs')
 const assert = require('node:assert/strict')
 const { contract, swatch, measure } = require('./turns.cjs')
 const read = f => JSON.parse(fs.readFileSync(f, 'utf8'))
+// Post-run layout diagnostic, never used for selecting a version.
+function topWhitespace(data, width) {
+  assert(Number.isInteger(width) && width > 0 && data.length % (width * 3) === 0)
+  const height = data.length / width / 3
+  for (let y = 0; y < height; y++) {
+    let dark = 0
+    for (let x = 0; x < width; x++) {
+      const i = 3 * (width * y + x)
+      if (Math.min(data[i], data[i + 1], data[i + 2]) < 235) dark++
+    }
+    if (dark > width * 0.05) return y
+  }
+  return height
+}
 async function sample(records, files) {
   const sharp = require('sharp')
   const n = contract.rules.patch
   const offset = Math.floor(n / 2)
-  const result = {}
+  const result = {}, top = {}
   const pages = new Map(records.pages.map(p => [p.id, p]))
   const ids = contract.order.flatMap(k => [1, 2, 3, 4].map(i => k + i))
   assert.deepEqual([...pages.keys()].sort(), ids)
@@ -19,6 +33,8 @@ async function sample(records, files) {
     const input = sharp(files[id])
     const { width, height, format, pages: frames } = await input.metadata()
     assert.deepEqual([width, height, format, frames || 1], [1024, 1536, 'png', 1], id)
+    const frame = await input.clone().removeAlpha().toColourspace('srgb').raw().toBuffer()
+    top[id] = topWhitespace(frame, width)
     result[id] = []
     for (const area of p.samples) {
       if (area === null) {
@@ -34,7 +50,7 @@ async function sample(records, files) {
       result[id].push(rgb)
     }
   }
-  return { result, colors: measure(pages) }
+  return { result, colors: measure(pages), top }
 }
 if (require.main === module) {
   const [records, files] = process.argv.slice(2)
@@ -48,4 +64,4 @@ if (require.main === module) {
     })
   }
 }
-module.exports = { sample }
+module.exports = { sample, topWhitespace }

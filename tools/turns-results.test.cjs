@@ -82,3 +82,27 @@ test('aggregate final exam is tied to the precommitted test, selected package an
     'passed', 'skill', 'sum', 'tasks', 'version'
   ])
 })
+
+test('border measurement ignores single specks and stays separate from the color gate', () => {
+  const { topWhitespace } = require('./turns-sample.cjs')
+  const pixels = Buffer.alloc(3 * 20 * 3, 255)
+  assert.equal(topWhitespace(pixels, 20), 3)
+  pixels[0] = 0
+  pixels[60] = 120
+  pixels[64] = 60
+  assert.equal(topWhitespace(pixels, 20), 1)
+  assert.throws(() => topWhitespace(pixels, 0))
+})
+
+test('post-run proof edits point at actual earlier pages and stay outside the score', () => {
+  const proof = record('proof-pages').pages
+  const polish = record('polish-pages').pages
+  assert.equal(proof.length + polish.length, 6)
+  for (const p of [...proof, ...polish]) {
+    assert.equal(p.source.split('/')[1], p.id)
+    assert.match(p.prompt, /全彩/)
+    assert.equal(p.prompt.split('署名位置').length, 2)
+  }
+  assert.equal(new Set([...proof, ...polish].map(p => p.id)).size, 5)
+  assert.equal(Object.hasOwn(record('v2'), 'proof'), false)
+})
