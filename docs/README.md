@@ -33,6 +33,8 @@ node --test tools/color-skill.test.cjs
 
 ## 维护这套工具
 
+[核心区](core/README.md) · [立项模板](core/template-astra.md) · [冻结与选版](core/evaluation-astra.md) · [资料复核](fujimoto-study/recheck-v2-astra.md)
+
 [单 Agent 工作流](00-workflow/solo-astra.md) · [自查记录](color-storyboard/review-astra.md) · [变更记录](../CHANGELOG.md)
 
 | 要决定的事 | 去哪里看 |

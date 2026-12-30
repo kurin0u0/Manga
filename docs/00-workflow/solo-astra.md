@@ -1,5 +1,7 @@
 # 一个人完成一次漫画工具迭代
 
+新一轮从[核心区](../core/README.md)取[立项模板](../core/template-astra.md)与[选版规程](../core/evaluation-astra.md)。历史规格与报告继续按原目录查阅。
+
 参照 [Trilingual 协作流程](https://github.com/kurin0u0/Trilingual/blob/c4ea1be7175edb6870892c5de69ea81328dc5366/docs/00-workflow/collaboration-process-neon.md)与[命名规则](https://github.com/kurin0u0/Trilingual/blob/c4ea1be7175edb6870892c5de69ea81328dc5366/docs/00-workflow/agent-workflow.md)。这里把并行岗位改成同一个 Agent 依次执行的工作。日常画一张图只走 Skill 内的创作流程。下表用于维护 Skill。
 
 | 步骤 | 留下的证据 | 什么情况要退回 |
