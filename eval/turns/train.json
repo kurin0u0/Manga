@@ -1,0 +1,62 @@
+[
+  {
+    "id": "D1",
+    "commit": "40e847a",
+    "file": "eval/color/briefs.json",
+    "topic": "透明层前后两个物件的轮廓与支撑"
+  },
+  {
+    "id": "F",
+    "commit": "4ce9e73",
+    "file": "eval/subtext/replay.json",
+    "topic": "动作与惯性"
+  },
+  {
+    "id": "J",
+    "commit": "4ce9e73",
+    "file": "eval/subtext/replay.json",
+    "topic": "荒诞喜剧的正常反应"
+  },
+  {
+    "id": "G",
+    "commit": "4ce9e73",
+    "file": "eval/subtext/replay.json",
+    "topic": "人群里的秘密动作"
+  },
+  {
+    "id": "S",
+    "commit": "4ce9e73",
+    "file": "eval/subtext/replay.json",
+    "topic": "笑容晚一步消失"
+  },
+  {
+    "id": "L",
+    "commit": "4ce9e73",
+    "file": "eval/subtext/replay.json",
+    "topic": "长篇的视点交换"
+  },
+  {
+    "id": "H",
+    "commit": "4ce9e73",
+    "file": "eval/subtext/fresh.json",
+    "topic": "职业表演与疲劳"
+  },
+  {
+    "id": "V",
+    "commit": "4ce9e73",
+    "file": "eval/subtext/fresh.json",
+    "topic": "先有拳势，后看清接触目标"
+  },
+  {
+    "id": "A",
+    "commit": "59d48a6",
+    "file": "eval/turns/contract.json",
+    "topic": "泳池的行动根据和尺度"
+  },
+  {
+    "id": "B",
+    "commit": "59d48a6",
+    "file": "eval/turns/contract.json",
+    "topic": "照相亭的物件去向与出处"
+  }
+]
