@@ -44,3 +44,9 @@ node --test tools/color-skill.test.cjs
 ## 独立对话与实图评测
 
 [首轮自评](color-eval/first-astra.md) · [修订与复测报告](color-eval/report-astra.md) · [Spec](color-eval/spec-astra.md) · [验收](color-eval/ac-astra.md) · [题目、判分与重跑](../eval/color/README.md)
+
+## 第三轮 · 减少解释性特写
+
+[八题实测](subtext/report-astra.md) · [原画改动](subtext/edit-astra.md) · [首读与复算](../eval/subtext/README.md) · [试剪练习](../skills/fujimoto-color/references/attention.md)
+
+此分支为候选。日常使用仍推荐 [40e847a](https://github.com/kurin0u0/Manga/tree/40e847a2a4689131301f49b35b8a584aad9c4e3a/skills/fujimoto-color)。前一轮未通过的实验记录见 [#21](https://github.com/kurin0u0/Manga/pull/21)。
