@@ -125,3 +125,30 @@ test('a smooth field and vertical stripes yield different local detail counts, i
     }
   }
 })
+
+test('a shared loss on physical acting and one missed reveal block selection despite correct counts', () => {
+  const score=cycle('score',root)
+  assert.deepEqual(score.base.validation,{axes:[16,16,16,16,16],sum:80,agree:40,comparisons:40})
+  assert.deepEqual(score.trial.validation,{axes:[16,16,16,14,16],sum:78,agree:40,comparisons:40})
+  assert.deepEqual(score.base.images,{axes:[4,2,4,4,4],sum:18,agree:10,comparisons:10})
+  assert.deepEqual(score.trial.images,{axes:[4,2,3,4,4],sum:17,agree:9,comparisons:10})
+  assert.deepEqual(score.layout,{pages:8,base:8,trial:8})
+  assert.deepEqual(Object.keys(score.checks).filter(k=>!score.checks[k]),['strictGain','imageCore','imageVotes'])
+  assert.equal(score.keep,false)
+  assert.equal(score.selected,'base')
+  for (const reader of load('judges')) assert.equal(item(reader.trial,'V4').binary,'11101')
+  for (const reader of load('images')) {
+    for (const v of versions) assert.equal(item(reader[v],'R12').binary[1],'0')
+  }
+})
+
+test('both versions account for the same 38 pages per set, with no pooled extra renders', () => {
+  const {mark}=require('./turns-select.cjs')
+  for (const [i,v] of versions.entries()) {
+    const answers=load(v+'-pages'), pages=answers.flatMap(r=>r.pages)
+    assert.deepEqual(mark(load('cases'),answers),[])
+    assert.equal(pages.length,38)
+    assert.equal(pages.reduce((n,p)=>n+p.panels.length,0),[148,143][i])
+    assert.equal(load('layouts').flatMap(g=>g[v]).reduce((n,p)=>n+p.count,0),19)
+  }
+})
