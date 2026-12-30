@@ -1,0 +1,142 @@
+[
+  {
+    "id": "M5",
+    "group": "风口",
+    "axis": 0,
+    "flaw": true,
+    "packet": 1
+  },
+  {
+    "id": "F2",
+    "group": "风口",
+    "axis": 0,
+    "flaw": false,
+    "packet": 2
+  },
+  {
+    "id": "R7",
+    "group": "入席",
+    "axis": 0,
+    "flaw": false,
+    "packet": 1
+  },
+  {
+    "id": "J8",
+    "group": "入席",
+    "axis": 0,
+    "flaw": true,
+    "packet": 2
+  },
+  {
+    "id": "I9",
+    "group": "隔着柜台",
+    "axis": 1,
+    "flaw": false,
+    "packet": 1
+  },
+  {
+    "id": "L6",
+    "group": "隔着柜台",
+    "axis": 1,
+    "flaw": true,
+    "packet": 2
+  },
+  {
+    "id": "B4",
+    "group": "兽医",
+    "axis": 1,
+    "flaw": true,
+    "packet": 1
+  },
+  {
+    "id": "E3",
+    "group": "兽医",
+    "axis": 1,
+    "flaw": false,
+    "packet": 2
+  },
+  {
+    "id": "T8",
+    "group": "临检",
+    "axis": 2,
+    "flaw": true,
+    "packet": 1
+  },
+  {
+    "id": "U1",
+    "group": "临检",
+    "axis": 2,
+    "flaw": false,
+    "packet": 2
+  },
+  {
+    "id": "S4",
+    "group": "失物",
+    "axis": 2,
+    "flaw": false,
+    "packet": 1
+  },
+  {
+    "id": "E1",
+    "group": "失物",
+    "axis": 2,
+    "flaw": true,
+    "packet": 2
+  },
+  {
+    "id": "C9",
+    "group": "封口",
+    "axis": 3,
+    "flaw": false,
+    "packet": 1
+  },
+  {
+    "id": "P5",
+    "group": "封口",
+    "axis": 3,
+    "flaw": true,
+    "packet": 2
+  },
+  {
+    "id": "V6",
+    "group": "模特",
+    "axis": 3,
+    "flaw": true,
+    "packet": 1
+  },
+  {
+    "id": "W9",
+    "group": "模特",
+    "axis": 3,
+    "flaw": false,
+    "packet": 2
+  },
+  {
+    "id": "I3",
+    "group": "停靠",
+    "axis": 4,
+    "flaw": false,
+    "packet": 1
+  },
+  {
+    "id": "U8",
+    "group": "停靠",
+    "axis": 4,
+    "flaw": true,
+    "packet": 2
+  },
+  {
+    "id": "O1",
+    "group": "点灯",
+    "axis": 4,
+    "flaw": true,
+    "packet": 1
+  },
+  {
+    "id": "R1",
+    "group": "点灯",
+    "axis": 4,
+    "flaw": false,
+    "packet": 2
+  }
+]
