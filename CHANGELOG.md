@@ -2,6 +2,10 @@
 
 ## 未发布
 
+### 2026-12-30 · 分镜与电影感评测 · [#20](https://github.com/kurin0u0/Manga/issues/20)
+
+- 冻结五类叙事题、跨题材留出题、长篇分镜与独立读图标准。
+
 ### 2026-12-29 · 全彩分镜对照测试 · [#18](https://github.com/kurin0u0/Manga/issues/18)
 
 - 新增 [24 条委托判断、两项实图测试与离线计分](eval/color/README.md)，完成六张图的[对照与匿名复核](docs/color-eval/report-astra.md)。
