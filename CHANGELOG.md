@@ -2,6 +2,12 @@
 
 ## 未发布
 
+### 2026-12-30 · 四页翻页与版本验收 · [#25](https://github.com/kurin0u0/Manga/issues/25)
+
+- 核对 [#24](https://github.com/kurin0u0/Manga/pull/24) 的 41 份中英文资料，把读画结果转为[连续页方法](skills/fujimoto-color/references/sequence.md)、中文排字、色彩延续和[四条新示例](skills/fujimoto-color/examples/ticket.md)。
+- 两篇各四页的[实图试读](docs/turns/report-astra.md)发现道具来源和接戏问题。验证总分打平，跨页衔接少一项。默认保留吸收版，候选已回滚。
+- 新增[离线检查与版本选择](eval/turns/README.md)。另做一次封存的六题导演稿验收与评审辨错检查。公开资料不含原画和终验题面。
+
 ### 2026-12-29 · 全彩分镜对照测试 · [#18](https://github.com/kurin0u0/Manga/issues/18)
 
 - 新增 [24 条委托判断、两项实图测试与离线计分](eval/color/README.md)，完成六张图的[对照与匿名复核](docs/color-eval/report-astra.md)。

@@ -20,6 +20,7 @@
 node skills/fujimoto-color/scripts/check.cjs
 node skills/fujimoto-color/scripts/check.cjs --print ride/2
 node skills/fujimoto-color/scripts/check.cjs --print line/1
+node skills/fujimoto-color/scripts/check.cjs --print ticket/3
 node --test tools/color-skill.test.cjs
 ```
 
@@ -44,3 +45,9 @@ node --test tools/color-skill.test.cjs
 ## 独立对话与实图评测
 
 [首轮自评](color-eval/first-astra.md) · [修订与复测报告](color-eval/report-astra.md) · [Spec](color-eval/spec-astra.md) · [验收](color-eval/ac-astra.md) · [题目、判分与重跑](../eval/color/README.md)
+
+## 连续页与新一轮评测
+
+[从中英文漫画补进了什么](fujimoto-study/recheck-astra.md) · [《末班》四页示例](../skills/fujimoto-color/examples/ticket.md) · [《当班》《免冠》实测报告](turns/report-astra.md)
+
+[规格](turns/spec-astra.md) · [验收条件](turns/ac-astra.md) · [隔离、验证和回滚](turns/selection-astra.md) · [可复算的试验目录](../eval/turns/README.md)

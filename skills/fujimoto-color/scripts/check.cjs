@@ -3,7 +3,7 @@ const fs = require('node:fs')
 const path = require('node:path')
 const root = path.resolve(__dirname, '..')
 const read = name => fs.readFileSync(path.join(root, name), 'utf8')
-const examples = { ride: 3, variations: 2, line: 1 }
+const examples = { ride: 3, variations: 2, line: 1, ticket: 4 }
 
 function checkLinks(file, body) {
   for (const [, link] of body.matchAll(/\[[^\]]*\]\(([^)]+)\)/g)) {
