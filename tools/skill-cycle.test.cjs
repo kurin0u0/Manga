@@ -80,6 +80,7 @@ test('binary votes require different readers, concrete evidence and one full set
     ['judges.json', a => { a[0].base[0].binary = '12111' }],
     ['images.json', a => { a[1].base[0].reasons[1] = ' ' }],
     ['images.json', a => { a[1].trial = [] }],
+    ['images.json', a => { a[1].id = ' Judges1 ' }],
     ['artifacts.json', a => a[0].base.pop()],
     ['artifacts.json', a => { a[0].trial = a[0].base }],
     ['trial.json', a => { a.entry = -1 }]
@@ -138,6 +139,19 @@ test('the selected package and question hashes bind a single exam, exposing aggr
     put(dir, 'exam.json', { ...record, ...patch })
     assert.throws(() => run('verify'))
   }
+})
+
+test('a complete but failing final is recorded and cannot be re-run', t => {
+  const { run, dir, vault, fill, edit } = build(t)
+  run('freeze')
+  run('start')
+  fill()
+  edit('result.json', r => r[0].pages.pop(), vault)
+  const record = run('finish')
+  put(dir, 'exam.json', record)
+  assert.equal(record.hardErrors, 1)
+  assert.equal(run('verify').passed, false)
+  assert.throws(() => run('finish'))
 })
 
 test('private CLI rejects a changed exam without echoing any private string', t => {
