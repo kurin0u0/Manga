@@ -57,3 +57,47 @@ test('holdout, film and recall thresholds all matter', () => {
   assert.equal(gate(a,b), true)
   for (const miss of [{mean:6.49},{hold:5.99},{vision:{recall:0.84}}]) assert.equal(gate(a,{...b,...miss}),false)
 })
+
+test('a complete static picture cannot stand in for a successful cut', () => {
+  const { images,readers } = fixture()
+  for (const reader of readers) {
+    reader.find(r=>r.v==='old' && r.scene==='G').marks = [1,0,1,0,1]
+    reader.find(r=>r.v==='new' && r.scene==='G').marks = [1,2,1,2,1]
+  }
+  images.new.G = '10111100'
+  const out = evaluate(images,readers)
+  assert.equal(out.old.vision.recall,1)
+  assert.ok(out.new.vision.recall < out.old.vision.recall)
+  assert.equal(out.change.G,4)
+})
+
+test('blind decoding, exact agreement, and secondary comparisons stay separate',()=>{
+  const { images, readers }=fixture()
+  const result=evaluate(images,readers)
+  assert.deepEqual(result.agreement,{matches:60,n:60,absoluteDifference:0})
+  readers[0][0].marks[2]=0
+  assert.deepEqual(evaluate(images,readers).agreement,{matches:59,n:60,absoluteDifference:1})
+  const { comparePairs } = require('./cinematic.cjs')
+  const rows = require('../eval/cinematic/aliases.json')
+  const form = ['rq','kh','ym','tu','wx','iv'].map(pair=>({
+    pair, choice:pair[0], cue:'B',left:'左格',right:'右格',cut:'删格'
+  }))
+  assert.deepEqual(comparePairs(form,rows),{old:3,new:3,tie:0,neither:0})
+  for (const invalid of [{pair:'mu'},{choice:'b'},{left:''},{cut:''},{cue:'D'}]) {
+    assert.throws(()=>comparePairs([{...form[0],...invalid},...form.slice(1)],rows))
+  }
+  assert.throws(()=>comparePairs([...form.slice(1),form[1]],rows))
+})
+
+test('the complete recorded run replays, without extracting scores from the prompts', () => {
+  const {execFileSync}=require('node:child_process')
+  const data = JSON.parse(execFileSync(process.execPath,[require.resolve('./cinematic.cjs')]))
+  assert.deepEqual([data.old.mean,data.new.mean,data.old.hold,data.new.hold],[8.7,8.6,10,9])
+  assert.deepEqual(data.agreement,{matches:49,n:60,absoluteDifference:11})
+  assert.deepEqual(data.comparisons,{old:4,new:1,tie:1,neither:0})
+  for(const v of ['old','new']) {
+    const {tp,fp,tn,fn}=data[v].vision
+    assert.deepEqual([tp,fp,tn,fn],[54,0,18,0])
+  }
+  assert.equal(data.upgrade,false)
+})

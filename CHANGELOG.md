@@ -5,6 +5,8 @@
 ### 2026-12-30 · 分镜与电影感评测 · [#20](https://github.com/kurin0u0/Manga/issues/20)
 
 - 冻结五类叙事题、跨题材留出题、长篇分镜与独立读图标准。
+- 生成两套共 18 张图，保留两份 18 页分镜、两名读者的首读与分项证据，以及另一人六次同题比较。见[电影感报告](docs/cinematic/report-astra.md)。
+- 实验性加入[试剪、群像和跨章连续性](skills/fujimoto-color/references/cutting.md)。开发题 8.7 → 8.6，留出题 10 → 9，继续推荐上一版。
 
 ### 2026-12-29 · 全彩分镜对照测试 · [#18](https://github.com/kurin0u0/Manga/issues/18)
 

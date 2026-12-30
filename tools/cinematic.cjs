@@ -52,7 +52,7 @@ function evaluate(images, readers) {
     assert.equal(t.size,versions.length*scenes.length)
     return t
   })
-  const out = { disagreements: [] }
+  const out = { disagreements: [], agreement: { matches: 0, n: 0, absoluteDifference: 0 } }
   const dev = scenes.filter(k=>k!=='T')
   for (const v of versions) {
     const s = {}
@@ -60,6 +60,12 @@ function evaluate(images, readers) {
       const pair = tables.map(t=>t.get(v+'/'+id))
       const totals = pair.map(r=>r.total)
       const axes = Object.fromEntries(scales.map((key,i)=>[key,avg(pair.map(r=>r.marks[i]))]))
+      for (let i=0;i<scales.length;i++) {
+        const difference = Math.abs(pair[0].marks[i]-pair[1].marks[i])
+        out.agreement.n++
+        out.agreement.absoluteDifference+=difference
+        if (!difference) out.agreement.matches++
+      }
       s[id] = { totals, mean:avg(totals), axes }
       if (Math.abs(totals[0]-totals[1])>=3 ||
           scales.some((_,i)=>Math.abs(pair[0].marks[i]-pair[1].marks[i])===2)) out.disagreements.push(v+'/'+id)
@@ -73,7 +79,37 @@ function evaluate(images, readers) {
   return out
 }
 
-module.exports = { evaluate, gate, validateStory, vision, rating, scales, scenes, pages }
+function decode(map) {
+  const labels = new Map()
+  for (const v of versions) for (const scene of scenes) {
+    const alias = map[(v==='new'?'N':'O')+scene]
+    assert.ok(text(alias) && /^[a-z]$/.test(alias) && !labels.has(alias), 'invalid alias')
+    labels.set(alias,{v,scene})
+  }
+  assert.equal(Object.keys(map).length,labels.size)
+  return labels
+}
+
+function comparePairs(pairs,map) {
+  const labels = decode(map)
+  const result = { old:0, new:0, tie:0, neither:0 }
+  const seen = new Set()
+  for (const item of pairs) {
+    assert.ok(text(item.pair) && item.pair.length===2)
+    const [a,b] = [...item.pair].map(x=>labels.get(x))
+    assert.ok(a && b && a.scene===b.scene && a.v!==b.v && !seen.has(a.scene))
+    seen.add(a.scene)
+    assert.ok([item.left,item.right,item.cut].every(text))
+    assert.ok(['A','B','C','无'].includes(item.cue))
+    assert.ok([...item.pair,'相当','皆无'].includes(item.choice))
+    const key = item.choice==='相当'?'tie':item.choice==='皆无'?'neither':labels.get(item.choice).v
+    result[key]++
+  }
+  assert.equal(seen.size,scenes.length)
+  return result
+}
+
+module.exports = { evaluate, comparePairs, decode, gate, validateStory, vision, rating, scales, scenes, pages }
 if (require.main === module) {
   const read = s => require(path.join(dir,s+'.json'))
   const observations = {}
@@ -84,5 +120,14 @@ if (require.main === module) {
     assert.ok(Object.values(prompts).every(text))
     observations[v] = read(v+'/observed')
   }
-  console.log(JSON.stringify(evaluate(observations,[read('reader-1'),read('reader-2')]),null,2))
+  const readers = [read('reader-1'),read('reader-2')]
+  const map=read('aliases')
+  const labels=decode(map)
+  for (const rows of readers) for (const {alias,v,scene,keep,diagram} of rows) {
+    assert.deepEqual(labels.get(alias),{v,scene},'mismatched reader alias')
+    assert.ok(text(keep) && text(diagram), 'missing reader notes')
+  }
+  const out=evaluate(observations,readers)
+  out.comparisons=comparePairs(read('pairs'),map)
+  console.log(JSON.stringify(out,null,2))
 }

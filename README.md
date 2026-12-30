@@ -26,4 +26,4 @@
 
 [全彩分镜实测 · 两只红手套和一把黄伞](docs/color-eval/report-astra.md) · [测试题与复算方法](eval/color/README.md)
 
-[动作、喜剧、群像、静默与长篇分镜评测](docs/cinematic/spec-astra.md)
+[动作、喜剧、群像、静默与长篇分镜评测](docs/cinematic/report-astra.md) · [匿名试读与复算](eval/cinematic/README.md) · 候选未通过升级条件
