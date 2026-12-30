@@ -40,3 +40,7 @@ node --test tools/color-skill.test.cjs
 | 如何组织工具，为什么这样分 | [概要设计](color-storyboard/hld-astra.md) · [决策记录](adr/0001-portable-storyboard-astra.md) |
 | 如何处理一条委托 | [详细设计](color-storyboard/lld-astra.md) · [输入输出](color-storyboard/api-astra.md) |
 | 如何证明改动有效 | [测试设计](color-storyboard/tdd-astra.md) · [发布前检查](../tools/README.md) |
+
+## 独立对话与实图评测
+
+[首轮自评](color-eval/first-astra.md) · [修订与复测报告](color-eval/report-astra.md) · [Spec](color-eval/spec-astra.md) · [验收](color-eval/ac-astra.md) · [题目、判分与重跑](../eval/color/README.md)

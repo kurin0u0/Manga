@@ -2,6 +2,11 @@
 
 ## 未发布
 
+### 2026-12-29 · 全彩分镜对照测试 · [#18](https://github.com/kurin0u0/Manga/issues/18)
+
+- 新增 [24 条委托判断、两项实图测试与离线计分](eval/color/README.md)，完成六张图的[对照与匿名复核](docs/color-eval/report-astra.md)。
+- 按首轮错例更新小物件剪影、独立支撑点、镜像与跨格握持检查。保留场景简化造成的一项退步。
+
 ### 2026-12-29 · 彩色分镜 Skill · [#16](https://github.com/kurin0u0/Manga/issues/16)
 
 - 加入可独立复制的 `fujimoto-color`，分开交付剧本、分镜、全彩原画指令和后期说明。包括六条可提取示例和按创作问题编排的查阅表。

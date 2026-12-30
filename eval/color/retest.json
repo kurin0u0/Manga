@@ -1,0 +1,8 @@
+[
+  {"group":"C","set":"dev","bits":"0101011001011010"},
+  {"group":"C","set":"D1","bits":"111111110000"},
+  {"group":"C","set":"D2","bits":"101111110000"},
+  {"group":"A","set":"hold","bits":"10011010"},
+  {"group":"B","set":"hold","bits":"10011010"},
+  {"group":"C","set":"hold","bits":"10011010"}
+]
