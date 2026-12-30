@@ -2,6 +2,11 @@
 
 ## 未发布
 
+### 2026-12-30 · 核心区 · [#28](https://github.com/kurin0u0/Manga/issues/28)
+
+- 汇集[工具维护流程](docs/core/README.md)、[立项模板](docs/core/template-astra.md)和[可复算的版本选择](docs/core/evaluation-astra.md)，保持已验收的创作包和历史试验不变。
+- [复核第二批资料](docs/fujimoto-study/recheck-v2-astra.md)的 74 份文件，标记断页、跨版重复与未能核实版本的彩色裁图。
+
 ### 2026-12-30 · 四页翻页与版本验收 · [#25](https://github.com/kurin0u0/Manga/issues/25)
 
 - 核对 [#24](https://github.com/kurin0u0/Manga/pull/24) 的 41 份中英文资料，把读画结果转为[连续页方法](skills/fujimoto-color/references/sequence.md)、中文排字、色彩延续和[四条新示例](skills/fujimoto-color/examples/ticket.md)。

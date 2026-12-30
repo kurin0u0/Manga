@@ -22,6 +22,8 @@
 
 [默认提示词](templates/default-prompt.txt) · [矢量署名](templates/watermark.svg) · [水印与年表工具](tools/README.md)
 
+[核心区 · 需求、Spec 与迭代流程](docs/core/README.md) · [第二批资料复核](docs/fujimoto-study/recheck-v2-astra.md)
+
 [彩色分镜 Skill · 藤本树漫画研究](skills/fujimoto-color/SKILL.md) · [两页示例《开得挺稳》](skills/fujimoto-color/examples/ride.md) · [使用与安装](docs/README.md)
 
 [全彩分镜实测 · 两只红手套和一把黄伞](docs/color-eval/report-astra.md) · [测试题与复算方法](eval/color/README.md)

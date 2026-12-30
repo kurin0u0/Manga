@@ -1,5 +1,7 @@
 # 藤本树中英文漫画定向扩充读画与色板笔记（v2）
 
+> 采用下文建议前请读[逐件复核](recheck-v2-astra.md)。下文的固定占色比例、动作拍数和群像构图属于创作假设。
+
 本笔记面向本仓 `skills/fujimoto-color` 在 PR #21（`test/20-cinematic-astra`）、PR #23（`test/22-subtext-astra`）与 PR #26（`feat/25-turns-astra`）三轮实验后暴露出的具体薄弱项，以及 `docs/fujimoto-study/recheck-astra.md` 指出的语料结构缺口，基于 **v2 新增 74 张 100% 人工复核的正版中/英文样本**（覆盖《炎拳》VIZ 英文内页、《链锯人》4 组连续 3–4 页序列与 Ch. 53 官方全彩内页、《再见绘梨》连续 5 跨页与港版实体内页对照、《蓦然回首》VIZ 完整内页与《链锯人》东立 13–24 卷官方中文封面）整理而成。
 
 为避免与尚未合入 `main` 的实验分支冲突，本文独立置于 `docs/fujimoto-study/`，后续可按专题直接吸收进 `skills/fujimoto-color/references/` 下的 `sequence.md`、`direction.md`、`color.md` 与 `catalog.md`。

@@ -23,4 +23,4 @@
 
 ## 彩色分镜 Skill
 
-用户指定藤本树式演出、彩色电影感分镜或点名 `$fujimoto-color` 时，先读 [Skill 入口](skills/fujimoto-color/SKILL.md)，按需读专题。角色、原句、画幅和读序依当前作品。只要求脚本、提示词或改稿意见时，交到该步即可。实际绘图和发布仍执行上面的原稿保护与叠印流程。维护这个 Skill 时参照[单 Agent 工作流](docs/00-workflow/solo-astra.md)。
+用户指定藤本树式演出、彩色电影感分镜或点名 `$fujimoto-color` 时，先读 [Skill 入口](skills/fujimoto-color/SKILL.md)，按需读专题。角色、原句、画幅和读序依当前作品。只要求脚本、提示词或改稿意见时，交到该步即可。实际绘图和发布仍执行上面的原稿保护与叠印流程。维护这个 Skill 时先读[核心区](docs/core/README.md)，按[单 Agent 工作流](docs/00-workflow/solo-astra.md)完成立约、验证、回退或交付。
