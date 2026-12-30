@@ -1,0 +1,89 @@
+{
+  "base": {
+    "size": {
+      "entry": 2314,
+      "sequence": 1005,
+      "total": 32022,
+      "pass": true,
+      "sha256": "375c9dcc1a912fe2b6bdead42db532b73c08604ca594c864ce15acd1134834b5"
+    },
+    "problems": [],
+    "hard": true,
+    "validation": {
+      "axes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "sum": 80,
+      "agree": 40,
+      "comparisons": 40
+    },
+    "images": {
+      "axes": [
+        4,
+        2,
+        4,
+        4,
+        4
+      ],
+      "sum": 18,
+      "agree": 10,
+      "comparisons": 10
+    }
+  },
+  "trial": {
+    "size": {
+      "entry": 2353,
+      "sequence": 1056,
+      "total": 32712,
+      "pass": true,
+      "sha256": "fd0b19494f58b53bf77b16241d70560fc6d06eb6ae91a7f8187fcbc2a808402b"
+    },
+    "problems": [],
+    "hard": true,
+    "validation": {
+      "axes": [
+        16,
+        16,
+        16,
+        14,
+        16
+      ],
+      "sum": 78,
+      "agree": 40,
+      "comparisons": 40
+    },
+    "images": {
+      "axes": [
+        4,
+        2,
+        3,
+        4,
+        4
+      ],
+      "sum": 17,
+      "agree": 9,
+      "comparisons": 10
+    }
+  },
+  "layout": {
+    "pages": 8,
+    "base": 8,
+    "trial": 8
+  },
+  "checks": {
+    "hard": true,
+    "strictGain": false,
+    "validationCore": true,
+    "imageCore": false,
+    "imageVotes": false,
+    "layout": true
+  },
+  "keep": false,
+  "selected": "base",
+  "skill": "375c9dcc1a912fe2b6bdead42db532b73c08604ca594c864ce15acd1134834b5",
+  "binding": "8d833589536e0b641c231c1e681cbe220547aa3157fc242065ed521ea9bd456d"
+}

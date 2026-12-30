@@ -1,0 +1,80 @@
+[
+  {
+    "id": "R12",
+    "base": [
+      {
+        "sha256": "571cb34e631850f5ce4c36ae4535896ce11b4964ab9757c531f9902d7e8650ff",
+        "count": 3
+      },
+      {
+        "sha256": "8054dfcdcb2e4e1568e393c53be0725b09422ddf4f858fb6c3c337755bcbc22b",
+        "count": 3
+      },
+      {
+        "sha256": "84dd715ac93124fdd88d813fc14e7f86d7c8f63a2fc872eb5c31a6810d7c5268",
+        "count": 2
+      },
+      {
+        "sha256": "50fd4c0ca95d7d98e45b65f76ea61f6e39da5196a0f6edc01894a8d5efab525a",
+        "count": 2
+      }
+    ],
+    "trial": [
+      {
+        "sha256": "18dfeb791560ab32627a8436bc4626b33b8422798d44eb60d2fc57b3e028ba94",
+        "count": 3
+      },
+      {
+        "sha256": "b9e3928f95c50330a065952a76b9fa1bc59664494c53546bce48af33241952c6",
+        "count": 3
+      },
+      {
+        "sha256": "ef29f70168f38d6ba4acd244b34f0cdf411b6bae5da21ff356a4fab38e15e2e1",
+        "count": 2
+      },
+      {
+        "sha256": "2707a143673ee8451c7a289f28a5f9cff4fe72e6c672b1adf4b265f6f43b4acc",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "R13",
+    "base": [
+      {
+        "sha256": "8a5f3989f7fccb0be00434a050b29a7464b531e0b37752565c1802dbaa3430da",
+        "count": 3
+      },
+      {
+        "sha256": "015995403e516139bd9640ccc69293aa2539b9c43eab9153f56f115b14466836",
+        "count": 2
+      },
+      {
+        "sha256": "9e187d52c534fe358e86fdfbd06e00015c96f89af56a7e623bcd3d1e76a5e062",
+        "count": 2
+      },
+      {
+        "sha256": "b070d7eea03101b0fecee03f5c92006ef58a527f8c390ff959326380f5da866a",
+        "count": 2
+      }
+    ],
+    "trial": [
+      {
+        "sha256": "fc1c272c75bd55a60e30c4799189093deda10019b2580853e3e3858ef70aa0b7",
+        "count": 3
+      },
+      {
+        "sha256": "2aa32b148f43df6cf8efd9c360774f65492ff3279050a9ea211df80186e8a342",
+        "count": 2
+      },
+      {
+        "sha256": "01d5342b846048ba0e438936d6efc5775d1a742d38dc973c16e670b4570894a3",
+        "count": 2
+      },
+      {
+        "sha256": "769c3df4e0b35c90618ea2b5d53dab242009cfc45d3dd28f1e3a866b1254b7fa",
+        "count": 2
+      }
+    ]
+  }
+]

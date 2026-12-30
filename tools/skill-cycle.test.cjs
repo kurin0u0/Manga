@@ -110,6 +110,47 @@ test('strict gain, each core axis, real images and hard limits matter independen
   }
 })
 
+test('the optional panel plan is frozen, bound to each actual image and can veto a winner', t => {
+  function fixture() {
+    const ctx = build(t)
+    const {dir,run} = ctx
+    const hashes = get(dir,'artifacts.json')[0]
+    put(dir,'layout-plan.json',[{id:'T1',counts:[2,3,4,2]}])
+    const pages = v => hashes[v].map((sha256,i)=>({sha256,count:[2,3,4,2][i]}))
+    put(dir,'layouts.json',[{id:'T1',base:pages('base'),trial:pages('trial')}])
+    run('freeze')
+    return ctx
+  }
+  for (const [name,change] of [
+    ['layout-plan.json', x=>{x[0].counts[0]=3}],
+    ['layouts.json', x=>{x[0].id='other'}],
+    ['layouts.json', x=>x[0].base.pop()],
+    ['layouts.json', x=>{x[0].base[1].count=1.5}],
+    ['layouts.json', x=>{x[0].trial[0].sha256=x[0].trial[1].sha256}]
+  ]) {
+    const {edit,run}=fixture()
+    edit(name,change)
+    assert.throws(()=>run('score'))
+  }
+  const {run,edit}=fixture()
+  const good=run('score')
+  assert.equal(good.selected,'trial')
+  assert.deepEqual(good.layout,{pages:4,base:4,trial:4})
+  edit('layouts.json',a=>{a[0].trial[0].count=3})
+  const bad=run('score')
+  assert.equal(bad.selected,'base')
+  assert.equal(bad.checks.layout,false)
+  assert.deepEqual(bad.layout,{pages:4,base:4,trial:3})
+  assert.notEqual(good.binding,bad.binding)
+})
+test('a layout file cannot silently appear after a plan-free freeze', t => {
+  const {run,dir}=build(t)
+  run('freeze')
+  assert(!('layout' in run('score')))
+  put(dir,'layouts.json',[])
+  assert.throws(()=>run('score'))
+})
+
 test('the selected package and question hashes bind a single exam, exposing aggregates only', t => {
   const { run, dir, vault, pack, fill, edit } = build(t)
   run('freeze')

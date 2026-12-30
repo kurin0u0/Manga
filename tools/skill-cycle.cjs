@@ -88,8 +88,47 @@ function inspect(dir) {
   assert(text(read(dir, 'task.txt')) && text(read(dir, 'rubric.md')))
   const base = manifest(json(dir, 'base'))
   assert(base.pass)
-  const frozen = fingerprint(contract.map(n => [n, digest(dir, n)]))
-  return { qs, art, exam, base, frozen }
+  let plan = null
+  if (fs.existsSync(file(dir,'layout-plan.json'))) {
+    plan = json(dir,'layout-plan')
+    checkLabels(plan)
+    assert.deepEqual(ids(plan),ids(art))
+    plan.forEach((x,i) => {
+      fields(x,'id counts')
+      assert(Array.isArray(x.counts) && x.counts.length===art[i].pages)
+      assert(x.counts.every(n=>int(n) && n>0))
+    })
+  }
+  const inputs = plan ? [...contract, 'layout-plan.json'] : contract
+  const frozen = fingerprint(inputs.map(n => [n, digest(dir, n)]))
+  return { qs, art, exam, base, frozen, plan }
+}
+
+// A page-by-page plan is optional. Unplanned diagnostics cannot change older decisions.
+function compareLayouts(dir, plan, prints) {
+  if (!plan) {
+    assert(!fs.existsSync(file(dir,'layouts.json')), '格数表没有预先登记的契约')
+    return null
+  }
+  const actual=json(dir,'layouts')
+  checkLabels(actual)
+  assert.deepEqual(ids(actual),ids(plan))
+  const totals={pages:0,base:0,trial:0}
+  actual.forEach((x,i)=>{
+    fields(x,'id base trial')
+    const requested=plan[i].counts
+    totals.pages+=requested.length
+    for (const v of versions) {
+      assert(Array.isArray(x[v]) && x[v].length===requested.length)
+      x[v].forEach((page,j)=>{
+        fields(page,'sha256 count')
+        assert.equal(page.sha256,prints[i][v][j])
+        assert(int(page.count) && page.count>0)
+        if (page.count===requested[j]) totals[v]++
+      })
+    }
+  })
+  return totals
 }
 
 function assess(dir, fixed) {
@@ -126,10 +165,13 @@ function assess(dir, fixed) {
     hard: b.hard, strictGain: b.validation.sum > a.validation.sum,
     validationCore: core('validation'), imageCore: core('images'), imageVotes: b.images.sum >= a.images.sum
   }
+  const layout = compareLayouts(dir, fixed.plan, prints)
+  if (layout) checks.layout = layout.trial === layout.pages
   const keep = Object.values(checks).every(Boolean)
   const selected = keep ? 'trial' : 'base', skill = (keep ? b : a).size.sha256
-  const binding = fingerprint([frozen, evidence.map(n => [n, digest(dir, n)]), selected, skill])
-  return { base: a, trial: b, checks, keep, selected, skill, binding }
+  const records = layout ? [...evidence,'layouts.json'] : evidence
+  const binding = fingerprint([frozen, records.map(n => [n, digest(dir, n)]), selected, skill])
+  return { base: a, trial: b, ...(layout ? {layout} : {}), checks, keep, selected, skill, binding }
 }
 
 function passes(x) {
