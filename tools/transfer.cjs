@@ -8,7 +8,7 @@ const load=f=>JSON.parse(read(f+'.json'))
 
 function checkFiles() {
   const lock=read('rubric.md').split('\n')
-  for(const name of ['draw.txt','frame.txt','judge.txt','commissions.json','cold.txt']){
+  for(const name of ['draw.txt','frame.txt','judge.txt','commissions.json','cold.txt','order.json']){
     assert(lock.includes(sha(read(name))+'  '+name))
   }
 }
