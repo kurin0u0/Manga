@@ -91,6 +91,24 @@ test('first drawings, later proof and boxing diagnostic remain separate', () => 
   }
 })
 
+test('rectangular gutters expose two deviations invisible to prompt checks', () => {
+  const {layout,requests}=require('./evidence-layout.cjs')
+  const page=Buffer.alloc(240*240*3,60)
+  page.fill(245,240*3*110,240*3*113)
+  for(let y=113;y<240;y++) page.fill(245,(240*y+101)*3,(240*y+105)*3)
+  assert.deepEqual(layout(page,240,240),[[0,0,240,110],[0,113,101,240],[105,113,240,240]])
+  assert.equal(layout(Buffer.alloc(160*160*3,255),160,160).length,1)
+  const panels=load('layout')
+  assert.deepEqual(panels.map(x=>x.id),load('pages').map(x=>x.id))
+  for(const p of panels){
+    const [id,v,i]=p.id.split(':')
+    assert.equal(p.expected,requests[id][v][+i-1])
+    for(const [x,y,r,b] of p.boxes) assert(x>=0 && x<r && r<=1024 && y>=0 && y<b && b<=1536)
+  }
+  assert.deepEqual(panels.filter(p=>p.expected!==p.boxes.length).map(p=>[p.id,p.expected,p.boxes.length]),
+    [['T2:trial:4',2,3],['T4:trial:2',4,6]])
+})
+
 test('the palette diagnostic uses 9x9 medians and reproducible OKLab distances', () => {
   const plane=Buffer.alloc(9*9*3,148)
   plane.fill(255,0,9)
