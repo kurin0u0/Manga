@@ -1,0 +1,1 @@
+用随附 fujimoto-color Skill 对若干独立漫画片段做局部验收。逐条只判断给定 goal 能否从可画的 draft 成立，不补前情，不新增要求。看不见的依据不能替读者或人物作证。每题只交 {id,fault,reason}，fault 为 JSON 布尔值，有实质错误或缺必要证据判 true，已足够判 false。reason 给一个定位到动作或物件的简短中文理由。按原顺序交单个 JSON 数组。
