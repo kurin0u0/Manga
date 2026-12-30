@@ -83,3 +83,15 @@ test('entry routes shape and continuity checks without importing the evaluation 
   assert.match(handoff, /镜像/)
   assert.doesNotMatch(entry + handoff, /洗衣店|连指手套|砖红外套|黄色长柄伞/)
 })
+
+test('revision preserves useful silence and physical evidence without including benchmark answers', t => {
+  const { copy,run }=fixture(t)
+  const entry=fs.readFileSync(path.join(copy,'SKILL.md'),'utf8')
+  assert.ok(entry.includes('(./references/attention.md)'))
+  const file=path.join(copy,'references/attention.md')
+  const guide=fs.readFileSync(file,'utf8')
+  for (const phrase of ['等一拍','接触点','视线','删掉','保留','画外']) assert.ok(guide.includes(phrase),phrase)
+  assert.doesNotMatch(guide+entry,/后筐|刹把|门铃|灯塔|人偶服|拳套|老夫妇|电梯|清洁工/)
+  fs.renameSync(file,file+'.absent')
+  assert.match(run().stderr,/attention\.md/)
+})
