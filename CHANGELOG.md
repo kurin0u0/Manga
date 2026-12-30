@@ -2,6 +2,12 @@
 
 ## 未发布
 
+### 2026-12-30 · 画面剪辑与无提示试读 · [#22](https://github.com/kurin0u0/Manga/issues/22)
+
+- 以 #19 为基线，加入[收回无关细节和保留静默的练习](skills/fujimoto-color/references/attention.md)。
+- 六次改稿与两道独立新题，新增十张原画，保留 32 条首读、五轴评分和 96 项可见事实的匿名复核。见[第三轮报告](docs/subtext/report-astra.md)。
+- 分镜均分两组均高 0.25。首读和画面 F1 未通过，40e847a 仍为推荐版。
+
 ### 2026-12-29 · 全彩分镜对照测试 · [#18](https://github.com/kurin0u0/Manga/issues/18)
 
 - 新增 [24 条委托判断、两项实图测试与离线计分](eval/color/README.md)，完成六张图的[对照与匿名复核](docs/color-eval/report-astra.md)。
