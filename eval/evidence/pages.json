@@ -1,0 +1,114 @@
+[
+  {
+    "id": "T2:base:1",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3255740
+  },
+  {
+    "id": "T2:base:2",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3278798
+  },
+  {
+    "id": "T2:base:3",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3313905
+  },
+  {
+    "id": "T2:base:4",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3282232
+  },
+  {
+    "id": "T2:trial:1",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3549907
+  },
+  {
+    "id": "T2:trial:2",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3503338
+  },
+  {
+    "id": "T2:trial:3",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3419592
+  },
+  {
+    "id": "T2:trial:4",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3221764
+  },
+  {
+    "id": "T4:base:1",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3114212
+  },
+  {
+    "id": "T4:base:2",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3068115
+  },
+  {
+    "id": "T4:base:3",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3055539
+  },
+  {
+    "id": "T4:base:4",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3114613
+  },
+  {
+    "id": "T4:trial:1",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3211980
+  },
+  {
+    "id": "T4:trial:2",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3436757
+  },
+  {
+    "id": "T4:trial:3",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3294165
+  },
+  {
+    "id": "T4:trial:4",
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "bytes": 3297773
+  }
+]
