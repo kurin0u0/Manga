@@ -92,3 +92,10 @@
 **中文封面。** 东立[《炎拳》1–8](https://www.tongli.com.tw/BooksList.aspx?Page=1&B=JC1029)第 5、6 卷都拉近了拳与上身，颜色差别大，手势、头发也变了。[《链锯人》1–10](https://www.tongli.com.tw/BooksList.aspx?Page=2&B=JC1146)第 9 卷以冷衬暖，暖色还出现在后方。[11–12](https://www.tongli.com.tw/BooksList.aspx?Page=1&B=JC1146)可比较网格与纵深。[《再见绘梨》](https://www.tongli.com.tw/BooksList.aspx?Page=1&B=JC1283)让屏幕、天和衣服分担不同色温。[《蓦然回首》](https://www.tongli.com.tw/BooksList.aspx?Page=1&B=JC1248)以浅衣接室内。[短篇前册](https://www.tongli.com.tw/BooksList.aspx?Page=1&B=JC1258)与[后册](https://www.tongli.com.tw/BooksList.aspx?Page=1&B=JC1259)重复圆形和地平线，人物姿态却相反。把这个关系改写为同一扇窗、不同时间和不同站姿，光变有原因才换大色。
 
 **繁中解说。** [前册一处](https://home.gamer.com.tw/creationDetail.php?sn=5685374)提到短篇长度取舍，[后册两处](https://home.gamer.com.tw/creationDetail.php?sn=5687609)涉及投稿遗漏尾页和对普通故事的看法。回看自己的稿子，试着拿掉一页，再问最后一个动作还改变了什么。别把作者回忆里的页数或事故当成公式。
+
+## 再看动作的限度
+
+- [《炎拳》英文跨页](https://scrmbl.com/post/tatsuki-fujimoto-fire-punch)。举斧与触及的距离能从前景读出，旁人给出尺度。试画搬家时，先让肩膀顶上柜底，再切到旁人赶紧挪脚。
+- [《链锯人》英文第 29 话](https://entriesfromanintrovert.wordpress.com/2020/07/16/chainsaw-man-to-tame-a-dog/2/)。第 7、8 页从病房切到门外。门能挡住眼睛，挡不尽声音。缺第 9 页，不推断下一剪。
+- 《再见绘梨》[英文餐桌段](https://mangasplaining.substack.com/p/ep-105-goodbye-eri-by-tatsuki-fujimoto)和[港版第 100 页](https://home.gamer.com.tw/creationDetail.php?sn=5688332)。前一组对页左侧连续四条无字横格，后面能对上港版的一页把侧脸换成听者。保持格宽，换一个人承担等待。
+- [《蓦然回首》英文页](https://www.mangasplaining.com/blog/ep-39-look-back-by-tatsuki-fujimoto/)以练武邀约埋下飞踢，回收动作也回收关系。
