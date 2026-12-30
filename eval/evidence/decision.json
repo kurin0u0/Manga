@@ -1,0 +1,83 @@
+{
+  "base": {
+    "size": {
+      "entry": 2314,
+      "sequence": 1005,
+      "total": 32022,
+      "pass": true,
+      "sha256": "375c9dcc1a912fe2b6bdead42db532b73c08604ca594c864ce15acd1134834b5"
+    },
+    "problems": [],
+    "hard": true,
+    "validation": {
+      "axes": [
+        11,
+        12,
+        14,
+        11,
+        14
+      ],
+      "sum": 62,
+      "agree": 33,
+      "comparisons": 35
+    },
+    "images": {
+      "axes": [
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "sum": 16,
+      "agree": 10,
+      "comparisons": 10
+    }
+  },
+  "trial": {
+    "size": {
+      "entry": 2333,
+      "sequence": 1352,
+      "total": 32985,
+      "pass": true,
+      "sha256": "d0cd492b17b3e3547c3f1b097f48ed50e23641f37462342a549c9de644315f16"
+    },
+    "problems": [],
+    "hard": true,
+    "validation": {
+      "axes": [
+        13,
+        14,
+        12,
+        14,
+        14
+      ],
+      "sum": 67,
+      "agree": 34,
+      "comparisons": 35
+    },
+    "images": {
+      "axes": [
+        4,
+        3,
+        4,
+        4,
+        4
+      ],
+      "sum": 19,
+      "agree": 9,
+      "comparisons": 10
+    }
+  },
+  "checks": {
+    "hard": true,
+    "strictGain": true,
+    "validationCore": false,
+    "imageCore": true,
+    "imageVotes": true
+  },
+  "keep": false,
+  "selected": "base",
+  "skill": "375c9dcc1a912fe2b6bdead42db532b73c08604ca594c864ce15acd1134834b5",
+  "binding": "6a83346b7695f44d19eb17abbe0eadbdac1cc925ae247485ab70fc6b79d68149"
+}
