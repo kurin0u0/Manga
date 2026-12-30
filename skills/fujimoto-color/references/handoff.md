@@ -71,3 +71,4 @@ node scripts/check.cjs --print ride/2
 | `ride/3` | 试车的单张改编 |
 | `variations/1`、`variations/2` | 伞架封面、冰雕动作页 |
 | `line/1` | 《散伙》的四格整页，台词另见导演稿 |
+| `ticket/1` 至 `ticket/4` | 《末班》四页无字演出，各页单发 |
