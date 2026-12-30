@@ -152,3 +152,12 @@ test('both versions account for the same 38 pages per set, with no pooled extra 
     assert.equal(load('layouts').flatMap(g=>g[v]).reduce((n,p)=>n+p.count,0),19)
   }
 })
+
+test('the selected snapshot is bound to one isolated nine-story aggregate', () => {
+  const x=cycle('verify',root)
+  assert.equal(x.skill,load('base').sha256)
+  assert.equal(x.version,'base')
+  assert.deepEqual([x.tasks,x.pages,x.hardErrors],[9,45,0])
+  assert.deepEqual(x.axes,[18,18,18,18,18])
+  assert.deepEqual([x.sum,x.agree,x.comparisons,x.passed],[90,45,45,true])
+})
