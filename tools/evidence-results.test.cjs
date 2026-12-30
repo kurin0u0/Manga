@@ -109,6 +109,25 @@ test('rectangular gutters expose two deviations invisible to prompt checks', () 
     [['T2:trial:4',2,3],['T4:trial:2',4,6]])
 })
 
+test('same-frame retries restore the requested counts outside the decision', () => {
+  const changes=load('layout-probe'), followup=load('layout-followup'), previous=load('artifacts')
+  assert.equal(followup.length,2)
+  assert.equal(changes.length,2)
+  const firstPrints=new Set(previous.flatMap(x=>[...x.base,...x.trial]))
+  followup.forEach((q,i)=>{
+    const r=changes[i]
+    assert.deepEqual([q.id,q.page],[r.id,r.page])
+    assert.equal(q.source,item(previous,q.id).trial[q.page-1])
+    const before=item(load('layout'),q.id+':trial:'+q.page)
+    assert.notEqual(before.boxes.length,r.requested)
+    assert.equal(q.boxes.length,r.requested)
+    assert.equal(q.usedForScoring,false)
+    assert.match(q.sha256,/^[a-f0-9]{64}$/)
+    assert(!firstPrints.has(q.sha256))
+    firstPrints.add(q.sha256)
+  })
+})
+
 test('the palette diagnostic uses 9x9 medians and reproducible OKLab distances', () => {
   const plane=Buffer.alloc(9*9*3,148)
   plane.fill(255,0,9)
