@@ -44,3 +44,7 @@ node --test tools/color-skill.test.cjs
 ## 独立对话与实图评测
 
 [首轮自评](color-eval/first-astra.md) · [修订与复测报告](color-eval/report-astra.md) · [Spec](color-eval/spec-astra.md) · [验收](color-eval/ac-astra.md) · [题目、判分与重跑](../eval/color/README.md)
+
+[电影感对照报告](cinematic/report-astra.md) · [长篇分镜核读](cinematic/sequence-astra.md) · [题目与重跑](../eval/cinematic/README.md) · [验收](cinematic/ac-astra.md) · [试剪专题](../skills/fujimoto-color/references/cutting.md)
+
+本分支用于评估候选技能。复测未过升级条件，日常创作推荐[上一版 40e847a](https://github.com/kurin0u0/Manga/tree/40e847a2a4689131301f49b35b8a584aad9c4e3a/skills/fujimoto-color)。
