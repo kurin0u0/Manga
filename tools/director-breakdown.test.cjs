@@ -17,9 +17,9 @@ test('补充观察 · 胜负按两张票合到每篇再计算，平票和分歧�
 test('探索性复读只计同票篇，两人同选才判胜，平局不算形成共同偏好',()=>{
   const data=[
     {id:'a',diff:0,net:[2,2,-2]}, {id:'b',diff:0,net:[1,-1,0]},
-    {id:'c',diff:0,net:[2,-2,-2]}, {id:'d',diff:1,net:[-2,-2,-2]},
+    {id:'c',diff:0,net:[2,-2,2]}, {id:'d',diff:1,net:[-2,-2,-2]},
     {id:'e',diff:0,net:[-2,-2,-2]}
   ]
   assert.deepEqual(diagnose(data),{tied:4,distinguished:3,all:3,tradeoffs:2,
-    axes:[[2,1,1],[1,2,1],[0,3,1]],opposed:[['c'],['a']]})
+    axes:[[2,1,1],[1,2,1],[1,2,1]],opposed:[['c'],['a']]})
 })

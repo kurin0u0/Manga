@@ -73,6 +73,19 @@ function breakdown(d){
   const readerTotals=roles.pair.map((name,i)=>[name,...axis.map((_,k)=>sum(open.map(x=>x.pair[k][i])))])
   return {rows,articles,readerTotals,results}
 }
+// This is a post-hoc question about ceiling effects. The gate has already run.
+// Net 1 could be one win and a draw. Only ±2 means both readers chose a side.
+function diagnose(rows) {
+  const tied=rows.filter(x=>x.diff===0), clear=n=>Math.abs(n)===2
+  const all=tied.filter(x=>x.net.every(clear))
+  const axes=axis.map((_,i)=>{
+    const count=n=>tied.filter(x=>x.net[i]===n).length
+    return [count(2),count(-2),tied.length-count(2)-count(-2)]
+  })
+  return {tied:tied.length,distinguished:tied.filter(x=>x.net.some(clear)).length,
+    all:all.length,tradeoffs:all.filter(x=>new Set(x.net).size>1).length,axes,
+    opposed:[-2,2].map(n=>tied.filter(x=>x.net[1]===n&&x.net[2]===-n).map(x=>x.id))}
+}
 function render(d){
   const {rows,results,articles,readerTotals}=breakdown(d)
   const out=['# 从一篇追到一票','',
@@ -101,7 +114,15 @@ function render(d){
   const sign=([name,...ns])=>[name,...ns.map(signed)]
   table(['类型',...axis],articles.map(sign))
   table(['对读者',...axis],readerTotals.map(sign))
+  const z=diagnose(rows[0])
+  out.push('## 五问打平之后，两位读者还选得出来吗','',
+    '选版完成后才做这项分析，不改变判法。只取开放组两版二元总票相同的 '+z.tied+' 篇。两人都指向同一稿才算同选。','')
+  table(['维度','同选候选','同选主线','未同选'],z.axes.map((a,i)=>[axis[i],...a]))
+  out.push('有 '+z.distinguished+' 篇至少一项同选。三项各自都能形成共同偏好的 '+z.all+' 篇里，有 '+z.tradeoffs+' 篇在不同维度选中了不同版本。','',
+    '- 分镜同选主线、电影感同选候选的篇目有 '+(z.opposed[0].join('、')||'零篇')+'。',
+    '- 分镜同选候选、电影感同选主线的篇目有 '+(z.opposed[1].join('、')||'零篇')+'。','',
+    '对照要求给出删格或换序后的具体损失，仍可能鼓励读者把微小差别说得过重。以上只描述这两位对话读者，未校准偏好强度。','')
   return out.join('\n')
 }
 if(require.main===module)process.stdout.write(render(process.argv[2]))
-module.exports={split,briefSeries,which,signCheck,breakdown,render}
+module.exports={split,briefSeries,which,signCheck,breakdown,diagnose,render}
