@@ -185,7 +185,6 @@ test('A2/A7 只开考一次，改脚本或换任务、提前交稿、重复封�
 test('A2/A4 公开原契约不变，判读者实测校准，解答与读者角色不能互换',t=>{
   const {inspect}=require('./director-contract.cjs')
   const root=tmp(t), base=path.resolve(__dirname,'../eval/director'), dir=path.join(root,'director')
-  if(!fs.existsSync(path.join(base,'cases.json')))return t.skip('验证尚未公开')
   for(const f of ['director','benchmark-v3'])fs.cpSync(path.join(base,'..',f),path.join(root,f),{recursive:true})
   const original=inspect(dir)
   assert.equal(original.frozen,fs.readFileSync(path.join(dir,'freeze.sha256'),'utf8').trim())
@@ -206,4 +205,38 @@ test('A2/A4 公开原契约不变，判读者实测校准，解答与读者角�
   mutate('../benchmark-v3/cases',a=>a.pop())
   fs.appendFileSync(path.join(dir,'task.txt'),' ')
   assert.notEqual(inspect(dir).frozen,original.frozen)
+})
+
+test('A5 发卷不带版本或题号，核原稿、批次和顺序，成对票换边倒序',t=>{
+  const {inspect,json}=require('./director-contract.cjs')
+  const {issue,pack,join}=require('./director-ballot.cjs')
+  const d=path.resolve(__dirname,'../eval/director'), ctx=inspect(d), root=tmp(t)
+  const writer=(f,obj)=>fs.writeFileSync(f,JSON.stringify(obj))
+  const pair=pack(d,ctx,'pair',0),back=pack(d,ctx,'pair',1).reverse()
+  const single=pack(d,ctx,'open',0)
+  assert.deepEqual(single,pack(d,ctx,'open',1).reverse())
+  assert.deepEqual(Object.keys(single[0]).sort(),['alias','brief','pages','tests','turn'])
+  for (const [idx,p] of pair.entries()) {
+    assert.deepEqual(Object.keys(p).sort(),['L','R','alias','brief'])
+    assert.deepEqual(p.L,back[idx].R)
+    assert.deepEqual(p.R,back[idx].L)
+  }
+  assert.throws(()=>issue(d,ctx,d,'open'))
+  for(const seat of ctx.roles.open)fs.mkdirSync(path.join(root,seat))
+  issue(d,ctx,root,'open')
+  assert.throws(()=>issue(d,ctx,root,'open'))
+  for (const seat of ctx.roles.open)for(let n=1;n<=5;n++){
+    const folder=path.join(root,seat)
+    const fake=json(folder,'set-'+n).map(x=>({alias:x.alias,binary:'11110',reasons:x.tests}))
+    writer(path.join(folder,'votes-'+n+'.json'),fake)
+  }
+  const collect=()=>join(d,ctx,root,'open')
+  assert.equal(collect()[0].trial.length,20)
+  const folder=path.join(root,ctx.roles.open[0])
+  const f=path.join(folder,'votes-1.json'),a=json(folder,'votes-1')
+  writer(f,a.slice().reverse())
+  assert.throws(collect)
+  writer(f,a)
+  writer(path.join(folder,'set-1.json'),json(folder,'set-1').slice(1))
+  assert.throws(collect)
 })
