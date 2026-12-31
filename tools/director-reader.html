@@ -38,7 +38,11 @@ article{max-width:810px;margin:auto;background:#fffef9;border:1px solid var(--ha
 article .color{padding-bottom:16px;color:var(--soft);font-size:14px}
 article h3{color:var(--brick);margin:0 0 10px}
 .panel{display:grid;grid-template-columns:32px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--hair);font:500 17px/1.9 var(--serif)}
-.panel i{font:italic 20px/1.7 Georgia;color:var(--brick)}
+.panel .cut{font:italic 18px/1.5 Georgia;color:var(--brick);border:1px solid transparent;padding:0;align-self:start;min-height:34px}
+.panel .cut:hover,.panel .cut:focus-visible{background:var(--pale);border-color:var(--brick)}
+.trim{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.trim button{color:var(--brick);border-color:currentColor}
+.jump{margin:10px 0 20px}
 .paging{justify-content:center;margin:12px 0}
 .stubs{gap:5px}.stubs button{width:43px;min-height:38px;font:17px Georgia;border:0;border-radius:0;border-top:3px solid var(--hair);background:none}
 .stubs button[aria-pressed=true]{border-color:var(--brick);color:var(--brick);font-weight:bold}
@@ -98,7 +102,7 @@ const byId=id=>document.getElementById(id)
 const version=v=>v==='base'?'主线':'候选'
 const seats=['甲','乙'],screens=['导演','分镜','电影感'],axes=['人物与因果','动作接续','切口与时间','表演','色光与简繁']
 const questions=['哪一篇的选择最难替换？','删去哪一格或换序，理解会跟着变？','停顿、画外与光色让你多读出了什么？']
-const mask={},votes={},saved={},seen={},shown=new Set()
+const mask={},votes={},saved={},seen={},shown=new Set(),skipped={},cuts={}
 const opposite=v=>v==='base'?'trial':'base'
 let group=local?'art':'open',idx=0,p=0,mode=0,wide=false
 for(const [key,items] of Object.entries(all)){
@@ -198,9 +202,31 @@ function sheet(n){
   else if(group==='art')item.append(para(x.prompt))
   else {
     item.append(para(x.color,'color'))
+    const storyKey=key(),slot=storyKey+'-'+n+'-'+p
+    const hidden=skipped[slot]
+    const help=tag('div','trim')
+    const instruction=hidden===undefined?'点格号试剪一格，再读前后动作。':'试剪中 · 暂时跳过第 '+(hidden+1)+' 格。'
+    help.append(para(instruction,'muted'))
+    function cut(i){
+      if(i===undefined)delete skipped[slot]
+      else{
+        skipped[slot]=i
+        ;(cuts[storyKey]??=[]).push({side:seats[n],page:p+1,panel:i+1,afterReveal:ever.has(storyKey)})
+      }
+      const fresh=sheet(n)
+      item.replaceWith(fresh)
+      const target=fresh.querySelector('.restore')||fresh.querySelectorAll('.cut')[hidden]
+      target?.focus({preventScroll:true})
+    }
+    if(hidden!==undefined)help.append(button('补回第 '+(hidden+1)+' 格',()=>cut(),null,false,'restore'))
+    item.append(help)
     x.panels.forEach((t,i)=>{
+      if(hidden===i)return
       const r=tag('div','panel')
-      r.append(tag('i','',String(i+1).padStart(2,'0')),para(t))
+      const trim=button(String(i+1).padStart(2,'0'),()=>cut(i),null,false,'cut')
+      trim.title=seats[n]+'版 · 试着删去第 '+(i+1)+' 格'
+      trim.setAttribute('aria-label',trim.title)
+      r.append(trim,para(t))
       item.append(r)
     })
   }
@@ -356,6 +382,19 @@ function reportView(root){
   root.append(head('同题换边对读　·　候选视角',3),table(['判断','胜','负','平','净胜','两人同判'],
     d.preferences.map((x,i)=>[screens[i],x.win,x.loss,x.tie,x.net,x.agree+'/20'])))
   root.append(para('每项 20 个故事，每篇两票。两位读者的票有相关性，不能当作 40 个故事。','muted'))
+  root.append(head('回到现场',3),para('点格号临时删去一格，翻页再看。两边分别试剪，补回即可恢复。','muted'))
+  const jump=tag('div','switch jump')
+  for(const [groupName,code,caption,page] of [
+    ['open','D17','共舞 · 留出时间',5],['open','D12','候诊 · 谁看见了什么',4],
+    ['open','D08','露天电影 · 画外发生了什么',5],['art','TR21','橱窗 · 道具归属',1],
+    ['art','TR29','傍晚 · 同题两种收尾',1]]){
+    const i=all[groupName].findIndex(x=>x.id===code)
+    jump.append(button(code+' '+caption,()=>{
+      change(groupName,i)
+      if(groupName==='open'){p=page-1;showMode(2)}
+    }))
+  }
+  root.append(jump)
   root.append(head('一次终验　·　'+version(e.version),3),table(fields,[
     row('指定',e.fixed,21),row('开放',e.open,9),row('合计',e.total,30)]))
   root.append(para('仅展示汇总。读者来自同一模型的独立对话。读画和试剪用于修订 Skill，测得的是对本批判据的表现。','muted'))
@@ -376,7 +415,8 @@ function render(){
 }
 byId('save').onclick=()=>{
   const data=Object.values(votes).filter(x=>x.note||Object.keys(x.decisions).length).map(x=>({...x,readPages:seen[x.group+x.id].map(set=>[...set].map(i=>i+1))}))
-  const blob=new Blob([JSON.stringify({round:7,judgments:data},null,2)],{type:'application/json'})
+  const edits=Object.entries(cuts).map(([key,attempts])=>({key,order:mask[key],attempts}))
+  const blob=new Blob([JSON.stringify({round:7,judgments:data,edits},null,2)],{type:'application/json'})
   const a=tag('a')
   a.href=URL.createObjectURL(blob)
   a.download='我的第七轮试读.json'
