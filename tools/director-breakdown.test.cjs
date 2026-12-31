@@ -1,0 +1,15 @@
+'use strict'
+const test=require('node:test')
+const assert=require('node:assert/strict')
+const {split,briefSeries,which,signCheck}=require('./director-breakdown.cjs')
+
+test('补充观察 · 胜负按两张票合到每篇再计算，平票和分歧可区分',()=>{
+  assert.deepEqual(split([{binary:'10110'},{binary:'11100'}]),{vector:'21210',sum:6})
+  assert.equal(which('trial','R'),-1)
+  assert.equal(which('base','R'),1)
+  assert.equal(which('base','='),0)
+  assert.deepEqual(briefSeries([2,-1,0,1]),{win:2,loss:1,tie:1,net:2,leaveOne:[0,3]})
+  assert.deepEqual(signCheck([2,0,2,2]),{nonzero:3,atLeast:2,possible:8})
+  assert.deepEqual(signCheck([2,-2]),{nonzero:2,atLeast:4,possible:4})
+  assert.deepEqual(signCheck([0,0]),{nonzero:0,atLeast:1,possible:1})
+})
