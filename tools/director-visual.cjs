@@ -4,7 +4,8 @@
 const fs = require('node:fs')
 const path = require('node:path')
 const assert = require('node:assert/strict')
-const {versions, text, read, json, ids, count, unique, sha} = require('./director-contract.cjs')
+const {versions, text, read, json, ids, count, unique} = require('./director-contract.cjs')
+const {sha} = require('./turns-select.cjs')
 
 function analyse(rgb,w,h) {
   assert(Number.isSafeInteger(w) && Number.isSafeInteger(h) && w>1 && h>1)

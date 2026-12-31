@@ -1,0 +1,627 @@
+[
+  {
+    "id": "TR15",
+    "base": [
+      {
+        "page": 1,
+        "planned": 3,
+        "panels": 3,
+        "note": "石墩、路缝与小车从同侧入画。箱体从侧面看是软纸箱，闸柄与手仍隔开。",
+        "colorFraction": 0.75568,
+        "edgeFraction": 0.07733,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 4,
+        "panels": 4,
+        "note": "闸柄闭合、轮下擦痕、身体越把分三拍，末格手伸到了箱前方。",
+        "colorFraction": 0.63623,
+        "edgeFraction": 0.09173,
+        "paletteDelta": 0.27755
+      },
+      {
+        "page": 3,
+        "planned": 3,
+        "panels": 3,
+        "note": "前页手够箱沿，翻页已托碗，箱子和车轮的相对位置像是已落地，未见卡箱与继续滑动。",
+        "colorFraction": 0.52424,
+        "edgeFraction": 0.08586,
+        "paletteDelta": 0.18612
+      },
+      {
+        "page": 4,
+        "planned": 4,
+        "panels": 4,
+        "note": "摘帽塞进碗间的动作很具体，末格石墩又回到车前一段，缺退车过程。",
+        "colorFraction": 0.6317,
+        "edgeFraction": 0.08872,
+        "paletteDelta": 0.20183
+      }
+    ],
+    "trial": [
+      {
+        "page": 1,
+        "planned": 3,
+        "panels": 3,
+        "note": "车板深绿，橙衣绿巾，缺角石墩逼近。把上未见清晰闸线，木箱像大纸箱。",
+        "colorFraction": 0.67517,
+        "edgeFraction": 0.09239,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 4,
+        "panels": 4,
+        "note": "捏闸、碎砾、身体前探与空手落到箱沿可连续读。闸把下手指偏多。",
+        "colorFraction": 0.66898,
+        "edgeFraction": 0.08728,
+        "paletteDelta": 0.16237
+      },
+      {
+        "page": 3,
+        "planned": 3,
+        "panels": 3,
+        "note": "俯角看到一手在把一手托碗，箱壁变矮，撞到箱沿的余势像是放回动作。",
+        "colorFraction": 0.71317,
+        "edgeFraction": 0.06851,
+        "paletteDelta": 0.2387
+      },
+      {
+        "page": 4,
+        "planned": 3,
+        "panels": 3,
+        "note": "指尖轻探瓷碗，咬巾、把巾垫入箱角。垫好时颈上还留一段同色巾。",
+        "colorFraction": 0.6719,
+        "edgeFraction": 0.08889,
+        "paletteDelta": 0.15454
+      }
+    ]
+  },
+  {
+    "id": "TR18",
+    "base": [
+      {
+        "page": 1,
+        "planned": 4,
+        "panels": 4,
+        "note": "老匠在外、女匠在内，手接刀的方向清楚。最下面铁条挡在刀杆前。",
+        "colorFraction": 0.4357,
+        "edgeFraction": 0.11971,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 3,
+        "panels": 3,
+        "note": "钥匙孔由右移中，刀从左手放到沿上，右手再竖起，刀尖是否入螺钉没画实。",
+        "colorFraction": 0.36471,
+        "edgeFraction": 0.10799,
+        "paletteDelta": 0.13143
+      },
+      {
+        "page": 3,
+        "planned": 3,
+        "panels": 3,
+        "note": "旧照在红签上，女人先笑，男人还没抬眼，绳结从锁舌离开缺过程。",
+        "colorFraction": 0.38279,
+        "edgeFraction": 0.08503,
+        "paletteDelta": 0.14607
+      },
+      {
+        "page": 4,
+        "planned": 3,
+        "panels": 3,
+        "note": "末格比出照片里同样的手势，笑由她传给他。吊牌重又绑回锁舌，没看到谁绑的。",
+        "colorFraction": 0.36793,
+        "edgeFraction": 0.09328,
+        "paletteDelta": 0.0673
+      }
+    ],
+    "trial": [
+      {
+        "page": 1,
+        "planned": 4,
+        "panels": 4,
+        "note": "两人胸前黄铜记号、黄黑柄工具都清晰。杆与栏杆前后明确，锁芯托在掌上。",
+        "colorFraction": 0.41151,
+        "edgeFraction": 0.05126,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 3,
+        "panels": 3,
+        "note": "接手锁芯后刀尖落在后壳螺丝边，男匠手中锁芯与锁眼尚隔一段。",
+        "colorFraction": 0.41849,
+        "edgeFraction": 0.06352,
+        "paletteDelta": 0.09467
+      },
+      {
+        "page": 3,
+        "planned": 3,
+        "panels": 3,
+        "note": "翻盖露出旧牌，螺丝刀立到闩边，双双低头认出胸前同形徽记。",
+        "colorFraction": 0.39917,
+        "edgeFraction": 0.07694,
+        "paletteDelta": 0.10724
+      },
+      {
+        "page": 4,
+        "planned": 3,
+        "panels": 3,
+        "note": "红签居中，两人对视后换回工具，刀杆被栅条遮断，末格锁芯已包上纸。",
+        "colorFraction": 0.41246,
+        "edgeFraction": 0.08896,
+        "paletteDelta": 0.04536
+      }
+    ]
+  },
+  {
+    "id": "TR21",
+    "base": [
+      {
+        "page": 1,
+        "planned": 4,
+        "panels": 4,
+        "note": "隔着窗的两次近脸后才让旧方表贴上圆表，蓝胶带可识别。",
+        "colorFraction": 0.38292,
+        "edgeFraction": 0.06185,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 4,
+        "panels": 4,
+        "note": "两次抬腕间插侧身，末格瞳孔向左，橱窗表到右边仍在。",
+        "colorFraction": 0.37292,
+        "edgeFraction": 0.07197,
+        "paletteDelta": 0.0852
+      },
+      {
+        "page": 3,
+        "planned": 3,
+        "panels": 3,
+        "note": "迎来时本人已在街面，玻璃里未见可分离的反光。末格背后的持伞手来路不清。",
+        "colorFraction": 0.43736,
+        "edgeFraction": 0.11915,
+        "paletteDelta": 0.12328
+      },
+      {
+        "page": 4,
+        "planned": 3,
+        "panels": 3,
+        "note": "老人在伞下给他整领，有生活细节。最后一格表仍留在右侧，左腕再出现时并没遮表。",
+        "colorFraction": 0.41223,
+        "edgeFraction": 0.11033,
+        "paletteDelta": 0.04387
+      }
+    ],
+    "trial": [
+      {
+        "page": 1,
+        "planned": 4,
+        "panels": 4,
+        "note": "视线落在金色方表，手举旧圆表，表面和玻璃边有意分开。",
+        "colorFraction": 0.38888,
+        "edgeFraction": 0.06561,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 4,
+        "panels": 4,
+        "note": "钱包从内袋抽出加强买表的初读，末格视线忽移往身后。",
+        "colorFraction": 0.30279,
+        "edgeFraction": 0.06333,
+        "paletteDelta": 0.13738
+      },
+      {
+        "page": 3,
+        "planned": 3,
+        "panels": 3,
+        "note": "来人从车站跑近，钱包里的毕业照呼应发夹，伞向她倾过去。",
+        "colorFraction": 0.26336,
+        "edgeFraction": 0.07399,
+        "paletteDelta": 0.15581
+      },
+      {
+        "page": 4,
+        "planned": 3,
+        "panels": 3,
+        "note": "整理领带呼应旧照，他抹她额发。首格青年同时拿伞、收钱夹、露腕，画出三只手。",
+        "colorFraction": 0.32339,
+        "edgeFraction": 0.08274,
+        "paletteDelta": 0.12595
+      }
+    ]
+  },
+  {
+    "id": "TR24",
+    "base": [
+      {
+        "page": 1,
+        "planned": 3,
+        "panels": 3,
+        "note": "两个伞尖停在同条缝上，末格两枚尖端竟又在脸前，朝向变得可疑。",
+        "colorFraction": 0.32657,
+        "edgeFraction": 0.11926,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 4,
+        "panels": 4,
+        "note": "水滴、握伞分得清，末格像接吻前，男人伞带在手腕，黑伞不见。",
+        "colorFraction": 0.40248,
+        "edgeFraction": 0.09482,
+        "paletteDelta": 0.17952
+      },
+      {
+        "page": 3,
+        "planned": 4,
+        "panels": 4,
+        "note": "老人出雨幕时橘袋在空伸手对侧，接住时袋绳到了该腕，女方手已张开。",
+        "colorFraction": 0.49935,
+        "edgeFraction": 0.14857,
+        "paletteDelta": 0.16946
+      },
+      {
+        "page": 4,
+        "planned": 3,
+        "panels": 3,
+        "note": "伞面侧向摊开，伞柄方向有疑问。末格只拍衣角被勾住，留下等候。",
+        "colorFraction": 0.57791,
+        "edgeFraction": 0.14957,
+        "paletteDelta": 0.10243
+      },
+      {
+        "page": 5,
+        "planned": 3,
+        "panels": 9,
+        "note": "要求三格变九格。正中三次同机位，女人拉平他肩上的衣服。黑伞回来了。",
+        "colorFraction": 0.53595,
+        "edgeFraction": 0.12911,
+        "paletteDelta": 0.10054
+      }
+    ],
+    "trial": [
+      {
+        "page": 1,
+        "planned": 3,
+        "panels": 3,
+        "note": "一黄一白相向，伞尖在盲道交叉，第三格同框对看两只握柄的手。",
+        "colorFraction": 0.38675,
+        "edgeFraction": 0.11951,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 4,
+        "panels": 4,
+        "note": "两次同景把人挤近，鞋跟溅水接伞钩抬起，观众仍可能猜靠近或争执。",
+        "colorFraction": 0.34166,
+        "edgeFraction": 0.13357,
+        "paletteDelta": 0.09037
+      },
+      {
+        "page": 3,
+        "planned": 3,
+        "panels": 3,
+        "note": "递伞两手同框，切背面看外套上肩，再见松开的掌心。老人接伞后仍在檐下。",
+        "colorFraction": 0.3769,
+        "edgeFraction": 0.14086,
+        "paletteDelta": 0.10486
+      },
+      {
+        "page": 4,
+        "planned": 3,
+        "panels": 3,
+        "note": "她伸手解开束带，柄和杆的相接角度不稳。第三格老人在干湿分界把伞往外撑。",
+        "colorFraction": 0.42355,
+        "edgeFraction": 0.13135,
+        "paletteDelta": 0.08843
+      },
+      {
+        "page": 5,
+        "planned": 2,
+        "panels": 2,
+        "note": "前后两个同宽全景，男子步入扶梯、两人共伞。前格木钩独在老人手中，后格才连上伞杆。",
+        "colorFraction": 0.42671,
+        "edgeFraction": 0.17498,
+        "paletteDelta": 0.0728
+      }
+    ]
+  },
+  {
+    "id": "TR26",
+    "base": [
+      {
+        "page": 1,
+        "planned": 4,
+        "panels": 4,
+        "note": "铜夹离墙，灰印留下缺角，指尖摩挲，下格摄影师抬药盘寻物。",
+        "colorFraction": 0.75515,
+        "edgeFraction": 0.03536,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 5,
+        "panels": 5,
+        "note": "捡垫圈又搜空屉，药液里夹起相纸，悬滴下方仍无图像，人的表情先变。",
+        "colorFraction": 0.69125,
+        "edgeFraction": 0.04594,
+        "paletteDelta": 0.14347
+      },
+      {
+        "page": 3,
+        "planned": 2,
+        "panels": 2,
+        "note": "相片占上半大格，领口缺角夹与墙上灰印相合。夹子连钉也画进相片，悬在相纸内外难分。",
+        "colorFraction": 0.81328,
+        "edgeFraction": 0.02755,
+        "paletteDelta": 0.14673
+      },
+      {
+        "page": 4,
+        "planned": 3,
+        "panels": 3,
+        "note": "把相纸举到钉上，末格两个缺角夹同时出现。图里与图外各一枚，少了找回实体的过程。",
+        "colorFraction": 0.81335,
+        "edgeFraction": 0.03871,
+        "paletteDelta": 0.10951
+      }
+    ],
+    "trial": [
+      {
+        "page": 1,
+        "planned": 4,
+        "panels": 4,
+        "note": "空绳下贴有夹子特写，对照伸手位置后贴地找。围裙肩带上另有黑色夹。",
+        "colorFraction": 0.56163,
+        "edgeFraction": 0.04157,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 4,
+        "panels": 4,
+        "note": "摸到纽扣，翻围裙，再由水滴接镊子挑纸。前页在绳下的铜夹照已消失。",
+        "colorFraction": 0.59487,
+        "edgeFraction": 0.04977,
+        "paletteDelta": 0.16002
+      },
+      {
+        "page": 3,
+        "planned": 2,
+        "panels": 2,
+        "note": "湿照里咬线的人领上别铜夹，指尖与镊子夹纸，切到摄影师垂眼和肩带上的黑夹。",
+        "colorFraction": 0.58091,
+        "edgeFraction": 0.03614,
+        "paletteDelta": 0.17778
+      },
+      {
+        "page": 4,
+        "planned": 3,
+        "panels": 3,
+        "note": "相片回到盘里，她拿肩带上的黑夹去晾照，嘴咬围裙，一头咬线一头咬布。",
+        "colorFraction": 0.49559,
+        "edgeFraction": 0.04321,
+        "paletteDelta": 0.12958
+      }
+    ]
+  },
+  {
+    "id": "TR28",
+    "base": [
+      {
+        "page": 1,
+        "planned": 4,
+        "panels": 4,
+        "note": "三人分在布、轮、绳上，轮刹翻起木屑还在，切到拉绳人的咬牙。",
+        "colorFraction": 0.42722,
+        "edgeFraction": 0.06321,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 4,
+        "panels": 4,
+        "note": "推景片、踩闸、接皮箱依次交代，板从贴幕高板变矮拱面，箱子最后由两人分抬。",
+        "colorFraction": 0.35279,
+        "edgeFraction": 0.06553,
+        "paletteDelta": 0.06303
+      },
+      {
+        "page": 3,
+        "planned": 4,
+        "panels": 4,
+        "note": "箱挡住拱洞，白手套空开给手势，拉绳出力，末格仅见幕脚离地。",
+        "colorFraction": 0.30915,
+        "edgeFraction": 0.07222,
+        "paletteDelta": 0.08901
+      },
+      {
+        "page": 4,
+        "planned": 2,
+        "panels": 2,
+        "note": "幕上提，观众、木景箱、倒桌纵深排开。银发人换边爬到轮旁，白手套还没够到杯。",
+        "colorFraction": 0.37375,
+        "edgeFraction": 0.07798,
+        "paletteDelta": 0.16444
+      },
+      {
+        "page": 5,
+        "planned": 3,
+        "panels": 3,
+        "note": "切观众席同机位三拍。白杯露出、手套探出、只剩水迹；桥景和箱刚好藏住台心。",
+        "colorFraction": 0.36063,
+        "edgeFraction": 0.07387,
+        "paletteDelta": 0.10884
+      }
+    ],
+    "trial": [
+      {
+        "page": 1,
+        "planned": 4,
+        "panels": 4,
+        "note": "全景交代绳、景片、黑布分工，脚踩轮刹，手势落在拉绳人的视野内。",
+        "colorFraction": 0.26521,
+        "edgeFraction": 0.07592,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 4,
+        "panels": 4,
+        "note": "鞋底贴刹再贴轮，手推景片、脚撑地，光头人已抱起红箱。板面纹样从石拱变裸木。",
+        "colorFraction": 0.23678,
+        "edgeFraction": 0.07533,
+        "paletteDelta": 0.10357
+      },
+      {
+        "page": 3,
+        "planned": 4,
+        "panels": 4,
+        "note": "双手托箱再滑入景片下，裸手退出。倒数第二格黄手套像接在同一袖口，末格拉绳者正抬头。",
+        "colorFraction": 0.32655,
+        "edgeFraction": 0.08397,
+        "paletteDelta": 0.11132
+      },
+      {
+        "page": 4,
+        "planned": 2,
+        "panels": 2,
+        "note": "幕起，从观众反方向看见台心倒桌和茶汤，下一格趴地的人捏到杯耳，推景者仍看杯。",
+        "colorFraction": 0.2663,
+        "edgeFraction": 0.06803,
+        "paletteDelta": 0.12239
+      },
+      {
+        "page": 5,
+        "planned": 3,
+        "panels": 3,
+        "note": "台前演员把热茶放上红箱，黄指尖贴得很近。反打仍有倒桌、手中空杯，箱顶却只剩碟缘。",
+        "colorFraction": 0.38385,
+        "edgeFraction": 0.07048,
+        "paletteDelta": 0.16398
+      }
+    ]
+  },
+  {
+    "id": "TR29",
+    "base": [
+      {
+        "page": 1,
+        "planned": 4,
+        "panels": 4,
+        "note": "婚照和戒指确定关系，电扇和橙带醒目。门口两脚穿鞋，旁边另多一只同款。",
+        "colorFraction": 0.60151,
+        "edgeFraction": 0.09545,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 3,
+        "panels": 3,
+        "note": "汗滴、半插的电源和地上四个空印引出停顿，墙影轮廓与印的关系还待看。",
+        "colorFraction": 0.60028,
+        "edgeFraction": 0.06364,
+        "paletteDelta": 0.22902
+      },
+      {
+        "page": 3,
+        "planned": 4,
+        "panels": 4,
+        "note": "柜内半侧整齐的男衣和另一半空痕，地上钥匙与婚戒，手伸向另一枚。",
+        "colorFraction": 0.39734,
+        "edgeFraction": 0.07071,
+        "paletteDelta": 0.27788
+      },
+      {
+        "page": 4,
+        "planned": 3,
+        "panels": 3,
+        "note": "切到妻子拆箱。三联镜的轮廓与空墙影接上，抓起衣架咬开绳，神情意外地轻。",
+        "colorFraction": 0.54958,
+        "edgeFraction": 0.09465,
+        "paletteDelta": 0.43598
+      },
+      {
+        "page": 5,
+        "planned": 3,
+        "panels": 3,
+        "note": "同景三次，风吹脸、转空位、再回头，橙带系点从左跳右再跳回。",
+        "colorFraction": 0.30876,
+        "edgeFraction": 0.08455,
+        "paletteDelta": 0.32855
+      },
+      {
+        "page": 6,
+        "planned": 3,
+        "panels": 3,
+        "note": "戒指手触钮又悬起，末格松手回座，空椅和被吹起的帘留在大块墙下。",
+        "colorFraction": 0.38981,
+        "edgeFraction": 0.07828,
+        "paletteDelta": 0.10202
+      }
+    ],
+    "trial": [
+      {
+        "page": 1,
+        "planned": 4,
+        "panels": 4,
+        "note": "夫妻身份先凭金戒和两份甜筒猜，末格一份插在衬衫袋，既滑稽又有融化的时限。",
+        "colorFraction": 0.42092,
+        "edgeFraction": 0.05231,
+        "paletteDelta": null
+      },
+      {
+        "page": 2,
+        "planned": 3,
+        "panels": 3,
+        "note": "递出绿甜筒，空了半格很有效。后格手已落在凳子上方，绿色那支没有落点。",
+        "colorFraction": 0.36071,
+        "edgeFraction": 0.03973,
+        "paletteDelta": 0.23979
+      },
+      {
+        "page": 3,
+        "planned": 4,
+        "panels": 4,
+        "note": "婚照、鱼钥匙、将咬未咬的冰淇淋和半空衣柜，视线落到窗下橙车。",
+        "colorFraction": 0.5236,
+        "edgeFraction": 0.08344,
+        "paletteDelta": 0.23598
+      },
+      {
+        "page": 4,
+        "planned": 3,
+        "panels": 3,
+        "note": "持双筒探窗接搬家车，车内裙装和搬镜女子发色、红眼镜串起前页婚照。",
+        "colorFraction": 0.56086,
+        "edgeFraction": 0.07636,
+        "paletteDelta": 0.06549
+      },
+      {
+        "page": 5,
+        "planned": 3,
+        "panels": 3,
+        "note": "同一窗框和手留住车开走的时间。奶滴越过戒指，他先舔手，没追出去。",
+        "colorFraction": 0.42579,
+        "edgeFraction": 0.06371,
+        "paletteDelta": 0.1035
+      },
+      {
+        "page": 6,
+        "planned": 4,
+        "panels": 4,
+        "note": "冰箱内外光色分开，把另一份直立在冰格，门没合上。首格第二支甜筒像悬着。",
+        "colorFraction": 0.65976,
+        "edgeFraction": 0.06047,
+        "paletteDelta": 0.34412
+      }
+    ]
+  }
+]
