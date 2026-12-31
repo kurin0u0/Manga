@@ -10,6 +10,10 @@
 
 想看英文漫画内页的观察如何落到一个新故事，可以先读[车厢末页](../skills/fujimoto-color/references/readings.md)，再看[《散伙》](../skills/fujimoto-color/examples/line.md)。两位修车师傅划线分家，打气筒的软管却还横在中间。
 
+## 看分镜工作流和题库
+
+从[作者看稿与单人维护流程](inventory/workflow-astra.md)开始。下载[交互页](inventory/workflow-astra.html)即可离线试删一格、翻页、恢复，再查哪些故事还可以练。另有[三批研究材料与七轮用量](inventory/ledger-astra.md)和[公开复算](inventory/replay-astra.md)。
+
 ## 使用与安装
 
 - **在本仓库**　用支持 Agent Skills 的客户端打开包含本次改动的目录。项目入口 `.agents/skills/fujimoto-color` 指向同一份 [skills/fujimoto-color](../skills/fujimoto-color/)。若检出环境不保留符号链接，可直接让 Agent 读取 SKILL.md。

@@ -2,6 +2,11 @@
 
 ## 未发布
 
+### 2026-12-31 · [分镜用量和工作流 #38](https://github.com/kurin0u0/Manga/issues/38)
+
+- [按用途核账](docs/inventory/ledger-astra.md)，区分参考图件、实画、训练故事、已知验证和已退役终验。附固定快照的[复算方法](docs/inventory/replay-astra.md)。
+- 参照 CharADEs 整理[作者看稿与工具维护流程](docs/inventory/workflow-astra.md)。支持试删一格、翻页、复原和用量试算。保留原先的 Skill 与评测门槛。
+
 ### 2026-12-30 · 核心区 · [#28](https://github.com/kurin0u0/Manga/issues/28)
 
 - 汇集[工具维护流程](docs/core/README.md)、[立项模板](docs/core/template-astra.md)和[可复算的版本选择](docs/core/evaluation-astra.md)，保持已验收的创作包和历史试验不变。
