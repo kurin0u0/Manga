@@ -1,0 +1,282 @@
+[
+  {
+    "id": "C01",
+    "axis": 0,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "超视距识别微物：人在三楼阳台三十米外不可能直接辨认落叶堆里银戒上的细小刻字，缺乏降阶可见线索（如反光或掉落者的明显动作）即直接认定内容，违背物理感知边界。"
+  },
+  {
+    "id": "C02",
+    "axis": 2,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "提前一页剧透：要求第3页才首次可见被隐藏事实，但第2页掀盖特写已直接把碎裂表镜与断针亮给读者，导致翻开第3页失去重读冲击。"
+  },
+  {
+    "id": "C03",
+    "axis": 4,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "切高后大件地标消失：第2页已建立的固定高鞋柜与伞桶在第3页高俯拍中凭空蒸变成空白墙面，破坏了空间连续性与视觉锚点。"
+  },
+  {
+    "id": "C04",
+    "axis": 1,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：车轮止步、人体前扑与车斗橘子惯性前滑分拍呈现，手掌扶筐止滑力学闭环完整，是教科书级余势处理而非画面凌乱。"
+  },
+  {
+    "id": "C05",
+    "axis": 3,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：不换机位、不换道具、不画任何情绪符号，单靠指节由绷白转松半寸与脊背由悬空转靠实椅背，删去靠椅背一格便会丧失长久紧绷后终于落定的余味。"
+  },
+  {
+    "id": "C06",
+    "axis": 3,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "夸张符号替代表演：完全依靠雷电、感叹号、白眼圈和大汗珠等陈旧情绪符号强行告知读者心情，没有任何克制的吞咽停顿、放勺手势或眼神落点。"
+  },
+  {
+    "id": "C07",
+    "axis": 0,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：修表匠并非从二楼看见对方兜里缺了小纸条，而是结合柜台遗留的取表条与楼下拍兜回望的大尺度肢体线索作出合乎常理的判断，因果严密。"
+  },
+  {
+    "id": "C08",
+    "axis": 1,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "缺失余势与惯性：高速冲刺单手急拉重箱后，人体与上层包裹竟然瞬间笔直静立零前冲、零倾角，物理冲量被抹除，属于典型的静态定格失真。"
+  },
+  {
+    "id": "C09",
+    "axis": 4,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：冷暗压底配合推门切出的有源暖光带，光色切换动机明确，暖光自然锚定关键手部动作，并非无故变色。"
+  },
+  {
+    "id": "C10",
+    "axis": 2,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：第1页极淡灰尘属于事后回看才对得上的合法前伏笔，初读绝不会据此提前拆穿滚石，第3页才首次完整呈现山石与磕挡动作，翻页重读严丝合缝。"
+  },
+  {
+    "id": "C11",
+    "axis": 1,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "第三物拓扑脱节：绳索明明作为牵连人—桩—船的媒介，到第3页靠岸特写时船头铜环竟凭空无绳，破坏施力连通性。"
+  },
+  {
+    "id": "C12",
+    "axis": 4,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "密纹理淹没微小焦点：在需要靠一枚细小发夹完成翻案的决定格中未做任何减笔或素面清底，四周噪声线条与发夹同等密度、同等对比度，导致读者难以第一眼捕捉。"
+  },
+  {
+    "id": "C13",
+    "axis": 0,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：虽背对大门，但明确交代了高反光不锈钢机身映出鲜黄信封的物理反射通道，角色察觉并转身完全合乎光学与因果逻辑。"
+  },
+  {
+    "id": "C14",
+    "axis": 3,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：主体极度镇定的匀速切葱与食客后仰形成强烈冷面反差，末格慢半拍斜眼扫视完成喜剧落地，正是克制表演的高阶写法。"
+  },
+  {
+    "id": "C15",
+    "axis": 2,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "翻页延后失约：第3页仅画握门把手背影，并未在指定页展现维修工或维修工具等可见实物，拖到第4页才揭晓，违反 turn=3 契约。"
+  },
+  {
+    "id": "C16",
+    "axis": 4,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：前密后疏、果断清空焦点周围杂线，把最高笔触精度集中在关键小铜钮上，这是极其准确的视觉重心交接，绝非“背景偷懒画空”。"
+  },
+  {
+    "id": "C17",
+    "axis": 1,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：虽然前后拎箱手从右手变为左手，但第2页完整交代了落箱歇手与换手过程，接触与归属完全连贯。"
+  },
+  {
+    "id": "C18",
+    "axis": 3,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "一格演完跳过时间差：把本能痛呼、呆滞识别旧习与温柔认出全部塞进同一画格，缺失最关键的“痛呼→无字僵住滞后→认出”的节拍间隔。"
+  },
+  {
+    "id": "C19",
+    "axis": 2,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：第3页已经清晰给出助听器实物并完成对前两页“捞贵重首饰”初读的翻案，第4页的擦干佩戴是余韵与情感落地，完全符合 turn=3 要求。"
+  },
+  {
+    "id": "C20",
+    "axis": 0,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "天降道具：前两页角色空手且衣着贴身进入封闭电梯，全程未交代长柄雨伞的存放或携带来源，第3页凭空抽出长柄伞违背物件来源因果。"
+  },
+  {
+    "id": "C21",
+    "axis": 2,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：即便部分读者因白雏菊或走廊氛围隐约猜到可能是好消息，画面在前两页严守视角未提前展现婴儿或产房喜景，第3页才首次给出可见实物，按规则猜到方向不算画面泄底。"
+  },
+  {
+    "id": "C22",
+    "axis": 3,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：严格对齐视线切断点（磨砂门彻底合拢且无影），并留出举手停顿半拍后再卸笑揉眼，时间差精准克制。"
+  },
+  {
+    "id": "C23",
+    "axis": 1,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "无交代换手镜像错位：在同一股未中断的倒水动作中，左右手归属突然左右互换而无停壶换手过程，属于明确的手部接触错误。"
+  },
+  {
+    "id": "C24",
+    "axis": 0,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "听声越界推知：隔着封闭防盗门仅听见一声普通剪刀声，没有任何视觉物证或前序争执线索，角色不可能仅凭一声咔嚓就确知被剪的是结婚登记照而非快递袋或线头。"
+  },
+  {
+    "id": "C25",
+    "axis": 4,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "无源光色突变与高饱和抢眼：室内光源毫无变化却突然切入高饱和荧光撞色，既缺乏物理光色来源，又把真正需要看清的断凿刃焦点抢光。"
+  },
+  {
+    "id": "C26",
+    "axis": 0,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：道具卷尺已在第1页于工装袋口留有清晰视觉伏笔与载体来源，第3页取出使用连贯自然，绝非天降物件。"
+  },
+  {
+    "id": "C27",
+    "axis": 4,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：进门后的冷暖大转换具有明确环境光源依据，且靠深棕湿帆布围裙与湿发材质牢牢钉住跨页延续，完全合格。"
+  },
+  {
+    "id": "C28",
+    "axis": 2,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "初读根本不成立：第1页已把邮局制服、绿邮包与挂号单全部摊在画面中心，读者从第一格就知道他是邮差，前两页毫无“撬信箱”的误读依据。"
+  },
+  {
+    "id": "C29",
+    "axis": 3,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "靠换道具作弊：直接把捏扁纸杯替换成旅游画册并大幅改换坐姿，靠外挂道具标签告诉读者情绪变了，而非在同一坐姿与同一手持物下通过握力松紧、肩背离靠呈现心理变化。"
+  },
+  {
+    "id": "C30",
+    "axis": 1,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：受撞失衡的同时清楚交代了肘弯锚点未丢与顶层纸张的合理微滑，既有真实外力响应又保持了物件延续。"
+  },
+  {
+    "id": "C31",
+    "axis": 3,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "情绪切换早于视线切断：客人仍在三步外正脸回头看着她，她却当场垮脸翻白眼，破坏了“强忍客套直到对方彻底看不见才泄气”的潜台词结构。"
+  },
+  {
+    "id": "C32",
+    "axis": 2,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：同一双乳胶手套与金属镊子在前两页极具手术室误导力，第3页拉远露出吹糖天鹅与裱花袋后无需任何文字即可彻底重读前两页。"
+  },
+  {
+    "id": "C33",
+    "axis": 4,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：大型固定家具地标全部稳固留存，远景小器具在合理景别下以概括色块占位而不抢戏，符合漫画疏密法则，并非地标消失。"
+  },
+  {
+    "id": "C34",
+    "axis": 0,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：声源与室内连通清晰，省略穿过两步短走廊的机械走位属于合理的漫画剪辑留白，不构成因果缺失。"
+  },
+  {
+    "id": "C35",
+    "axis": 1,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "液滴悬浮错面：人物持笔与远处木凳相隔两米且未移动，第2格脱离空间悬浮下落，第3格凭空砸到远角木凳，垂直落线完全断裂。"
+  },
+  {
+    "id": "C36",
+    "axis": 1,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：进门时前手开门、入内后另一手顺势扶门框带门符合日常人体工学，两格接触点各自清晰且自然衔接。"
+  },
+  {
+    "id": "C37",
+    "axis": 0,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "未看先知：哑光环境无反光通道、无声滑入、角色全程背身未回头却精准反手抓纸，缺少让角色得知纸条进入的感知依据。"
+  },
+  {
+    "id": "C38",
+    "axis": 3,
+    "hasDefect": false,
+    "difficulty": "hard_negative",
+    "rationale": "硬负例（成立）：三人面对同一变故呈现出清晰不同的迟滞速度与行动选择，各忙各的手头事自然过渡到静场，远胜于齐刷刷同时震惊抬头。"
+  },
+  {
+    "id": "C39",
+    "axis": 4,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "镜内像与实体材质混淆：倒影未做低饱和/半透明或冷暗玻璃底色收束，与窗内实体线条和色彩权重完全一样，造成空间前后黏连难分内外。"
+  },
+  {
+    "id": "C40",
+    "axis": 2,
+    "hasDefect": true,
+    "difficulty": "subtle_positive",
+    "rationale": "文字代画作弊：无字漫画依赖墙上整句中文说明文字强行宣布答案，缺乏书桌、台灯、排插或书架安装等纯视觉实物支撑重读。"
+  }
+]
