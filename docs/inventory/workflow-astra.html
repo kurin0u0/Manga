@@ -1,0 +1,1361 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>漫画分镜工作流 · 第七轮资料盘点</title>
+<style>
+:root{--paper:#f8f7f2;--card:#fffefa;--ink:#182f2e;--weak:#526565;--teal:#006956;--light:#d9ebe1;--line:#d3dbd4;--red:#a03720;--tint:#fff0e6;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 "PingFang SC","Microsoft Yahei","Noto Sans CJK SC",system-ui,sans-serif;letter-spacing:.01em}
+button,input,select,textarea{font:inherit;color:inherit}
+button,.btn{appearance:none;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:7px;line-height:1.5;padding:.6em 1em;font-weight:600;text-decoration:none;transition:background .16s,border-color .16s}
+button:hover,.btn:hover{border-color:var(--teal);background:#f0f6ef}
+:focus-visible{outline:3px solid #c47522;outline-offset:3px}
+[hidden]{display:none!important}
+b,strong{font-weight:700}
+a{color:var(--teal);text-underline-offset:4px}
+p,h1,h2,h3,figure{margin:0}
+h1{font-size:clamp(29px,3.1vw,45px);letter-spacing:-.045em;line-height:1.3;margin:8px 0 12px}
+h2{font-size:21px;letter-spacing:-.02em;line-height:1.35}
+h3{font-size:17px}
+small,.muted{color:var(--weak)}
+.small,small{font-size:13px}
+.numeral,.mono,.stepnum{font-family:var(--mono);letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.em{color:var(--teal)}
+.warn{color:var(--red)}
+.primary,.primary:hover{color:white;background:var(--teal);border-color:var(--teal)}
+.primary:hover{background:#004f43}
+.ghost{background:none;border:0;color:var(--teal)}
+.wrap{width:min(1260px,92%);margin-inline:auto}
+header{background:var(--card);border-bottom:1px solid var(--line)}
+.bar,.row,.brand,.actions,.tabs,.stats,.key,.hero,.spread,.node-head{display:flex;align-items:center}
+.bar,.spread,.hero{justify-content:space-between}
+.bar{min-height:74px;gap:20px}
+.brand{font-size:19px;font-weight:800;letter-spacing:-.035em;gap:11px}
+.brand svg{width:32px;height:32px}
+.tabs{align-self:stretch;gap:clamp(14px,2vw,40px)}
+.tabs button{background:none;border:0;border-radius:0;color:var(--weak);position:relative;padding:0 .2em;height:100%;font-weight:500}
+.tabs button[aria-current=page]{color:var(--teal);font-weight:700}
+.tabs button[aria-current=page]:after{content:"";height:3px;background:var(--teal);position:absolute;inset:auto 0 -1px}
+.tabs button:hover{color:var(--teal)}
+.date{display:flex;gap:10px;align-items:center;font:13px var(--mono);color:var(--weak)}
+.edition{border:1px solid var(--line);font-size:12px;padding:2px 5px;border-radius:4px;font-weight:700}
+main{padding:32px 0 22px}
+.eyebrow{font-size:13px;color:var(--teal);font-weight:700;letter-spacing:.09em}
+.hero{gap:28px;margin-bottom:26px;align-items:flex-end}
+.hero p{color:var(--weak);font-size:16px}
+.hero .actions{margin-bottom:4px}
+.actions{gap:10px;flex-wrap:wrap}
+.actions>*{white-space:nowrap}
+.stats{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:16px 0;align-items:stretch;margin-bottom:23px}
+.stat{flex:1;padding:0 23px}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat .row{gap:12px;margin-bottom:5px}
+.numeral{font-size:34px;font-weight:600;letter-spacing:-.055em;line-height:1.08}
+.stat b{font-size:16px}
+.stat p{font-size:13px;color:var(--weak)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.box+.box,.block{margin-top:20px}
+.boxhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px;flex-wrap:wrap}
+.boxhead h2{display:flex;align-items:center;gap:12px}
+.key{font-size:13px;color:var(--weak);gap:16px;flex-wrap:wrap}
+.key span{display:flex;align-items:center;gap:6px}
+.dot{display:inline-block;width:9px;height:9px;background:var(--teal);border-radius:50%}
+.dot.stop{background:var(--red)}
+.dot.pending{border:1px dashed var(--weak);background:transparent}
+.map{display:grid;grid-template-columns:100px repeat(5,minmax(0,1fr));grid-template-rows:26px repeat(3,78px);column-gap:clamp(17px,3.1vw,50px);row-gap:19px;position:relative;padding:0 16px 12px 0}
+.band{grid-column:1/-1;background:#f4f6f2;margin:-8px -8px -8px -8px;border-radius:6px;z-index:0}
+.band.even{background:#f2f4f2}
+.axis{z-index:1;text-align:center;font-size:13px;color:var(--weak);align-self:center;white-space:nowrap}
+.axis b{color:#748a80;margin-right:6px;font-size:12px}
+.role{z-index:1;padding-left:13px;align-self:center;font-size:15px;font-weight:700;color:#38504a}
+.role small{font-size:12px;display:block;font-weight:400}
+.node{z-index:2;align-self:center;text-align:left;position:relative;padding:9px 12px;min-height:66px;background:var(--card);line-height:1.45;border:1px solid #aec5b8;border-radius:7px}
+.node-head{font-size:15px;gap:8px}
+.stepnum{font-size:12px;color:var(--teal)}
+.node small{display:block;font-size:12.5px;font-weight:400;letter-spacing:0;margin-top:3px}
+.node.pending{border-style:dashed;background:#fafbf9;border-color:#a8b2b2;color:#667473}
+.node.pending .stepnum{color:#667473}
+.node.stop{background:var(--tint);border-color:#c86a49;color:var(--red)}
+.node.stop small,.node.stop .stepnum{color:var(--red)}
+.node[aria-pressed=true]{color:#fff;background:var(--teal);border-color:var(--teal)}
+.node[aria-pressed=true] :is(small,.stepnum){color:#e5fbef}
+.node.stop[aria-pressed=true]{color:var(--red);border-color:var(--red);background:#ffe6d6;box-shadow:0 0 0 2px #fff,0 0 0 4px #b85033}
+.node.stop[aria-pressed=true] :is(small,.stepnum){color:var(--red)}
+#arrows{position:absolute;inset:0;z-index:1;width:100%;height:100%;pointer-events:none;overflow:visible}
+.mapnote{z-index:1;align-self:center;color:var(--weak);text-align:center;font-size:13px;grid-column:4/6;grid-row:2}
+.mapnote strong{display:block;color:var(--teal);font-weight:600}
+.insight{display:grid;grid-template-columns:1fr 1.6fr 1.3fr;gap:23px;border-top:1px solid var(--line);margin:12px 0 0;padding-top:17px;align-items:start}
+.insight p{font-size:14px}
+.insight h3{font-size:18px;margin-top:4px}
+.insight .eyebrow{display:block;margin-bottom:3px;font-size:12px}
+#stepsNav{display:flex;align-items:center;justify-content:flex-start;gap:8px;margin-top:9px;flex-wrap:wrap}
+#stepsNav button{font-size:13px;padding:5px 10px}
+.details{font-size:14px;color:var(--weak);margin-top:18px}
+summary{cursor:pointer;color:var(--teal);font-weight:600}
+details p,details table{margin-top:10px}
+footer{font-size:13px;color:var(--weak);padding:14px 0 30px}
+footer .wrap{padding-top:17px;border-top:1px solid var(--line);display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+footer a{margin-right:15px}
+
+.pair{display:grid;grid-template-columns:1.45fr 1fr;gap:19px;align-items:start}
+.pair>.box{margin:0}
+.pill{display:inline-block;background:var(--light);color:var(--teal);border-radius:4px;padding:3px 8px;font-size:13px;font-weight:600}
+.pill.amber{background:var(--tint);color:var(--red)}
+.switch{display:flex;gap:8px;flex-wrap:wrap}
+.switch button{font-weight:500;padding:7px 13px;font-size:14px}
+.switch button[aria-pressed=true],.choice[aria-pressed=true]{background:var(--light);color:#034c3e;border-color:var(--teal)}
+hr{height:1px;background:var(--line);margin:18px 0;border:0}
+#brief{font-size:18px;line-height:1.7;font-weight:600;margin:12px 0 5px}
+.shot{display:grid;grid-template-columns:60px 1fr;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:6px;margin:8px 0;padding:16px 18px;min-height:92px}
+.shotcode{font:600 13px var(--mono);color:var(--teal)}
+.shot.target{border-color:#67917e;background:#f0f5ed}
+.shot p{line-height:1.85}
+.shot.cut{border:1px dashed #ca8265;background:#fff7f0;color:var(--red);min-height:44px;padding:6px 18px;font-size:13px}
+.shot.cut .shotcode{color:var(--red)}
+#preview .actions{margin-top:14px}
+.control{border:1px solid var(--line);padding:14px;border-radius:7px;margin:14px 0}
+.control label{line-height:1.7;font-weight:600;display:flex;gap:8px;align-items:flex-start}
+#specTarget{font-size:16px;margin-bottom:8px}
+.hint{border-left:3px solid var(--teal);padding:8px 15px;background:#f0f6f2;margin:15px 0;font-size:14px}
+input,textarea,select{border:1px solid #b1c4ba;border-radius:6px;padding:.55em .75em;background:white;max-width:100%}
+input[type=checkbox]{accent-color:var(--teal);width:18px;height:18px;flex-shrink:0;margin:4px 0}
+textarea{width:100%;resize:vertical;min-height:84px;display:block;margin:8px 0 0}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 9px;vertical-align:middle;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--weak);font-size:13px}
+thead{background:#f5f6f1}
+tbody tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.graph{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.graph .box{margin:0}
+.gauge{height:8px;background:#e4e9e1;border-radius:4px;overflow:hidden}
+.gauge span{height:100%;display:block;background:#2c886d;border-radius:4px}
+.gauge.warm span{background:#c66c45}
+.risk{display:grid;grid-template-columns:1fr 125px 54px;gap:14px;align-items:center;font-size:14px;margin:15px 0}
+#shelf details{border-top:1px solid var(--line);padding:13px 0;margin:0}
+#shelf summary{display:flex;align-items:center;gap:14px;color:var(--ink);font-weight:500}
+#shelf summary .mono{color:var(--teal);font-size:13px}
+#shelf summary .pill{margin-left:auto;text-align:center;flex-shrink:0}
+#shelf summary:after{content:"＋";color:var(--teal)}
+#shelf details[open] summary:after{content:"−"}
+#shelf details p{margin-left:50px;color:var(--weak)}
+.searches{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0}
+.searches label,.form label{font-size:14px;color:var(--weak)}
+.searches select,.searches input{margin-left:5px}
+.form{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin:15px 0}
+.form input,.form select{display:block;width:100%;margin-top:5px}
+#mode{display:grid;gap:10px}
+.choice{display:grid;gap:12px;align-items:center;grid-template-columns:1fr auto;text-align:left;padding:15px}
+.choice span small{display:block;margin-top:5px;font-weight:400;white-space:normal}
+.choice b{font-size:24px;font-family:var(--mono)}
+#plate{display:flex;align-items:center;height:42px;gap:3px;border-radius:6px;overflow:hidden;margin:14px 0}
+#plate span{height:100%;display:grid;place-items:center;font:bold 15px var(--mono)}
+#calc .numeral{font-size:45px}
+#trace{font-size:14px;line-height:1.8}
+button[disabled]{opacity:.48;cursor:default}
+@media(min-width:1100px){.hero h1{line-height:1.2}.node-head{font-size:16px}}
+@media(max-width:1130px){
+  .wrap{width:94%}.map{grid-template-columns:85px repeat(5,minmax(0,1fr));column-gap:24px;padding-right:14px}.node{padding:8px}.node small{font-size:12px}.node-head{font-size:14px;gap:6px}.stat{padding:0 17px}.role{padding-left:6px}.role small{font-size:11px}.hero .actions .ghost{display:none}
+}
+@media(max-width:950px){
+  .date{display:none}.bar{min-height:66px}.stat .row{gap:8px}.stat b{font-size:14px}.stat p{font-size:12px}.stat{padding:0 12px}
+  .map{column-gap:19px;grid-template-columns:65px repeat(5,minmax(0,1fr))}.role{font-size:13px}.role small,.node .stepnum{display:none}.node small{font-size:11px}.node-head{font-size:13px}.node{padding:6px 7px}.axis{font-size:12px}.axis b{display:none}.insight{grid-template-columns:.9fr 1.2fr 1.1fr;gap:15px}
+  .pair,.graph{grid-template-columns:1fr}.hero{align-items:start;flex-direction:column;gap:12px}.hero br{display:none}.shot{min-height:60px}
+}
+@media(max-width:760px){
+  .wrap{width:92%}.bar{flex-wrap:wrap;gap:3px;padding-top:14px}.brand{font-size:17px}.brand svg{width:26px;height:26px}.date{display:flex;font-size:12px}.tabs{order:3;width:100%;justify-content:space-between;gap:0;height:53px}.tabs button{font-size:14px}
+  main{padding-top:22px}.hero{margin-bottom:16px}.hero p{font-size:14px}.hero .actions .ghost{display:inline-block}.actions{gap:6px}.actions button{font-size:14px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;padding:0;margin-bottom:16px}.stat{padding:13px}.stat+.stat{border:0}.stat:nth-child(even){border-left:1px solid var(--line)}.stat:nth-child(n+3){border-top:1px solid var(--line)}.numeral{font-size:30px}.stat .row{flex-wrap:wrap;gap:7px}.stat p{font-size:12px}
+  .box{padding:16px}h2{font-size:19px}h3{font-size:16px}.stepnum,.node .stepnum{display:inline}
+  .map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:10px;padding:0}
+  .map .axis,.map .role,.map .mapnote,.map .band,#arrows{display:none}
+  .node{grid-area:auto!important;align-self:stretch;min-height:72px;padding:9px;display:flex;flex-direction:column;justify-content:center}
+  .node small{font-size:12px}.node-head{font-size:14px}.node:after{content:attr(data-owner);font-size:11px;order:-1;margin-bottom:3px;opacity:.83;font-weight:500}.insight{grid-template-columns:1fr;gap:10px;padding-top:10px}
+  #stepInfo{scroll-margin-top:10px}
+  .shot{grid-template-columns:1fr;gap:6px;padding:12px}.shot.cut{grid-template-columns:auto 1fr;padding:8px 10px}
+  th,td{padding:8px 4px;font-size:12px}.searches label{display:flex;flex-direction:column;gap:4px;flex:1;min-width:120px}.searches input,.searches select{width:100%;margin:0}.risk{grid-template-columns:1fr 70px 46px;gap:8px;font-size:13px}.box+.box{margin-top:15px}.pair>.box,.graph .box{margin:0}
+  #shelf summary{font-size:14px;gap:8px}#shelf details p{margin-left:0}.pill{font-size:12px;padding:3px 6px}.form{gap:10px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{body{background:white}.bar{min-height:42px}.tabs,.hero .actions,#stepsNav,footer button{display:none}.view[hidden]{display:none!important}.box{break-inside:avoid}.wrap{width:98%}*{print-color-adjust:exact}}
+
+.graph+.box,.pair+.box{margin-top:20px}
+#stories{display:grid;grid-template-columns:repeat(2,1fr)}
+#preview .hero{align-items:center}
+#preview .hero p{font-size:15px}
+@media(max-width:1050px){#preview .hero{align-items:start;flex-direction:column;gap:12px}}
+@media(max-width:760px){
+  h1{font-size:clamp(23px,6.55vw,29px);line-height:1.45;text-wrap:balance}
+  .stat p{font-size:11.8px;text-wrap:balance}
+  .stat{padding:12px 10px}
+  .stat b{font-size:13px}
+  #stories{width:100%}
+  #stories button{font-size:13px;padding:8px 3px}
+  .map .node .node-head{gap:5px}
+  .shot p{font-size:14px}
+}
+@media(max-width:365px){.stat p{font-size:11px}.node small{font-size:11px}.hero .actions .ghost{display:none}.stat b{font-size:12px}.node{padding:7px}.node-head{font-size:13px}.small{font-size:12px}}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="7" fill="#006956"/><path d="M6 6H30V15H6Z M6 18H15L12 30H6Z M18 18H30V30H15Z" fill="#fffefa"/><circle cx="25" cy="11" r="2.5" fill="#b44d2b"/></svg>
+      分镜工作台
+    </div>
+    <nav class="tabs" aria-label="工作台页面">
+      <button data-view="flow" aria-current="page">工作流</button>
+      <button data-view="preview">删格试读</button>
+      <button data-view="stock">资料与题库</button>
+      <button data-view="calc">算下一轮</button>
+    </nav>
+    <div class="date"><span class="edition">R07</span>2026.12.31</div>
+  </div>
+</header>
+<main class="wrap">
+<noscript>交互试读需要在浏览器中打开此文件并启用 JavaScript。第七轮 50 个训练故事中，43 个未实画，登记的新盲题剩余 0 个。</noscript>
+<section class="view" id="flow">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">第七轮回看　/　导演、分镜与电影感</div>
+      <h1>先用旧稿查动作，再决定补什么</h1>
+      <p>两版实画的动作项都只过了 <b class="warn">2 / 14</b> 票。可先试「拉人出坑」，再换「搬钢琴」看谁在承重。</p>
+    </div>
+    <div class="actions"><button class="ghost" data-go="calc">算要补几题</button><button class="primary" data-go="preview">试着删一格　→</button></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="row"><span class="numeral">50</span><b>训练故事</b></div><p>沿用 28 个，新增 22 个</p></div>
+    <div class="stat"><div class="row"><span class="numeral em">43</span><b>本轮未实画</b></div><p>全部试写，7 个画过双版</p></div>
+    <div class="stat"><div class="row"><span class="numeral">41</span><b>公开回归题</b></div><p>开放 20 道，指定 21 道</p></div>
+    <div class="stat"><div class="row"><span class="numeral warn">0</span><b>剩余新盲题</b></div><p>30 道终验已全部用过</p></div>
+  </div>
+  <figure class="box">
+    <figcaption class="boxhead">
+      <h2>从读者误读到选版 <span class="pill">点步骤看依据</span></h2>
+      <div class="key"><span><i class="dot"></i>已执行</span><span><i class="dot stop"></i>本轮停点</span><span><i class="dot pending"></i>未进入</span></div>
+    </figcaption>
+    <div class="map" id="map" aria-label="按流程适配的泳道图">
+      <div class="band" style="grid-row:2"></div>
+      <div class="band even" style="grid-row:3"></div>
+      <div class="band" style="grid-row:4"></div>
+      <div class="role" style="grid-area:2/1">作者与读者<small>判断方向</small></div>
+      <div class="role" style="grid-area:3/1">维护者<small>单人开发</small></div>
+      <div class="role" style="grid-area:4/1">分开核验<small>按职责隔离</small></div>
+      <div class="mapnote" style="grid-column:4/6;grid-row:2"><strong>两个版本分别交首稿，先读后揭晓</strong>只验选定包一次。过线才交作者试读。</div>
+      <svg id="arrows" aria-hidden="true"></svg>
+    </div>
+    <div class="insight" id="stepInfo" aria-live="polite">
+      <div><span class="eyebrow" id="who"></span><h3 id="where"></h3><div id="stepsNav"></div></div>
+      <div><span class="eyebrow">第七轮的证据</span><p id="proof"></p></div>
+      <div><span class="eyebrow">往哪里走</span><p id="route"></p></div>
+    </div>
+  </figure>
+  <details class="details"><summary>流程从 CharADEs 借了哪些做法</summary>
+    <p>从<a target="_blank" rel="noopener" href="https://github.com/kurin0u0/CharADEs/blob/5f68a6cd26e632b58ab79751c7f0c9005a404d5c/docs/00-workflow/collaboration-flow.webp">原泳道图</a>借来按需补件、提案比对、独立审阅和未通过时退回。漫画由一名维护者写两种剪法。两遍自查都属作者判断，匿名读稿和终验保管另外隔离。图中简化了角色，范围确认指本轮任务范围，作者实读尚未发生。</p>
+    <p>从<a target="_blank" rel="noopener" href="https://github.com/kurin0u0/CharADEs/blob/5f68a6cd26e632b58ab79751c7f0c9005a404d5c/docs/01-requirements/project-spec-opus.md">口述、预览和回滚</a>借来短规格、最小改动和当场恢复。<a target="_blank" rel="noopener" href="https://github.com/kurin0u0/CharADEs/blob/5f68a6cd26e632b58ab79751c7f0c9005a404d5c/docs/preview-recall/r1-results-astra.md">提示找回</a>用 12 对合成片段和 8 个反例，三条入模路径共 72 次调用。<a target="_blank" rel="noopener" href="https://github.com/kurin0u0/CharADEs/blob/5f68a6cd26e632b58ab79751c7f0c9005a404d5c/docs/mandarin-asr/neutral-results-astra.md">普通话难例</a>用 5 句话各两种声音。两者都能用少量样本检验具体失误。任务和价格不同，不能由此推出漫画的成本。</p>
+  </details>
+</section>
+<section class="view" id="preview" hidden>
+  <div class="hero">
+    <div><div class="eyebrow">创作流程　/　公开文字分镜</div><h1>少了这一格，你还会等吗</h1>
+    <p>先看完整一页，只抽掉中间一格，翻页前记下第一反应。可以随时还原。</p></div>
+    <div class="switch" id="stories"><button data-case="D17" aria-pressed="true">D17　周年舞</button><button data-case="D12" aria-pressed="false">D12　候诊室</button><button data-case="TR36" aria-pressed="false">TR36　拉人出坑</button><button data-case="TR10" aria-pressed="false">TR10　搬钢琴</button></div>
+  </div>
+  <div class="pair">
+    <article class="box">
+      <div class="spread"><span class="eyebrow" id="sceneId"></span><span class="pill" id="mark"></span></div>
+      <p id="brief"></p><p class="muted small" id="context"></p>
+      <hr>
+      <div class="spread"><h3 id="page"></h3><span class="small muted">从上至下读</span></div>
+      <div id="shots"></div><p id="color" class="muted small"></p>
+      <div class="actions"><button id="cut"></button><button id="turn" class="primary"></button><button class="ghost" id="reset">还原此段</button></div>
+      <p id="trace" class="hint" role="status"></p>
+    </article>
+    <aside class="box">
+      <span class="eyebrow">01　短规格</span><p id="specTarget"></p><p id="fixed" class="muted small"></p>
+      <div class="control"><label><input type="checkbox" id="confirm">我只想试删这一格，其他格子不动</label><small>只影响此页预览。原稿始终保留。</small></div>
+      <span class="eyebrow">02　先写你的读法</span><p id="ask"></p>
+      <label class="small muted" for="thought">随手记，可留空。切换故事各自保留，刷新后清空。</label>
+      <textarea maxlength="500" id="thought" placeholder="我以为接下来会……因为……"></textarea>
+      <hr>
+      <details id="reveal"><summary id="revealTitle">03　看第七轮两位读者怎么选</summary>
+        <p id="resultText"></p><div id="historyMemo"><p class="muted small">历史票比较完整主线和原候选。这次删格只供你试读，不计入历史分数。</p>
+        <p><a href="https://github.com/kurin0u0/Manga/blob/8846c457aeb68ec40adda24d556d1ef2b0dd3944/eval/director/preferences.json" target="_blank" rel="noopener">查原始偏好票 ↗</a></p></div>
+      </details>
+      <p class="details"><button class="ghost" data-go="flow">← 返回工作流</button></p>
+    </aside>
+  </div>
+</section>
+
+<section class="view" id="stock" hidden>
+  <div class="hero">
+    <div><div class="eyebrow">资料盘点　/　中英文版与原创练习</div><h1>哪些还能用，哪些已经用过</h1>
+      <p>研究图件、原创故事、画过的页和读者投票各有分母。点击训练条目查看委托。</p></div>
+    <button data-go="calc" class="primary">算下一轮　→</button>
+  </div>
+  <div class="graph">
+    <div class="box">
+      <div class="boxhead"><h2>研究资料</h2><span class="pill">152 份文件</span></div>
+      <table><thead><tr><th>批次</th><th class="num">文件</th><th class="num">封面</th><th class="num">后记</th><th class="num">标题框</th><th class="num">其余</th></tr></thead>
+      <tbody id="files"></tbody></table>
+      <p class="hint">110 份包含内页、跨页和局部，《链锯人》占 63 份。港版餐桌页与英文跨页有重合。文件数不能换算成独立故事或完整页数。</p>
+      <details class="details"><summary>为什么 14 段连续证据还缺着</summary>
+        <p>152 个文件合计 61,292,017 字节。三批清单、私库文件名与大小、已取回原件都对得上，字节摘要互异。其余图件按作品分为《链锯人》63、《蓦然回首》16、《再见绘梨》16、《炎拳》11、《17–21》4、《22–26》0。</p>
+        <p>只计同版、确知翻阅顺序、连续可核的 5–15 页。《链锯人》第 29 话定位在第 7、8、10、11 页，缺第 9 页。封面不能推断全彩连续页。先核 01 举斧、03 镜前、06 餐桌、09 电视墙。可在授权阅读器记录页格。</p>
+        <p><a href="https://github.com/kurin0u0/Manga/blob/8846c457aeb68ec40adda24d556d1ef2b0dd3944/docs/01-requirements/v3-intake-astra.md" target="_blank" rel="noopener">核对 14 段缺项，其中 2 段官方连续彩色 ↗</a></p>
+      </details>
+    </div>
+    <div class="box">
+      <div class="boxhead"><h2>训练故事的实画覆盖</h2><span class="pill">7 / 50</span></div>
+      <p class="small muted">按原报告的四类风险分别统计，条长表示已画比例。</p>
+      <div id="risks"></div>
+      <p class="hint">动作与人物感知两组还有 <b>9 + 14 = 23</b> 个故事可练。它们已有试写，适合查问题。这里的未画仅指第七轮。</p>
+      <a class="small" href="https://github.com/kurin0u0/Manga/blob/8846c457aeb68ec40adda24d556d1ef2b0dd3944/docs/director/training-astra.md" target="_blank" rel="noopener">看第七轮的原始分组 ↗</a>
+    </div>
+  </div>
+  <div class="box">
+    <div class="boxhead"><h2>四轮使用记录</h2><span class="small muted">主验证与额外指定对照分开统计</span></div>
+    <table><thead><tr><th>轮次</th><th class="num">训练</th><th class="num">主验证</th><th class="num">压力对照</th><th class="num">已验</th><th class="num">未用</th></tr></thead><tbody id="rounds"></tbody></table>
+    <details class="details"><summary>为什么不能把每轮题数直接加起来</summary>
+      <p>训练 87 次、公开验证 60 次。R5 继承 R4 的 10 个主题，R6 沿用 R5 的 4 条训练及 7 个旧验证题族。按明确接续，147 次登记至多合为 126 个主题。其他历史改写仍可能重合。早三轮的任务不同，仅在实画账中合看。</p>
+      <p>#34 的 28 个训练族、21 道指定题和 21 道封存均在 #37 出现。另加 22 个训练、20 道开放和 9 道盲验。70 + 51 = 121，含百题和额外 21 道压力对照。40 个辨错片段交给 12 席，也仍是 40 段。</p>
+      <p>54 次终验合计 279 个文字页。R4 的 6 题来自 5 个制作问题。R5 至 R7 共 48 个公开题族摘要互异。仅凭标识无法证明剧情机关独立。旧终验题不再用于调优或再验。</p>
+    </details>
+  </div>
+<div class="box">
+    <div class="boxhead"><h2>哪一组题还能分出两版差异</h2><span class="pill">按篇对照</span></div>
+    <p class="small muted">每篇每版取两人各五问的合计。下表只看同一篇的两版分数是否不同。</p>
+    <table style="margin-top:14px">
+      <thead><tr><th>第七轮</th><th class="num">候选高</th><th class="num">相同</th><th class="num">主线高</th><th class="num">有差异</th></tr></thead>
+      <tbody id="contrast"></tbody>
+    </table>
+    <p class="hint">开放稿只 1 篇拉开差距。两版都满分的 19 篇里，有 10 篇让两席都把分镜与电影感选给不同版本。实画即使总分不同，动作也可能同样失手。</p>
+    <details class="details">
+      <summary>按五项展开，查分数在哪一步相同</summary>
+      <table><thead><tr><th>有分差的篇数</th><th class="num">因果</th><th class="num">动作</th><th class="num">切口</th><th class="num">表演</th><th class="num">色光</th></tr></thead><tbody id="axes"></tbody></table>
+      <p>VA10 的因果少一票，表演多一票，合计掩盖了变化。七篇实画的动作有六篇双零、一篇双满。两端都难选版。先查谁在接触、哪一刻承重、谁仍在动。</p>
+      <p>三组题型、难度和判读任务不同。本次对照不能估计新故事的改善概率、实画的因果效果或样本价值排名。</p>
+    </details>
+  </div>
+  <div class="box" id="library">
+    <div class="boxhead"><h2>50 个训练故事</h2><strong id="numFound" class="em" role="status"></strong></div>
+    <div class="searches">
+      <label>实画状态<select id="artFilter"><option value="unseen">本轮未实画</option><option value="all">全部</option><option value="drawn">已画双版</option></select></label>
+      <label>风险<select id="riskFilter"><option value="">全部风险</option></select></label>
+      <label>查找<input id="query" type="search" placeholder="题号、物件或动作"></label>
+      <button id="clear" class="ghost">显示全部</button>
+    </div>
+    <div id="shelf"></div>
+  </div>
+</section>
+<section class="view" id="calc" hidden>
+  <div class="hero"><div>
+    <div class="eyebrow">下一轮　/　用量试算</div><h1>只为这次决定补题</h1>
+    <p>先选目标，再单算需要画几张。这里不发起采集、出图或考试。</p></div>
+    <button data-go="stock">回到题库　→</button>
+  </div>
+  <div class="pair">
+    <div class="box">
+      <div class="boxhead"><h2>需要几个新故事</h2><span class="small muted">右侧为新增数</span></div>
+      <div id="mode"></div>
+      <p class="details">新故事要由独立保管人查重，换色、改名、换页或重画沿用同一故事。正式立项需预先固定验证、盲验和选版标准。</p>
+    </div>
+    <div class="box">
+      <div class="boxhead"><h2 id="modeTitle"></h2><span class="pill" id="scale"></span></div>
+      <div class="row" style="gap:13px"><span class="numeral em" id="add"></span><b>个新增故事</b></div>
+      <div id="plate"></div>
+      <p id="formula" class="small"></p>
+      <p id="caveat" class="hint" aria-live="polite"></p>
+      <h3>单独算实画量</h3>
+      <div class="form">
+        <label>实画故事数<input type="number" id="nStory" min="0" max="50" step="1" value="0"></label>
+        <label>每篇页数<select id="nPage"><option>4</option><option>5</option><option>6</option></select></label>
+        <label>版本数<select id="nArm"><option value="2">2 个版本</option><option value="1">1 个版本</option></select></label>
+        <label>每张单价（可选）<input type="number" id="rate" min="0" max="1000000" step="any" placeholder="留空只算张数"></label>
+      </div>
+      <div class="actions"><button id="one" class="small">试算一篇四页双版</button><button id="zero" class="ghost small">只读旧稿</button></div>
+      <p id="price" class="hint" role="status"></p>
+      <p class="small muted">只估同页数首稿。未含失败、重试、修图、文本推理与人力。没有历史价格记录，金额沿用输入的货币单位。</p>
+    </div>
+  </div>
+  <div class="box">
+    <div class="boxhead"><h2>七轮新增的实验图</h2><span class="pill">共 153 张</span></div>
+    <table><thead><tr><th>轮次</th><th class="num">张数</th><th style="width:30%">相对用量</th><th>范围</th></tr></thead>
+      <tbody id="artCount"></tbody>
+    </table>
+    <p class="details">第七轮占 64 / 153，约 41.8%。七轮的试读记录与本地实验图逐轮对齐。后 3 轮另核 101 个公开完整图像摘要。第七轮文字稿共 609 页，含两版验证 450 页与选定包终验 159 页。训练实画另计，二者分母不同。</p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+<div>离线快照　·　仅在当前页面试读　·　无上传，无自动保存</div>
+<div><a href="https://github.com/kurin0u0/Manga/blob/8846c457aeb68ec40adda24d556d1ef2b0dd3944/docs/director/report-astra.md" target="_blank" rel="noopener">第七轮报告 ↗</a><a href="https://github.com/kurin0u0/Manga/issues/38" target="_blank" rel="noopener">盘点 #38 ↗</a><a href="https://github.com/kurin0u0/CharADEs/blob/5f68a6cd26e632b58ab79751c7f0c9005a404d5c/docs/00-workflow/collaboration-process-opus.md" target="_blank" rel="noopener">CharADEs 原流程 ↗</a></div>
+</div></footer>
+
+<script>
+"use strict"
+const data={
+  "batches": {
+    "1": {
+      "other": 14,
+      "note": 3,
+      "cover": 24
+    },
+    "2": {
+      "other": 61,
+      "cover": 13
+    },
+    "3": {
+      "other": 35,
+      "title": 1,
+      "cover": 1
+    }
+  },
+  "byWork": {
+    "17–21": {
+      "other": 4,
+      "note": 1,
+      "cover": 1
+    },
+    "22–26": {
+      "note": 2,
+      "cover": 1
+    },
+    "再见绘梨": {
+      "cover": 2,
+      "other": 16,
+      "title": 1
+    },
+    "炎拳": {
+      "cover": 8,
+      "other": 11
+    },
+    "蓦然回首": {
+      "other": 16,
+      "cover": 1
+    },
+    "链锯人": {
+      "other": 63,
+      "cover": 25
+    }
+  },
+  "artNew": [
+    6,
+    18,
+    10,
+    18,
+    21,
+    16,
+    64
+  ],
+  "artDigests": 101,
+  "history": {
+    "rounds": {
+      "4": {
+        "train": 10,
+        "validation": 4,
+        "score": [
+          40,
+          40
+        ],
+        "sealed": 6,
+        "used": 6,
+        "pages": 30,
+        "exam": 57,
+        "passed": true
+      },
+      "5": {
+        "train": 14,
+        "validation": 7,
+        "score": [
+          62,
+          67
+        ],
+        "sealed": 9,
+        "used": 9,
+        "pages": 45,
+        "exam": 72,
+        "passed": false
+      },
+      "6": {
+        "train": 13,
+        "validation": 8,
+        "score": [
+          80,
+          78
+        ],
+        "sealed": 9,
+        "used": 9,
+        "pages": 45,
+        "exam": 90,
+        "passed": true
+      },
+      "7": {
+        "train": 50,
+        "validation": 20,
+        "score": [
+          198,
+          200
+        ],
+        "sealed": 30,
+        "used": 30,
+        "pages": 159,
+        "exam": 221,
+        "passed": false
+      }
+    },
+    "distinctTags": 48,
+    "priorTrain": 28,
+    "inherited": [
+      10,
+      4
+    ],
+    "moved": 7,
+    "publicUses": 60,
+    "distinctText": 60,
+    "stress": 21,
+    "rehearsal": 50,
+    "unseen": 0
+  },
+  "r7": {
+    "doublePerfect": [
+      "D01",
+      "D03",
+      "D04",
+      "D05",
+      "D06",
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17",
+      "D18",
+      "D19",
+      "D20"
+    ],
+    "opposite": [
+      "D01",
+      "D03",
+      "D04",
+      "D09",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D19"
+    ],
+    "overlap": [
+      "D01",
+      "D03",
+      "D04",
+      "D09",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D19"
+    ],
+    "net": [
+      10,
+      -6,
+      -8
+    ],
+    "fixedScores": [
+      155,
+      151
+    ],
+    "artAction": [
+      2,
+      2
+    ],
+    "artCases": 7,
+    "pageCounts": [
+      120,
+      120,
+      105,
+      105
+    ],
+    "calibration": [
+      40,
+      12
+    ],
+    "selected": "base",
+    "risks": {
+      "支点、余势、状态": {
+        "all": 10,
+        "drawn": [
+          "TR15"
+        ],
+        "available": [
+          "TR02",
+          "TR07",
+          "TR10",
+          "TR12",
+          "TR14",
+          "TR17",
+          "TR34",
+          "TR36",
+          "TR38"
+        ]
+      },
+      "谁能知道、怎样知道": {
+        "all": 16,
+        "drawn": [
+          "TR18",
+          "TR26"
+        ],
+        "available": [
+          "TR01",
+          "TR04",
+          "TR05",
+          "TR06",
+          "TR08",
+          "TR09",
+          "TR19",
+          "TR20",
+          "TR22",
+          "TR23",
+          "TR25",
+          "TR32",
+          "TR37",
+          "TR41"
+        ]
+      },
+      "最普通的另一种解释": {
+        "all": 21,
+        "drawn": [
+          "TR21",
+          "TR24",
+          "TR28",
+          "TR29"
+        ],
+        "available": [
+          "TR03",
+          "TR11",
+          "TR13",
+          "TR16",
+          "TR27",
+          "TR30",
+          "TR33",
+          "TR35",
+          "TR39",
+          "TR40",
+          "TR43",
+          "TR44",
+          "TR45",
+          "TR47",
+          "TR48",
+          "TR49",
+          "TR50"
+        ]
+      },
+      "反复和跳时": {
+        "all": 3,
+        "drawn": [],
+        "available": [
+          "TR31",
+          "TR42",
+          "TR46"
+        ]
+      }
+    }
+  },
+  "discrimination": {
+    "judges": {
+      "n": 20,
+      "wins": 1,
+      "loss": 0,
+      "cancel": [],
+      "changed": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "bothPerfect": [
+        20,
+        19,
+        20,
+        20,
+        20
+      ],
+      "bothZero": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "fixed-judges": {
+      "n": 21,
+      "wins": 3,
+      "loss": 5,
+      "cancel": [
+        "VA10"
+      ],
+      "changed": [
+        5,
+        1,
+        0,
+        3,
+        1
+      ],
+      "bothPerfect": [
+        10,
+        17,
+        21,
+        3,
+        18
+      ],
+      "bothZero": [
+        4,
+        3,
+        0,
+        14,
+        1
+      ]
+    },
+    "images": {
+      "n": 7,
+      "wins": 5,
+      "loss": 1,
+      "cancel": [],
+      "changed": [
+        2,
+        0,
+        3,
+        0,
+        2
+      ],
+      "bothPerfect": [
+        4,
+        1,
+        2,
+        3,
+        2
+      ],
+      "bothZero": [
+        1,
+        6,
+        2,
+        4,
+        3
+      ]
+    }
+  }
+}
+const scenes={
+  "D17": {
+    "brief": "几十年来，一对夫妻每逢结婚纪念日都回当初办喜酒的地方跳舞。",
+    "pages": [
+      {
+        "page": 5,
+        "color": "斜阳落到膝上，深褐裤管投下紫影。红布鞋的毛边、黑鞋面弯折的小裂口各留几笔。",
+        "panels": [
+          "正面宽格，圆柱下两人并排坐回长凳。丈夫低头揉膝盖，妻子用一把小叉子分开最后一块蛋糕。",
+          "同机位，空盒里躺着两把叉子。丈夫已弯下腰，一手伸向凳下的拐杖。",
+          "贴地，右边的红布鞋斜伸过来，正压住左边黑鞋的鞋尖。上方半只手还停在杖柄旁。"
+        ]
+      },
+      {
+        "page": 6,
+        "color": "夕阳把水磨石照成淡橘色，蓝燕子的碎石粒闪着光。机器背阴面一整片青，银发边缘暖白。",
+        "panels": [
+          "贴地同景，红鞋撤回，黑鞋紧跟过去，搭住红鞋尖。拐杖还在凳下。",
+          "窄横格，两双鞋跟抵着地，四个鞋尖齐齐往左摆，蓝燕子从右边露出来。",
+          "大格从洗衣机顶那对瓷兔身后望下去。圆柱旁两位老人仍坐着，脸颊挨在一处。他的左手和她的右手在胸前搭着舞架，四只脚尖已经齐齐摆向右边。"
+        ]
+      }
+    ]
+  },
+  "D12": {
+    "brief": "拳赛散场后，刚分出胜负的两名成年拳手在同一间候诊室里等着看病。",
+    "pages": [
+      {
+        "page": 4,
+        "color": "顶灯在绿椅座上各压一条白弧。黄棉布下鼻尖投出橄榄色小影，冰袋里的蓝白碎冰渐沉在袋底。",
+        "panels": [
+          "三条等宽横格，正对四把联椅。左端寸头蒙在黄背心里，右端卷毛举着冰袋，眼睛望着诊室。",
+          "原位，寸头没动。卷毛坐到了靠里一座，冰袋垂在膝间。",
+          "原位，还空着的一座也坐上了卷毛。冰袋搁在他刚空出的座上。他低头朝布底下看，寸头缠着白带的左手在两人膝间摊开。"
+        ]
+      },
+      {
+        "page": 5,
+        "color": "青白灯下两层白棉绕手带有灰蓝汗印，黑衣袖压在后面。黄背心被光照得很薄，瘀青暗紫。",
+        "panels": [
+          "特近，卷毛一手从下兜住寸头的左肘，一手握在缠带的腕口。寸头的指头弯进掌心。",
+          "正面半身，卷毛欠起身，寸头的左肘升到肩高，鼻尖从黄领口下露出来。",
+          "下大格，照拳台举手时的高度和左右取景。卷毛站在联椅前，托着寸头的左腕高过两颗头，腾出另一手把袖窿从上臂往下拽到肩窝。寸头咧开嘴，眼角挤出一滴水。"
+        ]
+      }
+    ]
+  },
+  "TR36": {
+    "brief": "巡护员用力把掉进陷坑的同伴拉上来，轮到自己没法上岸。",
+    "pages": [
+      {
+        "page": 1,
+        "color": "土壁压成整块赭色，白护腕是最亮的一笔。固定树根的位置。",
+        "panels": [
+          "从树根旁俯看，戴白护腕的巡护员朝后坐，两手将同伴拉过坑沿。同伴的手刚够到露出的树根。",
+          "同机位。同伴的肘压实树根，胸口越过坑沿。白护腕下面，那只后脚踩着的一片土沿裂缝往下错了半寸。",
+          "树根还在左上。树根上的衣肘停住，戴白护腕的手却沿土壁往下滑，手心刮出四道沟。"
+        ]
+      },
+      {
+        "page": 2,
+        "color": "树根留在左上。擦进护腕的泥只压暗一侧。",
+        "panels": [
+          "白护腕从坑里探到坑沿，指尖刚搭上去，松土连着一簇草掉回坑里。",
+          "从坑底仰看。刚上去的人两腿夹住粗根，趴低伸手。两个人的指尖还差半掌。"
+        ]
+      }
+    ]
+  },
+  "TR10": {
+    "brief": "楼梯转角，搬家师傅要把立式钢琴抬过一个看不见的台阶。",
+    "pages": [
+      {
+        "page": 1,
+        "color": "琴背整片墨绿，赭色吊带贴着裤缝走，水泥棱留细白边。",
+        "panels": [
+          "贴着上方师傅的肩看，琴背挡住脚下的转角。他倒着挪，鞋跟猛地停住，琴顶向他贴近。",
+          "切到侧面低处。上方鞋跟抵着一级石棱。下方师傅两脚站住，屈膝将琴底托在大腿上。上方师傅才抬起一只脚。",
+          "仍在低处。那只脚跨上石棱，鞋底压平。两边的吊带绷紧，最低的琴轮从棱前升起。"
+        ]
+      },
+      {
+        "page": 2,
+        "color": "沿用墨绿和赭色，背景只剩一段水泥踢脚线。",
+        "panels": [
+          "同一条白棱。琴轮从棱上过去，轮子在平台上压住一小片包装纸。",
+          "两条吊带都松了一截。下方师傅把那条腿抽出来，裤面留下四方的一块灰。"
+        ]
+      }
+    ]
+  }
+}
+const practice=[
+  {
+    "id": "TR01",
+    "family": "透明隔层前后轮廓",
+    "brief": "水族馆打烊时，清洁工想替贴在玻璃另一侧的小鱼抹掉眼前的白点。"
+  },
+  {
+    "id": "TR02",
+    "family": "急停手闸与惯性延续",
+    "brief": "轮椅竞速选手冲过终点，努力停在给教练留的那片阴凉里。"
+  },
+  {
+    "id": "TR03",
+    "family": "荒诞日常的零反应旁观",
+    "brief": "邮局有人给一只不断长高的仙人掌办理托运。"
+  },
+  {
+    "id": "TR04",
+    "family": "人群遮挡中的私密小动作",
+    "brief": "拥挤的合影队伍里，两位同事偷偷交换了一枚戒指。"
+  },
+  {
+    "id": "TR05",
+    "family": "离场视线消失后的延迟卸妆",
+    "brief": "酒店门童想等最后一位客人走远才摘掉笑脸。"
+  },
+  {
+    "id": "TR06",
+    "family": "隔门听声的物理因果链",
+    "brief": "排练结束，鼓手折回去找遗落的手套，发现同伴还在独练。"
+  },
+  {
+    "id": "TR07",
+    "family": "特写道具拉远全景逐件归位",
+    "brief": "修复师在大理石台上给一只断耳茶杯动手术。"
+  },
+  {
+    "id": "TR08",
+    "family": "证件照与当下实物的双时态",
+    "brief": "新郎摘去借来的领结才去拿刚洗出的证件照。"
+  },
+  {
+    "id": "TR09",
+    "family": "超视距信号必须降阶为可见尺度",
+    "brief": "山顶瞭望员发现山脚的牧人需要帮忙解开一条细线。"
+  },
+  {
+    "id": "TR10",
+    "family": "多方接力施力的连贯拓扑",
+    "brief": "楼梯转角，搬家师傅要把立式钢琴抬过一个看不见的台阶。"
+  },
+  {
+    "id": "TR11",
+    "family": "同姿同物下的困倦与主动克制",
+    "brief": "夜班大巴上，售货员抱着外卖袋假装睡着，好让隔座别再给她让东西吃。"
+  },
+  {
+    "id": "TR12",
+    "family": "远海收绳的第三物连通与减笔",
+    "brief": "雨中茶艇靠岸，掌柜系好绳才敢把一杯热茶递上堤。"
+  },
+  {
+    "id": "TR13",
+    "family": "小空间仪式剪彩与切高地标留存",
+    "brief": "一家人为玄关新开的猫洞举行正式剪彩。"
+  },
+  {
+    "id": "TR14",
+    "family": "余势前冲的双体错拍",
+    "brief": "一名跑步的人抢救被暴风卷走的长围巾。"
+  },
+  {
+    "id": "TR15",
+    "family": "急刹推车与箱内瓷碗余滑",
+    "brief": "送货员推平板车下窄坡，石墩近在眼前，急刹后才看清他最怕摔坏的是箱里的瓷碗。"
+  },
+  {
+    "id": "TR16",
+    "family": "液滴坠落的三拍垂直对齐",
+    "brief": "烘焙师不慎把一滴蓝糖浆落到一排白饼中，他要找出沾到糖浆的那一块。"
+  },
+  {
+    "id": "TR17",
+    "family": "破框接弹的反向发力蓄势",
+    "brief": "棒球陪练空手拦下一只偏离轨道的硬球。"
+  },
+  {
+    "id": "TR18",
+    "family": "铁门内外换锁与红签记号",
+    "brief": "两名修锁匠隔着铁栅交换螺丝刀和新锁芯，看似寻常换锁，后来发现屋内锁舌早就绑有两人认得的红签。"
+  },
+  {
+    "id": "TR19",
+    "family": "玻璃两侧双实物的独立支点",
+    "brief": "橱窗内的纸鹤和街对面的一只纸鹤恰好重叠。"
+  },
+  {
+    "id": "TR20",
+    "family": "电屏循环播放到熄屏的物件延续",
+    "brief": "老保安反复看卸货录像，直到电脑黑屏才发现办公室也进了水。"
+  },
+  {
+    "id": "TR21",
+    "family": "雨夜表行橱窗的倒影错位",
+    "brief": "雨夜青年握伞在表行橱窗前频频看腕，像是舍不得买表，后来才认出身后公交站走来的母亲。"
+  },
+  {
+    "id": "TR22",
+    "family": "触觉延迟三拍认人",
+    "brief": "盲人按摩师从客人敲掌心的习惯认出多年前的搭档。"
+  },
+  {
+    "id": "TR23",
+    "family": "电器店电视墙的群像背影秩序",
+    "brief": "商场所有电视突然切回同一条街，街上的人挤到电器店前找自己。"
+  },
+  {
+    "id": "TR24",
+    "family": "雨檐同握伞柄的递伞余势",
+    "brief": "地铁口雨檐下一男一女各攥着伞，都像不肯先让。老人冲出雨幕时女子把伞递去，男子把外套搭上自己湿透的肩。"
+  },
+  {
+    "id": "TR25",
+    "family": "单色暗冷走廊配局部暖光锚点",
+    "brief": "夜里医院走廊停电，护工要在不开顶灯的情况下找到掉在地上的金色耳环卡。"
+  },
+  {
+    "id": "TR26",
+    "family": "红光暗房旧夹与显影相纸",
+    "brief": "摄影师在红光暗房里找一枚旧铜夹，在新洗出的相片中看清它别在一个人的衣领上。"
+  },
+  {
+    "id": "TR27",
+    "family": "纯白清底反衬极密焦点的决断",
+    "brief": "菜市鱼贩把第一笔退休金递给仍在开摊的姐姐。"
+  },
+  {
+    "id": "TR28",
+    "family": "剧场侧幕三人拉绳换景藏桌",
+    "brief": "三名舞台技师在侧幕拉绳、推景片、递箱，像在抢修换景故障，幕升后才发现是在掩护台心翻倒的茶几。"
+  },
+  {
+    "id": "TR29",
+    "family": "返家惯例遇到单方搬离",
+    "brief": "一个男人回到家，发现妻子已经搬走了。"
+  },
+  {
+    "id": "TR30",
+    "family": "合唱中的缺拍与借气",
+    "brief": "一位年老的合唱团员第一次唱不完自己的长音。"
+  },
+  {
+    "id": "TR31",
+    "family": "两班倒的隔日对话",
+    "brief": "夫妻在同一家面馆工作，一个上早班，一个上夜班，连续一个月没碰面。"
+  },
+  {
+    "id": "TR32",
+    "family": "道歉被公众打断",
+    "brief": "两个多年不和的姐妹在拍卖场争到同一只旧饭盒。"
+  },
+  {
+    "id": "TR33",
+    "family": "救生演习的临时退缩",
+    "brief": "游泳教练第一次站在高台边不敢跳，同伴还在水里等。"
+  },
+  {
+    "id": "TR34",
+    "family": "失重下的最后一粒饭",
+    "brief": "轨道厨房里，厨师坚持把最后一粒饭放回饭碗。"
+  },
+  {
+    "id": "TR35",
+    "family": "面对观众与背对观众的苦练",
+    "brief": "一位靠变脸逗笑别人的演员为自己办最后一场演出。"
+  },
+  {
+    "id": "TR36",
+    "family": "林间误救和动作反转",
+    "brief": "巡护员用力把掉进陷坑的同伴拉上来，轮到自己没法上岸。"
+  },
+  {
+    "id": "TR37",
+    "family": "画外听众改变台上速度",
+    "brief": "电台主持人一个人播完了城市停电前的最后一分钟。"
+  },
+  {
+    "id": "TR38",
+    "family": "多年后的比例变化",
+    "brief": "离开家乡二十年，女人回来试坐父亲当年给她做的凳子。"
+  },
+  {
+    "id": "TR39",
+    "family": "公共秩序里的私下偏袒",
+    "brief": "保龄球馆关门前，老板想让一位从没打出全中的常客赢一次。"
+  },
+  {
+    "id": "TR40",
+    "family": "无意间留下的共同劳动",
+    "brief": "一栋旧楼拆掉前，三户素不来往的邻居要把楼道墙刷白。"
+  },
+  {
+    "id": "TR41",
+    "family": "误点提前的告别",
+    "brief": "两位陌生人在车站替对方看守行李，最后发现自己同乘一班车。"
+  },
+  {
+    "id": "TR42",
+    "family": "午休回声与唯一醒着的人",
+    "brief": "一家钟表厂试行午休，所有人都睡了，只有最会修钟的人睡不着。"
+  },
+  {
+    "id": "TR43",
+    "family": "输家主动延长比赛",
+    "brief": "成年棋手察觉老对手故意把一场已经赢了的棋下到天黑。"
+  },
+  {
+    "id": "TR44",
+    "family": "盛宴散去后的小官僚",
+    "brief": "替海边庆典管理寄存鞋子的管理员，在潮水涨起后仍坚持成双归还。"
+  },
+  {
+    "id": "TR45",
+    "family": "熟人之间的危险礼让",
+    "brief": "两名屋顶粉刷工都想把阴凉的一边让给同伴。"
+  },
+  {
+    "id": "TR46",
+    "family": "不可见的长途迁徙",
+    "brief": "家里的旧冰箱跨过三次搬迁，最后被卖给街角一家小饭馆。"
+  },
+  {
+    "id": "TR47",
+    "family": "角色之外的见证者",
+    "brief": "河岸婚礼遇雨，新人谁也没走，摆渡人却要赶着收船。"
+  },
+  {
+    "id": "TR48",
+    "family": "认不出的回乡声音",
+    "brief": "修好村里的老广播后，村民没有一个人听惯它的新声音。"
+  },
+  {
+    "id": "TR49",
+    "family": "忠实重复一次失败",
+    "brief": "陶艺师教新搭档做歪口碗，却总是做得过于端正。"
+  },
+  {
+    "id": "TR50",
+    "family": "被迫提早的一顿年夜饭",
+    "brief": "夜班食堂把年夜饭分成三批，最后一桌刚开饭就被召回岗位。"
+  }
+]
+const $=id=>document.getElementById(id)
+const all=selector=>Array.from(document.querySelectorAll(selector))
+function el(tag, label, cls=''){
+  const a=document.createElement(tag)
+  a.className=cls
+  if(label!==null)a.textContent=label
+  return a
+}
+function go(key, move=true){
+  all('.view').forEach(x=>x.hidden=x.id!==key)
+  all('[data-view]').forEach(x=>{
+    if(x.dataset.view===key)x.setAttribute('aria-current','page')
+    else x.removeAttribute('aria-current')
+  })
+  if(key==='flow')requestAnimationFrame(wire)
+  if(move){window.scrollTo(0,0);document.querySelector('[data-view="'+key+'"]').focus({preventScroll:true})}
+}
+all('[data-view],[data-go]').forEach(x=>x.onclick=()=>go(x.dataset.view||x.dataset.go))
+const stages=[
+  [2,2,'作者','指出误读','要看电影感','作者希望分辨导演、分镜和电影感。之前只看五项有没有交代清楚，难分两种剪法。','先把读者在哪一格误会什么写清楚，再拿旧稿复现。'],
+  [3,2,'维护者','核对旧稿','查重复与缺项','三批研究共 152 个文件。第七轮沿用上一批的 28 个训练族，另加 22 个，合为 50 个。','旧稿够用就先试剪。缺同版前后页时才发采集单，缺盲题另找保管人。'],
+  [4,2,'资料提供者','按需补件','已到件 · 待补证','V3 到件 37 份。局部可读，按连续 5–15 页的要求，可验 0/14 段。','先查举斧、镜前、餐桌和电视墙的版次与前后页。抽检不过退回重标，确认后再回到盘点。'],
+  [2,3,'作者','划定范围','100 题，三项偏好','本轮目标是 100 个故事的评测。另保留 21 个压力对照。用户明确关注真实剪法，不只问是否照办。','把不改的部分和投入写清。范围若变，先改对应条目。正式评分规则冻结后不追改。'],
+  [3,3,'维护者','先写规格','判据与预算','先提交规格、验收、测试与设计。五问查因果、动作、切口、表演、色光。三张偏好票分开看。','不够公平的题先返工。例子是只要求人物感到珍惜，评分却暗中指定某个手势。'],
+  [4,3,'保管人','分组封题','50 练 · 20 验 · 30 考','同一个故事的换名、变色、多页只占一个位置。终验由保管人独立持有，21 道指定题加 9 道开放题。','先留封条再开始改包。缺未见题时只做诊断。已出分的终验不能再进新训练或验收。'],
+  [3,4,'维护者与试用者','试写两稿','7 篇 · 64 张首稿','50 个故事都试写过。7 篇各画两个版本，每版 32 页。20 道开放验证与 21 道压力题每版共 225 个文字页。','试用者各拿一份冻结包，交同一委托的第一稿。无图就只能讨论文字。'],
+  [4,4,'独立读稿对话','匿名对读','五问与三项偏好','19/20 篇开放题的五问两版都满分。10 篇分镜和电影感的两席一致选择相反。实画动作两版各 2/14。','读者先复述，后揭晓。清楚度、导演和观感分栏。票据不全就停，不用复述猜票。'],
+  [3,5,'维护者','回退候选','保留原主线','候选导演净胜 10 票，分镜净负 6 票，电影感净负 8 票。压力题从 155/210 降到 151/210。','依冻结门槛退回主线。只把选好的包送验。不能拿导演票抵销分镜退步。'],
+  [4,5,'保管人','一次终验','未过 · 221 / 300','指定组因果 24/42，离门槛差 8 票。切口已是 42/42。合计离门槛差 19 票。候选没有参与终验。','30 道题全部退出。本轮主线也未通过。回到公开稿检查人物如何得知，再看动作能否接上。'],
+  [3,6,'维护者','复盘入池','回到步骤 01','实画只覆盖 7/50 个训练故事。剩余 43 个里，9 个练受力和余势，14 个练人物如何知道。','下一步建议用 TR36 先试一处承重，再用 TR10 查能否迁移。只做旧题诊断就不动盲卷。'],
+  [2,6,'作者','作者试读','未到这一步','这是过线后的分支。第七轮的验收没有通过。本页也没有获得作者验收或独立批准。','通过后才提交实读。将匿名误读与具体页格带回需求池，合并和发布另按授权进行。']
+]
+const pad=n=>String(n).padStart(2,'0')
+;['决定问题','明确范围','两版对照','选择与验收','交付与反馈'].forEach((t,i)=>{
+  const a=el('div',t,'axis');a.style.gridArea='1 / '+(i+2);$('map').append(a)
+})
+stages.forEach(([y,x,owner,title,sub],k)=>{
+  const n=k+1,a=el('button',null,'node'+(n===10?' stop':n===12?' pending':''))
+  a.id='step'+n;a.dataset.owner=owner;a.style.gridArea=y+' / '+x
+  const head=el('span',null,'node-head')
+  head.append(el('span',pad(n),'stepnum'),el('span',title))
+  a.append(head,el('small',sub))
+  a.setAttribute('aria-description',owner+'负责')
+  a.setAttribute('aria-controls','stepInfo')
+  a.onclick=()=>selectStage(n,true)
+  $('map').append(a)
+})
+function selectStage(n,move=false){
+  const [,,owner,title,,proof,route]=stages[n-1]
+  stages.forEach((s,i)=>$('step'+(i+1)).setAttribute('aria-pressed',String(n===i+1)))
+  $('who').textContent='步骤 '+pad(n)+'　/　'+owner
+  $('where').textContent=title
+  $('proof').textContent=proof
+  $('route').textContent=route
+  $('stepsNav').replaceChildren()
+  const targets={2:[['缺证据',3],['资料够',4]],3:[['回到盘点',2]],9:[['看终验',10]],
+    10:[['看复盘',11],['过线后',12]],11:[['看旧题',0],['回到起点',1]],12:[['回到复盘',11]]}
+  for(const [name,id] of (targets[n]||[['下一步 →',n+1]])){
+    const b=el('button',name);b.onclick=()=>id?selectStage(id,true):go('stock');$('stepsNav').append(b)
+  }
+  if(move&&matchMedia('(max-width:760px)').matches)$('stepInfo').scrollIntoView({block:'nearest'})
+}
+function wire(){
+  if($('flow').hidden||matchMedia('(max-width:760px)').matches)return
+  const box=$('map').getBoundingClientRect()
+  const point=(i,where)=>{
+    const r=$('step'+i).getBoundingClientRect()
+    return [(where==='R'?r.right+1:where==='L'?r.left-3:(r.left+r.right)/2)-box.left,
+      (where==='B'?r.bottom+1:where==='T'?r.top-4:(r.top+r.bottom)/2)-box.top]
+  }
+  const colors=['#557c6d','#9d4528','#779088']
+  const svg=$('arrows')
+  let html='<defs>'+colors.map((col,k)=>'<marker orient="auto-start-reverse" markerWidth="6" markerHeight="6" refX="5" refY="3" id="a'+k+'"><path d="M0,0 L6,3 L0,6 Z" fill="'+col+'"/></marker>').join('')+'</defs>'
+  function link(i,j,type='v',tone=0){
+    const vertical=type==='v'||type==='up'||type==='pair'
+    const [x,y]=point(i,vertical?(type==='up'?'T':'B'):'R')
+    const [u,v]=point(j,vertical?(type==='up'?'B':'T'):(type==='past'?'R':'L'))
+    const mid=type==='past'?box.width-2:(x+u)/2
+    const path='M'+x+' '+y+(vertical?' V'+v:' H'+mid+' V'+v+' H'+u)
+    html+='<path d="'+path+'" stroke="'+colors[tone]+'" stroke-width="1.45" fill="none" stroke-linejoin="round" marker-end="url(#a'+tone+')"'+(type==='pair'?' marker-start="url(#a2)"':'')+(tone===2?' stroke-dasharray="4 4"':'')+'/>'
+  }
+  link(1,2);link(2,3,'pair',2);link(2,4,'rise');link(4,5);link(5,6)
+  link(6,7,'rise');link(7,8);link(8,9,'rise');link(9,10,'v',1);link(10,11,'rise',1)
+  link(10,12,'past',2);link(12,11,'v',2)
+  svg.innerHTML=html
+}
+selectStage(10)
+new ResizeObserver(wire).observe($('map'))
+document.fonts.ready.then(wire)
+
+const instructions={
+  TR36:['基于第七轮训练题，新写的两页文字练习。','看清先上岸的是谁，后来掉下去的又是谁。','树根托住谁的身体？如果没看见脚下那一步，你怎么解释白护腕往下滑？','原试写担心两手翻面后看不清谁还在坑里。补一格让同伴的肘先压住树根，巡护员的脚下才塌。删掉后也可能读成他主动往下探手。这只是作者提出的两种读法，尚无独立读票。'],
+  TR10:['换一个场景，新写两页文字练习，检查同一个问题。','看清上方师傅抬脚的瞬间谁在托琴。','他换脚时钢琴的重量落在哪里？能从哪个画面看出来？','不画树根或护腕，改看裤腿与琴底。删去中间格，仍可推断琴抬上去了，却不清楚换脚时由谁托住。如果别的格也足以说明支点，这格就可删。这是作者假设，尚无独立读票。'],
+  D17:['前情　丈夫刚失足，妻子从臂下托住了他。','让读者感觉这一年的舞也许跳不成了。','你猜两人接下来会做什么？哪一格给了你这个预感？','两稿五问都获 10/10。导演两票给候选，年轻时他让她踩鞋，年老时换她托他的脚。分镜和电影感两票都给主线。空盒让时间过去，伸向拐杖的手让人以为要散场。'],
+  D12:['前情　两名拳手刚打完，坐在联椅两头。','让读者看见一个人犹豫着靠近对手。','卷毛是一下子到了对方身旁，还是花了一点时间才决定靠近？','两稿五问都获 10/10。导演一人一票。分镜两票给候选，越肩和反打让人错把冰袋看成拳头。电影感两票给主线，挪过一个座位再挪一个，让犹豫有了时长。']
+}
+let active='D17'
+const localNotes={D12:'',D17:''}
+let removed=false,after=false
+function showPage(){
+  const {brief,pages}=scenes[active]
+  const [context,goal,question,score]=instructions[active]
+  const p=pages[after?1:0],focus='第 '+pages[0].page+' 页第 2 格'
+  const example=active.startsWith('TR')
+  $('sceneId').textContent=active+(example?'　/　训练题新示例':'　/　主线片段')
+  $('revealTitle').textContent=example?'03　对照两种可能的读法':'03　看第七轮两位读者怎么选'
+  $('historyMemo').hidden=example
+  $('brief').textContent=brief
+  $('context').textContent=context
+  $('page').textContent='第 '+p.page+' 页'
+  $('color').textContent='色光　'+p.color
+  $('shots').replaceChildren()
+  p.panels.forEach((line,i)=>{
+    const target=i===1&&!after,hide=target&&removed
+    const shot=el('div',null,'shot'+(target?' target':'')+(hide?' cut':''))
+    shot.append(el('span','P'+p.page+' · '+(i+1),'shotcode'),el('p',hide?'已剪去，保留原格号供对照':line))
+    $('shots').append(shot)
+  })
+  $('cut').disabled=!$('confirm').checked||after
+  $('cut').textContent=removed?'恢复第 2 格':'剪去第 2 格'
+  $('turn').textContent=after?'← 回到上一页':'翻到第 '+pages[1].page+' 页　→'
+  $('mark').textContent=removed?'删格试读':example?'练习原稿':'主线原稿'
+  $('mark').className='pill'+(removed?' amber':'')
+  $('trace').textContent=removed?'差异　仅隐藏'+focus+'。同页 3 格变 2 格，后页不动。':
+    $('confirm').checked?'范围已确认。仍为原稿，可试剪再恢复。':'尚未改动。勾选短规格后可试剪，翻页随时可用。'
+  $('specTarget').textContent=goal
+  $('fixed').textContent='只改'+focus+'。保留其他画面、颜色和下一页。'
+  $('ask').textContent=question
+  $('resultText').textContent=score
+}
+function restart(){
+  removed=false;after=false;$('confirm').checked=false;$('reveal').open=false
+  $('thought').value=localNotes[active]
+  all('[data-case]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.case===active)))
+  showPage()
+}
+$('thought').oninput=()=>{localNotes[active]=$('thought').value}
+$('confirm').onchange=()=>{if(!$('confirm').checked)removed=false;showPage()}
+$('cut').onclick=()=>{removed=!removed;showPage()}
+$('turn').onclick=()=>{after=!after;showPage()}
+$('reset').onclick=restart
+all('[data-case]').forEach(x=>x.onclick=()=>{active=x.dataset.case;restart()})
+restart()
+
+function tableRow(id,values){
+  const tr=el('tr')
+  values.forEach((v,i)=>tr.append(el('td',v,i?'num':'')))
+  $(id).append(tr)
+}
+const sum=a=>a.reduce((acc,x)=>acc+x,0)
+const rows=Object.values(data.batches).map(x=>[sum(Object.values(x)),x.cover,x.note||0,x.title||0,x.other])
+function tableWithTotal(id,rows,tag,start){
+  rows.forEach((row,i)=>tableRow(id,[tag+(i+start),...row]))
+  tableRow(id,['合计',...rows[0].map((_,i)=>sum(rows.map(row=>row[i])))])
+}
+tableWithTotal('files',rows,'V',1)
+tableWithTotal('rounds',Object.values(data.history.rounds).map((x,i)=>[x.train,x.validation,i===3?data.history.stress:0,x.used,x.sealed-x.used]),'R',4)
+function gauge(value,total,warm=false){
+  const bar=el('div',null,'gauge'+(warm?' warm':'')),inner=el('span',null)
+  inner.style.width=100*value/total+'%';bar.append(inner);return bar
+}
+const byId={}
+for(const [name,g] of Object.entries(data.r7.risks)){
+  const count=g.drawn.length,row=el('div',null,'risk')
+  row.append(el('span',name),gauge(count,g.all),el('strong',count+' / '+g.all,'mono'))
+  $('risks').append(row)
+  $('riskFilter').append(new Option(name,name))
+  for(const key of [...g.drawn,...g.available])byId[key]={name,drawn:g.drawn.includes(key)}
+}
+function showStock(){
+  $('shelf').replaceChildren()
+  const field=$('artFilter').value,group=$('riskFilter').value,term=$('query').value.trim().toLowerCase()
+  let n=0
+  for(const {id,family,brief} of practice){
+    const {name,drawn}=byId[id]
+    if(group&&group!==name||field!=='all'&&drawn!==(field==='drawn'))continue
+    if(!(id+family+brief+name).toLowerCase().includes(term))continue
+    const d=el('details',null),s=el('summary',null)
+    s.append(el('span',id,'mono'),el('span',family),el('span',drawn?'双版已画':'未实画',drawn?'pill':'pill amber'))
+    d.append(s,el('p',brief),el('p','风险　'+name+'　·　已试写，只做训练或诊断。','small'))
+    $('shelf').append(d);n++
+  }
+  $('numFound').textContent=n+' / '+practice.length
+  if(!n)$('shelf').append(el('p','没有符合这些条件的故事。试试切换到全部状态。','muted'))
+}
+$('artFilter').onchange=$('riskFilter').onchange=$('query').oninput=showStock
+$('clear').onclick=()=>{$('artFilter').value='all';$('riskFilter').value='';$('query').value='';showStock()}
+showStock()
+
+Object.values(data.discrimination).forEach((x,i)=>{
+  const tag=['开放稿','指定稿','实画'][i]
+  tableRow('contrast',[tag,x.wins,x.n-x.wins-x.loss,x.loss,(x.wins+x.loss)+' / '+x.n])
+  tableRow('axes',[tag+' ('+x.n+')',...x.changed])
+})
+
+const plans=[
+  ['复查旧稿','用 TR36 和 TR10 查承重',[2,0,0,0,0,0],'只做诊断。先看手和脚下支点，再遮住一格，看动作还读不读得通。不上升为正式选版。'],
+  ['缩小试验','10 个旧训练，4 个新验证，6 个新终验',[10,0,4,6,0,0],'开发与验收保持 7∶3。分层和样本量都变了，需要另立规格。这次小试不能代表百题验收。'],
+  ['只换终验','沿用已知验证，保留 21 道额外对照',[50,20,0,30,21,0],'已知验证只能做回归。可以检验选定包在一批新终验上的表现，不能证明选版在新验证上占优。'],
+  ['重做百题','50 个训练沿用，验证和终验都换新',[50,0,20,30,21,0],'主试验用 50 练、20 验、30 考。额外 21 道压力对照仍为已知回归。只在需要正式验收时使用新终验。'],
+  ['百题和压力对照一起换','沿用训练，连额外 21 道对照也换掉',[50,0,20,30,0,21],'额外对照不并入百题。只有旧对照无法回答新问题时，才值得另换这一组。']
+]
+function setPlan(i){
+  const [title,,[train,seen,val,exam,oldExtra,newExtra],hint]=plans[i]
+  $('modeTitle').textContent=title
+  $('scale').textContent=i?'拟议方案':'建议先做'
+  $('add').textContent=val+exam+newExtra
+  $('formula').textContent='沿用 '+train+' 练习'+(seen?'、'+seen+' 验证':'')+(oldExtra?'、'+oldExtra+' 额外对照':'')+'。新增 '+val+' 验证 + '+exam+' 终验 + '+newExtra+' 额外对照。'
+  $('plate').replaceChildren()
+  const used=train+seen+oldExtra,fresh=val+exam+newExtra
+  for(const [n,color,bg,label] of [[used,'#183c35','#d9ebe1','沿用'],[fresh,'white','#006956','新增']]){
+    if(n===0)continue
+    const b=el('span',label+' '+n)
+    Object.assign(b.style,{flex:String(n),background:bg,color})
+    $('plate').append(b)
+  }
+  $('caveat').textContent=hint
+  all('.choice').forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)))
+}
+plans.forEach(([title,summary,v],i)=>{
+  const b=el('button',null,'choice'),text=el('span',title)
+  text.append(el('small',summary))
+  b.append(text,el('b',String(v[2]+v[3]+v[5])))
+  b.onclick=()=>setPlan(i);$('mode').append(b)
+})
+setPlan(0)
+function price(){
+  const count=$('nStory'),rate=$('rate')
+  if(!count.value||!count.validity.valid||!rate.validity.valid){
+    $('price').textContent='故事数须为 0 至 50 的整数，选填单价须在 0 至 1,000,000 之间。'
+    return
+  }
+  const n=+count.value,p=+$('nPage').value,a=+$('nArm').value,total=n*p*a
+  let msg=n+' 篇 × '+p+' 页 × '+a+' 版 = '+total+' 张。'
+  if(total!==64)msg+='比第七轮 64 张'+(total>64?'多':'少')+Math.abs(total-64)+' 张（'+(Math.abs(total-64)*100/64).toFixed(1)+'%）。'
+  else msg+='张数与第七轮相同。'
+  if(rate.value!=='')msg+='按所填单价估算 '+(total*Number(rate.value)).toLocaleString('zh-CN',{maximumFractionDigits:4})+'。'
+  $('price').textContent=msg
+}
+for(const id of ['nStory','nPage','nArm','rate'])$(id).oninput=price
+$('one').onclick=()=>{$('nStory').value='1';$('nPage').value='4';$('nArm').value='2';price()}
+$('zero').onclick=()=>{$('nStory').value='0';price()}
+price()
+const what=['三组，各两场','双版各 9 张，长篇各抽 4 页','19 张中有 9 张旧图','12 张新稿，另有 6 张修图','16 张首稿，另有 5 张诊断','两篇四页，两个版本','7 篇，双版各 32 页']
+data.artNew.forEach((n,i)=>{
+  const tr=el('tr'),bar=el('td')
+  bar.append(gauge(n,Math.max(...data.artNew),i===6))
+  tr.append(el('td','R'+(i+1)),el('td',n,'num mono'),bar,el('td',what[i]))
+  $('artCount').append(tr)
+})
+go('flow',false)
+
+</script>
+</body>
+</html>
