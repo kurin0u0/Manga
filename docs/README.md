@@ -44,6 +44,12 @@ node --test tools/color-skill.test.cjs
 | 如何处理一条委托 | [详细设计](color-storyboard/lld-astra.md) · [输入输出](color-storyboard/api-astra.md) |
 | 如何证明改动有效 | [测试设计](color-storyboard/tdd-astra.md) · [发布前检查](../tools/README.md) |
 
+## 第七轮 · 导演、分镜和电影感
+
+从[第七轮报告](director/report-astra.md)看一格空蛋糕盒为什么值得留。按[离线试读和复算](../eval/director/README.md)切换两版导演稿，试删一格，再核对读者证据。百题按 50 个训练、20 个开放验证、30 个封存终验计数。另有 21 道指定压力题和 7 个故事的实图复核。
+
+[逐篇对照](director/by-story-astra.md) · [训练试剪](director/training-astra.md) · [成图误读](director/pictures-astra.md) · [第三批复核](fujimoto-study/recheck-v3-astra.md) · [采集补件卡](01-requirements/v3-intake-astra.md)
+
 ## 独立对话与实图评测
 
 [首轮自评](color-eval/first-astra.md) · [修订与复测报告](color-eval/report-astra.md) · [Spec](color-eval/spec-astra.md) · [验收](color-eval/ac-astra.md) · [题目、判分与重跑](../eval/color/README.md)
