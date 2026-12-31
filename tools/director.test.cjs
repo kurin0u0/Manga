@@ -138,3 +138,72 @@ test('A7 私有报错不吐路径、试题或调用栈',t=>{
     assert.match(p.stderr,/保管人/)
   }
 })
+
+test('A2/A7 只开考一次，改脚本或换任务、提前交稿、重复封卷均失败',t=>{
+  const {seal}=require('./director-contract.cjs')
+  const {budget}=require('./turns-select.cjs')
+  const root=tmp(t),d=path.join(root,'director'),v=path.join(root,'private')
+  const old=path.join(root,'benchmark-v3'), pack=path.join(v,'skill')
+  const sub=f=>path.join(v,f)
+  for(const p of [d,old,sub('upstream'),sub('open'),path.join(pack,'references')]) fs.mkdirSync(p,{recursive:true})
+  const put=(file,x)=>fs.writeFileSync(file,typeof x==='string'?x:JSON.stringify(x))
+  put(path.join(pack,'SKILL.md'),'说明')
+  put(path.join(pack,'references/sequence.md'),'连续')
+  const skill=budget(pack).sha256
+  const items=[]
+  for(const [name,n] of [['upstream',21],['open',9]]){
+    const qs=list(n,i=>({id:name+i,brief:name+'故事'+i,pages:n===21?4+i%3:6,turn:n===21?3:null}))
+    put(sub(name+'/cases.json'),qs)
+    put(sub(name+'/criteria.json'),qs.map(({id})=>({id,family:id,tests:cs[0].tests})))
+    items.push(...qs)
+  }
+  put(path.join(d,'task.txt'),'A')
+  put(path.join(old,'task.txt'),'B')
+  put(sub('task.txt'),'B')
+  put(sub('open-task.txt'),'C')
+  const ctx={exam:seal(v),roles:{exam:['一','二']}}, choice={selected:'trial',binding:sha('ok'),skill}
+  const run=op=>batch(op,d,v,ctx,choice)
+  assert.throws(()=>run('start'))
+  put(sub('open-task.txt'),'A')
+  put(path.join(pack,'app.cjs'),'console.log(1)')
+  assert.throws(()=>run('start'))
+  choice.skill=budget(pack).sha256
+  assert.throws(()=>run('finish'))
+  assert(run('start').started)
+  assert.throws(()=>run('start'))
+  put(sub('result.json'),items.map(q=>({id:q.id,pages:list(q.pages,page)})))
+  for (const [i,id] of ctx.roles.exam.entries()){
+    put(sub('judge'+(i+1)+'.json'),{id,rows:items.map(q=>({id:q.id,binary:'11111',reasons:cs[0].tests}))})
+  }
+  const report=run('finish')
+  assert.equal(report.total.sum,300)
+  assert(!JSON.stringify(report).includes('故事'))
+  assert.throws(()=>run('finish'))
+  assert.throws(()=>run('start'))
+})
+
+test('A2/A4 公开原契约不变，判读者实测校准，解答与读者角色不能互换',t=>{
+  const {inspect}=require('./director-contract.cjs')
+  const root=tmp(t), base=path.resolve(__dirname,'../eval/director'), dir=path.join(root,'director')
+  if(!fs.existsSync(path.join(base,'cases.json')))return t.skip('验证尚未公开')
+  for(const f of ['director','benchmark-v3'])fs.cpSync(path.join(base,'..',f),path.join(root,f),{recursive:true})
+  const original=inspect(dir)
+  assert.equal(original.frozen,fs.readFileSync(path.join(dir,'freeze.sha256'),'utf8').trim())
+  assert.equal(original.readers.filter(x=>x.pass).length,12)
+  function mutate(f,fn){
+    const file=path.join(dir,f+'.json'), raw=fs.readFileSync(file), data=JSON.parse(raw)
+    fn(data)
+    fs.writeFileSync(file,JSON.stringify(data))
+    assert.throws(()=>inspect(dir))
+    fs.writeFileSync(file,raw)
+  }
+  mutate('roles',r=>r.exam[0]=r.open[0])
+  mutate('calibration',a=>a[0].predictions.forEach(x=>x.predictedDefect=true))
+  mutate('train',a=>a[1].family=a[2].family)
+  mutate('order',a=>a.fixed[1].alias=a.fixed[0].alias)
+  mutate('seal',a=>a.fixed.cases=sha('wrong'))
+  mutate('art',a=>a[5].turn=3)
+  mutate('../benchmark-v3/cases',a=>a.pop())
+  fs.appendFileSync(path.join(dir,'task.txt'),' ')
+  assert.notEqual(inspect(dir).frozen,original.frozen)
+})
