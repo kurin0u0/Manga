@@ -79,10 +79,13 @@ function linkOriginals(d,dir,ops,stories){
   }
   return md.join('\n')
 }
+function outside(dir){
+  const rel=path.relative(fs.realpathSync(path.resolve(__dirname,'..')),fs.realpathSync(dir))
+  return rel==='..'||rel.startsWith('..'+path.sep)||path.isAbsolute(rel)
+}
 function build(d,dir,ops){
   const dest=fs.realpathSync(dir)
-  const rel=path.relative(fs.realpathSync(path.resolve(__dirname,'..')),dest)
-  assert(rel.startsWith('..'+path.sep)||path.isAbsolute(rel),'输出目录须在仓库外')
+  assert(outside(dest),'输出目录须在仓库外')
   const all=shelves(d), report=evidence(d,all)
   const md=ops?linkOriginals(d,dest,ops,all.art):null
   const template=read(__dirname,'director-reader.html')
@@ -96,4 +99,4 @@ function build(d,dir,ops){
 }
 if(require.main===module)try{console.log(build(...process.argv.slice(2)))}
 catch{console.error('请检查选版和终验、库外空白输出位置或原图摘要。');process.exitCode=1}
-module.exports={build,shelves,evidence,linkOriginals,escapeData}
+module.exports={build,shelves,evidence,linkOriginals,escapeData,outside}

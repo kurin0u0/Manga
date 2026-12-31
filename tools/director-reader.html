@@ -406,6 +406,15 @@ function reportView(root){
   root.append(jump)
   root.append(head('一次终验　·　'+version(e.version),3),table(fields,[
     row('指定',e.fixed,21),row('开放',e.open,9),row('合计',e.total,30)]))
+  const misses=[]
+  for(const [name,g] of [['指定',e.fixed],['开放',e.open],['合计',e.total]]){
+    if(g.hardErrors)misses.push(name+'格式 '+g.hardErrors+' 处')
+    if(g.sum<g.tasks*8)misses.push(name+'总票 '+g.sum+' < '+g.tasks*8)
+    const low=Math.ceil(g.tasks*1.5)
+    for(let i=0;i<3;i++)if(g.axes[i]<low)misses.push(name+axes[i]+' '+g.axes[i]+' < '+low)
+  }
+  root.append(para('指定、开放和合计分别要求格式全过、总票至少 80%、前三项各至少 75%。','muted'))
+  if(misses.length)root.append(para('未过项　'+misses.join('　·　'),'flag'))
   root.append(para('仅展示汇总。读者来自同一模型的独立对话。读画和试剪用于修订 Skill，测得的是对本批判据的表现。','muted'))
 }
 function render(){
