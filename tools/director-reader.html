@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>六页之内 · 第七轮盲读</title>
+<style>
+:root{color-scheme:light;--paper:#f7f5ef;--neutral:#efede6;--ink:#192c2b;--soft:#5a6965;--hair:#d6d4cb;--brick:#a23820;--pale:#f4e6dc;--serif:"Noto Serif CJK SC","Songti SC",serif}
+*{box-sizing:border-box}
+body{margin:auto;width:min(1460px,96%);background:var(--paper);font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;line-height:1.7;color:var(--ink)}
+button,select{color:inherit;cursor:pointer;font:inherit;font-size:14px;line-height:1.35;min-height:36px;padding:7px 13px;background:none;border:1px solid var(--hair);border-radius:4px}
+button:disabled{opacity:.42;cursor:default}
+button:enabled:hover,select:hover{border-color:var(--brick)}
+:focus-visible{outline:3px solid #ce7145;outline-offset:3px}
+textarea{display:block;width:100%;font:inherit;line-height:1.6;padding:12px;resize:vertical;border:1px solid var(--hair);background:#fffef9;color:inherit;margin:12px 0}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-family:var(--serif);line-height:1.38}
+h1{font-size:clamp(22px,2.5vw,32px);letter-spacing:.1em}h2{font-size:22px;margin:12px 0}h3{font-size:18px;margin:8px 0}
+header,nav,.line,.switch,.paging,.pick,.pick div,footer,.brand,.bar,.stubs{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.line,.bar,.pick,footer{justify-content:space-between}
+header{border-bottom:2px solid var(--ink);padding:12px 0}
+.brand{gap:14px}
+.brand i{font:italic bold 22px Georgia;color:var(--brick);border:1px solid var(--brick);padding:5px 7px}
+small,.muted,footer{font-size:13px;color:var(--soft);font-weight:normal}
+nav{gap:4px}nav button{border:1px solid transparent}
+button[aria-pressed=true],.dark{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.em,.paging .next{background:var(--brick);border-color:var(--brick);color:white}
+.line{margin:12px auto}.switch,.pick div{gap:4px}select{max-width:min(95vw,500px);font-weight:600}
+#brief{max-width:950px;margin:auto;padding:2px 0 14px;font:600 17px/1.7 var(--serif);text-align:center}
+.stage{border-block:1px solid var(--hair);background:#e8e6df;padding:10px;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.stage.dual,.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stage img{max-height:max(425px,calc(100svh - 277px));max-width:100%;display:block;margin:auto;cursor:zoom-in;box-shadow:0 5px 15px #33261529}
+.wide .stage img{max-height:none;cursor:zoom-out}
+figcaption{color:var(--soft);font-size:13px;margin-bottom:6px;text-align:center}
+article{max-width:810px;margin:auto;background:#fffef9;border:1px solid var(--hair);padding:clamp(15px,2vw,33px);align-self:stretch;min-width:0;line-height:1.95}
+.stage article{width:100%;margin:0 auto}
+article .color{padding-bottom:16px;color:var(--soft);font-size:14px}
+article h3{color:var(--brick);margin:0 0 10px}
+.panel{display:grid;grid-template-columns:32px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--hair);font:500 17px/1.9 var(--serif)}
+.panel .cut{font:italic 18px/1.5 Georgia;color:var(--brick);border:1px solid transparent;padding:0;align-self:start;min-height:34px}
+.panel .cut:hover,.panel .cut:focus-visible{background:var(--pale);border-color:var(--brick)}
+.trim{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.trim button{color:var(--brick);border-color:currentColor}
+.jump{margin:10px 0 20px}
+.paging{justify-content:center;margin:12px 0}
+.stubs{gap:5px}.stubs button{width:43px;min-height:38px;font:17px Georgia;border:0;border-radius:0;border-top:3px solid var(--hair);background:none}
+.stubs button[aria-pressed=true]{border-color:var(--brick);color:var(--brick);font-weight:bold}
+.notes{max-width:1040px;margin:20px auto 22px}
+.notes p{margin:5px 0 10px}
+.two{display:grid;gap:18px;margin:8px 0}
+.two>div{min-width:0}
+summary{cursor:pointer;font-weight:650;line-height:1.65}
+details,.pick{border-top:1px solid var(--hair);padding:11px 0}
+.pick b{font-family:var(--serif);margin-right:15px}
+.bar{margin:14px 0}
+.bad,.pos{display:inline-block;padding:0 6px;margin-right:5px;font-size:13px;color:var(--brick);background:var(--pale);border-radius:2px;font-weight:600}
+.pos{color:#215449;background:#e1eee6}
+.flag{border-left:4px solid var(--brick);background:var(--neutral);padding:10px 15px}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{font-size:15px;text-align:right;padding:10px 8px;border-bottom:1px solid var(--hair)}
+th:first-child,td:first-child{text-align:left}
+.scroll{overflow:auto;margin:12px 0 20px}
+footer{border-top:1px solid var(--ink);padding:14px 0 22px}
+#case{max-width:min(42vw,450px)}
+[hidden]{display:none!important}
+@media(max-width:760px){
+ body{width:94%;font-size:15px}
+ header{gap:6px;padding:8px 0}
+ nav{width:100%;flex-wrap:nowrap;overflow-x:auto;justify-content:space-between}
+ nav button{white-space:nowrap;padding-inline:4px;font-size:12px}
+.brand i{font-size:18px}.brand{gap:9px}
+ .line{margin:9px auto}nav,.switch,.stubs,.paging{gap:3px}
+ .two{grid-template-columns:1fr;gap:3px}.stage{padding:6px;gap:6px}
+ .stage.dual.words{grid-template-columns:1fr}
+ .wide .stage.dual{grid-template-columns:1fr}
+ .stubs button{width:27px;padding-inline:0}
+ button,select{font-size:13px;min-height:34px;padding:6px 8px}
+ #case{max-width:calc(92vw - 120px)}
+ .stage img{max-height:max(355px,calc(100svh - 273px))}.panel{font-size:16px}
+ .pick{display:block}.pick div{margin-top:7px}.pick b{display:block}
+ footer{font-size:12px}.bar,.line{gap:6px}
+}
+</style>
+</head>
+<body>
+<header><div class="brand"><i>07</i><h1>六页之内</h1><small>分镜盲读</small></div><nav id="tabs" aria-label="内容"></nav></header>
+<main>
+<div class="line" id="tools"><div class="switch" id="stories"></div><div class="switch" id="modes"></div></div>
+<div id="brief"></div>
+<section id="view" aria-label="本页"></section>
+<div id="paging" class="paging"></div>
+<section id="readout" class="notes"></section>
+</main>
+<footer><span id="help">← → 翻页　·　1 / 2 / 3 切换甲、乙、并排　·　内容仅在本机读取</span><button id="save">导出我的记录</button></footer>
+<script id="book" type="application/json">__SHELF__</script>
+<script>
+'use strict'
+const {all,report,local}=JSON.parse(document.getElementById('book').textContent)
+const tags={art:local?'漫画 07':'画稿指令 07',open:'自由导演 20',fixed:'指定翻页 21',practice:'试剪 50',result:'本轮结果'}
+const byId=id=>document.getElementById(id)
+const version=v=>v==='base'?'主线':'候选'
+const seats=['甲','乙'],screens=['导演','分镜','电影感'],axes=['人物与因果','动作接续','切口与时间','表演','色光与简繁']
+const questions=['哪一篇的选择最难替换？','删去哪一格或换序，理解会跟着变？','停顿、画外与光色让你多读出了什么？']
+const mask={},votes={},saved={},seen={},shown=new Set(),skipped={},cuts={}
+const opposite=v=>v==='base'?'trial':'base'
+let group=local?'art':'open',idx=0,p=0,mode=0,wide=false
+for(const [key,items] of Object.entries(all)){
+  const left=key==='practice'?'strong':'base',right=key==='practice'?'weak':'trial'
+  const pool=items.map((_,i)=>i%2?right:left)
+  for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
+  items.forEach((x,i)=>mask[key+x.id]=[pool[i],pool[i]===left?right:left])
+}
+function tag(name,cls='',text){
+  const x=document.createElement(name)
+  if(cls)x.className=cls
+  if(text!==undefined)x.textContent=text
+  return x
+}
+const para=(s,c='')=>tag('p',c,s)
+function button(title,go,active=null,disabled=false,cls=''){
+  const x=tag('button',cls,title)
+  if(active!==null)x.setAttribute('aria-pressed',String(active))
+  x.disabled=disabled
+  x.addEventListener('click',go)
+  return x
+}
+const head=(s,n=2)=>tag('h'+n,'',s)
+function fold(title,parent,open=false){
+  const el=tag('details')
+  el.open=open
+  el.append(tag('summary','',title))
+  parent.append(el)
+  return el
+}
+function key(){return group+all[group][idx].id}
+function reveal(){return shown.has(key())}
+function story(){return all[group][idx]}
+function pair(){return mask[key()]}
+function storyTitle(s){
+  return s.id+'　'+(group==='open'?s.label+'　'+s.brief:group==='practice'?s.family:group==='fixed'?s.base.length+' 页':s.label)
+}
+function label(n){
+  const v=pair()[n]
+  return seats[n]+(reveal()?' · '+(group==='practice'?(v==='strong'?'原先选用':'对照'):version(v)):'')
+}
+function resetTop(){
+  document.body.classList.toggle('wide',wide)
+  window.scrollTo(0,0)
+}
+function change(k,i=0){
+  if(group!=='result')saved[group]=[idx,p,mode]
+  const returning=i===null
+  group=k
+  ;[idx,p,mode]=returning&&saved[k]?saved[k]:[i||0,0,k==='practice'?2:0]
+  wide=false
+  render()
+  resetTop()
+}
+function setPage(j){
+  if(group==='practice'||group==='result'||j<0||j>=story().base.length)return
+  p=j
+  render()
+  resetTop()
+}
+function showMode(n){mode=n;render();resetTop()}
+function zoom(){wide=!wide;render();resetTop()}
+function setup(){
+  const tabs=byId('tabs'),t=byId('tools'),s=byId('stories'),m=byId('modes')
+  tabs.replaceChildren(...Object.entries(tags).map(([k,title])=>button(title,()=>change(k,null),k===group)))
+  t.hidden=group==='result'
+  s.replaceChildren();m.replaceChildren()
+  if(t.hidden)return
+  const items=all[group], list=tag('select')
+  list.id='case'
+  list.setAttribute('aria-label','换一篇')
+  for(const [i,x] of items.entries())list.add(new Option(storyTitle(x),String(i),false,i===idx))
+  list.onchange=()=>change(group,Number(list.value))
+  s.append(button('上篇',()=>change(group,idx-1),null,!idx),list,button('下篇',()=>change(group,idx+1),null,idx===items.length-1))
+  if(group!=='practice')m.append(...[label(0),label(1),'并排'].map((x,i)=>button(x,()=>showMode(i),mode===i)))
+  if(group==='art'&&local)m.append(button(wide?'适应高度':'看大图',zoom))
+  m.append(button(reveal()?'收起答案':'揭晓对照',()=>{
+    if(reveal())shown.delete(key());else shown.add(key())
+    render()
+    if(reveal())byId('readout').scrollIntoView({block:'start'})
+  },null,false,'em'))
+}
+function sheet(n){
+  const s=story(),v=pair()[n],x=s[v][p]
+  if(group==='art'&&local){
+    const fig=tag('figure'),img=tag('img')
+    img.alt=label(n)+'　'+s.id+'　第 '+(p+1)+' 页'
+    img.onerror=()=>{img.replaceWith(para('未找到这张图。请保留网页与本机原图的相对位置。','flag'))}
+    img.onclick=zoom
+    img.src=x.src
+    fig.append(tag('figcaption','',label(n)+'　／　'+(p+1)+' · '+s[v].length),img)
+    return fig
+  }
+  const item=tag('article')
+  item.append(head(label(n)+(group==='practice'?'':'　／　P'+(p+1)),3))
+  if(group==='practice')item.append(para(s[v]))
+  else if(group==='art')item.append(para(x.prompt))
+  else {
+    item.append(para(x.color,'color'))
+    const storyKey=key(),slot=storyKey+'-'+n+'-'+p
+    const hidden=skipped[slot]
+    const help=tag('div','trim')
+    const instruction=hidden===undefined?'点格号试剪一格，再读前后动作。':'试剪中 · 暂时跳过第 '+(hidden+1)+' 格。'
+    help.append(para(instruction,'muted'))
+    function cut(i){
+      if(i===undefined)delete skipped[slot]
+      else{
+        skipped[slot]=i
+        ;(cuts[storyKey]??=[]).push({side:seats[n],page:p+1,panel:i+1,afterReveal:ever.has(storyKey)})
+      }
+      const fresh=sheet(n)
+      item.replaceWith(fresh)
+      const target=fresh.querySelector('.restore')||fresh.querySelectorAll('.cut')[hidden]
+      target?.focus({preventScroll:true})
+    }
+    if(hidden!==undefined)help.append(button('补回第 '+(hidden+1)+' 格',()=>cut(),null,false,'restore'))
+    item.append(help)
+    x.panels.forEach((t,i)=>{
+      if(hidden===i)return
+      const r=tag('div','panel')
+      const trim=button(String(i+1).padStart(2,'0'),()=>cut(i),null,false,'cut')
+      trim.title=seats[n]+'版 · 试着删去第 '+(i+1)+' 格'
+      trim.setAttribute('aria-label',trim.title)
+      r.append(trim,para(t))
+      item.append(r)
+    })
+  }
+  return item
+}
+function draw(){
+  const s=story(),b=byId('brief'),f=byId('view'),pg=byId('paging')
+  const lit=group==='practice'||group==='open'
+  b.hidden=!lit
+  b.textContent=lit?s.brief:''
+  f.className='stage'+(mode===2?' dual':'')+(group==='art'&&local?'':' words')
+  const display=mode===2?[0,1]:[mode]
+  const log=seen[key()]??=[new Set(),new Set()]
+  display.forEach(n=>log[n].add(p))
+  f.replaceChildren(...display.map(sheet))
+  if(group==='practice')return
+  const pages=tag('div','stubs')
+  s.base.forEach((_,i)=>pages.append(button(String(i+1),()=>setPage(i),i===p)))
+  const end=p===s.base.length-1
+  pg.append(button('← 上页',()=>setPage(p-1),null,p===0),pages)
+  if(!end)pg.append(button('下页 →',()=>setPage(p+1),null,false,'next'))
+  else if(mode!==2&&log[1-mode].size<s.base.length)
+    pg.append(button('读'+seats[1-mode]+'版',()=>{p=0;showMode(1-mode)},null,false,'next'))
+  else pg.append(button('对读',()=>byId('readout').scrollIntoView(),null,false,'next'))
+}
+
+function opinion(root){
+  const k=key(),exercise=group==='practice'
+  root.append(head(exercise?'同题换一刀':'你的判断'))
+  if(!reveal())root.append(para(exercise?'哪种剪法更经得起另一种解释？':'每篇甲乙阅读位置随机分配。可以保留平局，记录只在本次阅读中有效。','muted'))
+  if(!reveal()&&group==='open')root.append(para('若要单独统计盲读，请先看完甲乙各六页，再于试剪和揭晓前选票。','muted'))
+  const own=votes[k]||{group,id:story().id,order:pair(),decisions:{},atVote:{},note:''}
+  const list=exercise?['剪法']:screens
+  for(const [i,name] of list.entries()){
+    const line=tag('div','pick'),caption=tag('span')
+    caption.append(tag('b','',name),tag('small','',exercise?'更容易看懂哪一版？':questions[i]))
+    const buttons=tag('div')
+    for(const t of ['甲','乙','平局']){
+      buttons.append(button(t,()=>{
+        if(own.decisions[name]===t){
+          delete own.decisions[name]
+          delete own.atVote[name]
+        }else{
+          own.decisions[name]=t
+          own.atVote[name]={
+            complete:seen[k].every(pages=>pages.size===(group==='practice'?1:story().base.length)),
+            afterReveal:ever.has(k),edited:Boolean(cuts[k]?.length)
+          }
+        }
+        own.afterReveal=Boolean(own.afterReveal||ever.has(k))
+        votes[k]=own
+        for(const b of buttons.children)b.setAttribute('aria-pressed',String(b.textContent===own.decisions[name]))
+      },own.decisions[name]===t))
+    }
+    line.append(caption,buttons)
+    root.append(line)
+  }
+  const note=tag('textarea')
+  note.placeholder='记下你第一次改读的页格，或另一个合理解释…'
+  note.value=own.note
+  note.setAttribute('aria-label','我的初读')
+  note.rows=2
+  note.oninput=()=>{own.note=note.value;own.afterReveal=Boolean(own.afterReveal||ever.has(k));votes[k]=own}
+  root.append(note)
+}
+const ever=new Set()
+function review(root){
+  const s=story(),cols=pair()
+  if(!reveal()){
+    opinion(root)
+    const bar=tag('div','bar')
+    bar.append(para('揭晓后，你可以回到任意一页对读。','muted'),button('揭晓对照',()=>{
+      shown.add(key());render();root.scrollIntoView({block:'start'})
+    },null,false,'em'))
+    root.append(bar)
+    return
+  }
+  ever.add(key())
+  root.append(head(label(0)+'　／　'+label(1)))
+  if(group==='practice'){
+    root.append(para(s.lesson,'flag'),head('另一种误读',3),para(s.risk),head('训练对话的第三剪',3),para(s.cut))
+    root.append(para('保留原试写。第三剪也可能违背无字限制或产生新的误读。','muted'))
+  }else{
+    root.append(para(s.brief,'flag'))
+    if(group==='art'){
+      const compare=fold('本页原画指令与自查　·　P'+(p+1),root,true)
+      const panels=tag('div','two')
+      for(const [n,v] of cols.entries()){
+        const page=s[v][p],block=tag('div')
+        block.append(head(label(n),3),para('计划 '+page.planned+' 格　·　目视 '+page.panels+' 格','muted'),para(page.note))
+        fold('展开这一页的指令',block).append(para(page.prompt))
+        panels.append(block)
+      }
+      compare.append(panels)
+      const recall=fold('读者在看题面之前记下了什么',root)
+      const cold=tag('div','two')
+      for(const [n,v] of cols.entries()){
+        const block=tag('div')
+        block.append(head(label(n),3))
+        for(const [r,x] of s.ballots[v].entries()){
+          const m=fold('读者 '+(r+1),block,r===0)
+          x.notes.forEach((t,i)=>m.append(para(['前段','后续','读完'][i]+'　'+t)))
+        }
+        cold.append(block)
+      }
+      recall.append(cold)
+    }
+    if(group==='open'){
+      const fp=fold('两位对读者怎样比较导演、分镜和电影感',root,true)
+      for(const [i,q] of s.preferences.entries()){
+        const a=version(q.left),b=version(opposite(q.left))
+        fp.append(head('读者 '+(i+1)+'　·　L '+a+'　R '+b,3))
+        for(const [j,why] of q.reasons.entries()){
+          const choice=q.choice[j]
+          const el=para('')
+          el.append(tag('span','pos',screens[j]+' · '+(choice==='='?'平局':choice==='L'?a:b)),document.createTextNode(why))
+          fp.append(el)
+        }
+      }
+    }
+    const score=v=>s.ballots[v].flatMap(x=>[...x.binary]).reduce((a,b)=>a+Number(b),0)
+    root.append(head('逐项判读　·　甲 '+score(cols[0])+'/10　乙 '+score(cols[1])+'/10',3))
+    for(const [k,test] of s.tests.entries()){
+      const f=fold(axes[k]+'　'+test,root)
+      const row=tag('div','two')
+      for(const [n,v] of cols.entries()){
+        const div=tag('div')
+        div.append(head(label(n),3))
+        s.ballots[v].forEach((x,i)=>{
+          const yes=x.binary[k]==='1',el=para('')
+          el.append(tag('span',yes?'pos':'bad','读者 '+(i+1)+(yes?' · 是':' · 否')),document.createTextNode(x.reasons[k]))
+          div.append(el)
+        })
+        row.append(div)
+      }
+      f.append(row)
+    }
+  }
+  opinion(root)
+}
+function table(names,rows){
+  const wrap=tag('div','scroll'),t=tag('table')
+  for(const [n,row] of [names,...rows].entries()){
+    const r=tag('tr')
+    row.forEach(x=>r.append(tag(n===0?'th':'td','',String(x))))
+    t.append(r)
+  }
+  wrap.append(t)
+  return wrap
+}
+function reportView(root){
+  const {decision:d,exam:e}=report
+  root.append(head((d.keep?'保留候选':'回退至主线')+'　·　封存终验'+(e.passed?'通过':'未过')))
+  root.append(para('百个独立故事包含 50 个训练、20 个开放验证与 30 个一次性终验。指定翻页的 21 个公开题另作压力测试。漫画是 7 个训练故事的首稿复用。','flag'))
+  const row=(name,g,n)=>[name,...g.axes.map(x=>x+'/'+(2*n)),g.sum+'/'+(10*n)]
+  const fields=['组别','因果','动作','切口','表演','色光','总票']
+  root.append(head('两版逐项判读',3),table(fields,[
+    row('开放 · 主线',d.base.open,20),row('开放 · 候选',d.trial.open,20),
+    row('指定 · 主线',d.prior.base.validation,21),row('指定 · 候选',d.prior.trial.validation,21),
+    row('实图 · 主线',d.base.images,7),row('实图 · 候选',d.trial.images,7)
+  ]))
+  root.append(head('同题换边对读　·　候选视角',3),table(['判断','胜','负','平','净胜','两人同判'],
+    d.preferences.map((x,i)=>[screens[i],x.win,x.loss,x.tie,x.net,x.agree+'/20'])))
+  root.append(para('每项 20 个故事，每篇两票。两位读者的票有相关性，不能当作 40 个故事。','muted'))
+  root.append(head('回到现场',3),para('点格号临时删去一格，翻页再看。两边分别试剪，补回即可恢复。','muted'))
+  const jump=tag('div','switch jump')
+  for(const [groupName,code,caption,page] of [
+    ['open','D17','共舞 · 留出时间',5],['open','D12','候诊 · 谁看见了什么',4],
+    ['open','D08','露天电影 · 画外发生了什么',5],['art','TR21','橱窗 · 道具归属',1],
+    ['art','TR29','傍晚 · 同题两种收尾',1]]){
+    const i=all[groupName].findIndex(x=>x.id===code)
+    jump.append(button(code+' '+caption,()=>{
+      change(groupName,i)
+      if(groupName==='open'){p=page-1;showMode(2)}
+    }))
+  }
+  root.append(jump)
+  root.append(head('一次终验　·　'+version(e.version),3),table(fields,[
+    row('指定',e.fixed,21),row('开放',e.open,9),row('合计',e.total,30)]))
+  const misses=[]
+  for(const [name,g] of [['指定',e.fixed],['开放',e.open],['合计',e.total]]){
+    if(g.hardErrors)misses.push(name+'格式 '+g.hardErrors+' 处')
+    if(g.sum<g.tasks*8)misses.push(name+'总票 '+g.sum+' < '+g.tasks*8)
+    const low=Math.ceil(g.tasks*1.5)
+    for(let i=0;i<3;i++)if(g.axes[i]<low)misses.push(name+axes[i]+' '+g.axes[i]+' < '+low)
+  }
+  root.append(para('指定、开放和合计分别要求格式全过、总票至少 80%、前三项各至少 75%。','muted'))
+  if(misses.length)root.append(para('未过项　'+misses.join('　·　'),'flag'))
+  root.append(para('仅展示汇总。读者来自同一模型的独立对话。读画和试剪用于修订 Skill，测得的是对本批判据的表现。','muted'))
+}
+function render(){
+  setup()
+  const f=byId('view'),pg=byId('paging'),r=byId('readout')
+  f.hidden=pg.hidden=group==='result'
+  pg.replaceChildren();r.replaceChildren()
+  if(group==='result'){
+    byId('brief').hidden=true
+    reportView(r)
+  } else {
+    if(group==='practice')pg.hidden=true
+    draw()
+    review(r)
+  }
+}
+byId('save').onclick=()=>{
+  const data=Object.values(votes).filter(x=>x.note||Object.keys(x.decisions).length).map(x=>({...x,readPages:seen[x.group+x.id].map(set=>[...set].map(i=>i+1))}))
+  const edits=Object.entries(cuts).map(([key,attempts])=>({key,order:mask[key],attempts}))
+  const blob=new Blob([JSON.stringify({round:7,format:1,judgments:data,edits},null,2)],{type:'application/json'})
+  const a=tag('a')
+  a.href=URL.createObjectURL(blob)
+  a.download='我的第七轮试读.json'
+  a.click()
+  setTimeout(()=>URL.revokeObjectURL(a.href),8000)
+}
+document.addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.closest('input,select,textarea')||group==='result')return
+  if(group==='practice'){
+    if(e.key==='ArrowLeft'&&idx>0)change(group,idx-1)
+    if(e.key==='ArrowRight'&&idx+1<all[group].length)change(group,idx+1)
+    return
+  }
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();setPage(p+(e.key==='ArrowLeft'?-1:1))}
+  if(['1','2','3'].includes(e.key))showMode(Number(e.key)-1)
+})
+render()
+</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "version": "base",
+  "digest": "7915bc051158d7282002c3bd538d2bfe4a58f43a3cd657f05129d307cbb7afd4",
+  "skill": "375c9dcc1a912fe2b6bdead42db532b73c08604ca594c864ce15acd1134834b5",
+  "fixed": {
+    "tasks": 21,
+    "pages": 105,
+    "hardErrors": 0,
+    "axes": [
+      24,
+      38,
+      42,
+      4,
+      26
+    ],
+    "sum": 134,
+    "agree": 99,
+    "comparisons": 105
+  },
+  "open": {
+    "tasks": 9,
+    "pages": 54,
+    "hardErrors": 0,
+    "axes": [
+      18,
+      15,
+      18,
+      18,
+      18
+    ],
+    "sum": 87,
+    "agree": 44,
+    "comparisons": 45
+  },
+  "total": {
+    "axes": [
+      42,
+      53,
+      60,
+      22,
+      44
+    ],
+    "tasks": 30,
+    "pages": 159,
+    "hardErrors": 0,
+    "sum": 221,
+    "agree": 143,
+    "comparisons": 150
+  },
+  "passed": false,
+  "artifactDigests": [
+    "8a4fd32529a24997e33c0acda3612753abb9fbdc25847ab4d2b2dbe1264514ed",
+    "ccdea4429cef88cced4d9e46e0459ec0a8f09ce84d641373b1e5cfccf0d0ad8f",
+    "9acc7380cdf8bfc58d9783b6e882b97804baee32e5d961a08ad2443b9b780c99"
+  ]
+}

@@ -34,15 +34,16 @@ function budget(dir) {
   return { ...sizes, pass: eligible(sizes), sha256: sha(JSON.stringify(manifest)) }
 }
 
-function checkCases(q) {
+function checkCases(q, open) {
   assert(Array.isArray(q) && q.length && unique(q.map(x => x.id)))
   for (const c of q) {
     assert(fields(c, 'brief id pages turn') && text(c.id) && text(c.brief))
-    assert([4, 5, 6].includes(c.pages) && [3, 4].includes(c.turn) && c.turn < c.pages)
+    if (open) assert(c.pages === 6 && c.turn === null)
+    else assert([4, 5, 6].includes(c.pages) && [3, 4].includes(c.turn) && c.turn < c.pages)
   }
 }
-function mark(questions, answers) {
-  checkCases(questions)
+function mark(questions, answers, { open = false } = {}) {
+  checkCases(questions, open)
   const problems = []
   if (!Array.isArray(answers) || answers.length !== questions.length) return ['题数']
   questions.forEach((q, i) => {

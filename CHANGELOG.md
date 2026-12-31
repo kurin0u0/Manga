@@ -1,5 +1,11 @@
 # 变更记录
 
+## 2026-12-31 · 第七轮导演评测（未发布）
+
+- [采集单 #35](docs/01-requirements/v3-collection-astra.md)附[14 个补件位置](docs/01-requirements/v3-intake-astra.md)。复核 37 份英文资料与证据范围。
+- [实验 #36](docs/director/report-astra.md)按 50 训练、20 开放验证、30 封存验收计数。另测 21 篇指定委托。交付[逐篇判读](docs/director/by-story-astra.md)、[64 页首稿复核](docs/director/pictures-astra.md)、[试读与离线复算](eval/director/README.md)。
+- 候选导演偏好净胜 10，分镜净负 6、电影感净负 8，指定稿未达保留条件。已回退至主线。主线唯一一次终验 221/300，指定组和总分未过线。默认创作包不变。
+
 ## 未发布
 
 ### 2026-12-30 · 核心区 · [#28](https://github.com/kurin0u0/Manga/issues/28)

@@ -1,0 +1,24 @@
+{
+  "open": [
+    "ash",
+    "birch"
+  ],
+  "fixed": [
+    "cedar",
+    "dahlia"
+  ],
+  "pair": [
+    "elm",
+    "fir"
+  ],
+  "art": [
+    "gardenia",
+    "hazel",
+    "iris",
+    "fern"
+  ],
+  "exam": [
+    "kelp",
+    "linden"
+  ]
+}

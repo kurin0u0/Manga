@@ -1,0 +1,401 @@
+{
+  "base": {
+    "hard": true,
+    "problems": [],
+    "open": {
+      "axes": [
+        40,
+        38,
+        40,
+        40,
+        40
+      ],
+      "sum": 198,
+      "agree": 100,
+      "comparisons": 100,
+      "tasks": 20,
+      "max": 200,
+      "cinematic": 120
+    },
+    "byGroup": {
+      "动作": {
+        "axes": [
+          8,
+          6,
+          8,
+          8,
+          8
+        ],
+        "sum": 38,
+        "agree": 20,
+        "comparisons": 20,
+        "tasks": 4,
+        "max": 40,
+        "cinematic": 24
+      },
+      "荒诞": {
+        "axes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "sum": 40,
+        "agree": 20,
+        "comparisons": 20,
+        "tasks": 4,
+        "max": 40,
+        "cinematic": 24
+      },
+      "关系": {
+        "axes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "sum": 40,
+        "agree": 20,
+        "comparisons": 20,
+        "tasks": 4,
+        "max": 40,
+        "cinematic": 24
+      },
+      "群像": {
+        "axes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "sum": 40,
+        "agree": 20,
+        "comparisons": 20,
+        "tasks": 4,
+        "max": 40,
+        "cinematic": 24
+      },
+      "时间跨度": {
+        "axes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "sum": 40,
+        "agree": 20,
+        "comparisons": 20,
+        "tasks": 4,
+        "max": 40,
+        "cinematic": 24
+      }
+    },
+    "distinctFixed": {
+      "axes": [
+        28,
+        32,
+        38,
+        8,
+        35
+      ],
+      "sum": 141,
+      "agree": 90,
+      "comparisons": 95,
+      "tasks": 19,
+      "max": 190,
+      "cinematic": 81
+    },
+    "images": {
+      "axes": [
+        9,
+        2,
+        6,
+        6,
+        5
+      ],
+      "sum": 28,
+      "agree": 31,
+      "comparisons": 35,
+      "tasks": 7,
+      "max": 70,
+      "cinematic": 17
+    },
+    "panels": {
+      "planned": 109,
+      "made": 115,
+      "matched": 31,
+      "universal": 32,
+      "portrait": 32
+    }
+  },
+  "trial": {
+    "hard": true,
+    "problems": [],
+    "open": {
+      "axes": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "sum": 200,
+      "agree": 100,
+      "comparisons": 100,
+      "tasks": 20,
+      "max": 200,
+      "cinematic": 120
+    },
+    "byGroup": {
+      "动作": {
+        "axes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "sum": 40,
+        "agree": 20,
+        "comparisons": 20,
+        "tasks": 4,
+        "max": 40,
+        "cinematic": 24
+      },
+      "荒诞": {
+        "axes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "sum": 40,
+        "agree": 20,
+        "comparisons": 20,
+        "tasks": 4,
+        "max": 40,
+        "cinematic": 24
+      },
+      "关系": {
+        "axes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "sum": 40,
+        "agree": 20,
+        "comparisons": 20,
+        "tasks": 4,
+        "max": 40,
+        "cinematic": 24
+      },
+      "群像": {
+        "axes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "sum": 40,
+        "agree": 20,
+        "comparisons": 20,
+        "tasks": 4,
+        "max": 40,
+        "cinematic": 24
+      },
+      "时间跨度": {
+        "axes": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "sum": 40,
+        "agree": 20,
+        "comparisons": 20,
+        "tasks": 4,
+        "max": 40,
+        "cinematic": 24
+      }
+    },
+    "distinctFixed": {
+      "axes": [
+        24,
+        31,
+        38,
+        11,
+        33
+      ],
+      "sum": 137,
+      "agree": 86,
+      "comparisons": 95,
+      "tasks": 19,
+      "max": 190,
+      "cinematic": 82
+    },
+    "images": {
+      "axes": [
+        10,
+        2,
+        10,
+        6,
+        7
+      ],
+      "sum": 35,
+      "agree": 34,
+      "comparisons": 35,
+      "tasks": 7,
+      "max": 70,
+      "cinematic": 23
+    },
+    "panels": {
+      "planned": 106,
+      "made": 106,
+      "matched": 32,
+      "universal": 32,
+      "portrait": 32
+    }
+  },
+  "prior": {
+    "base": {
+      "size": {
+        "entry": 2314,
+        "sequence": 1005,
+        "total": 32022,
+        "pass": true,
+        "sha256": "375c9dcc1a912fe2b6bdead42db532b73c08604ca594c864ce15acd1134834b5"
+      },
+      "problems": [],
+      "hard": true,
+      "validation": {
+        "axes": [
+          30,
+          36,
+          42,
+          8,
+          39
+        ],
+        "sum": 155,
+        "agree": 100,
+        "comparisons": 105
+      },
+      "images": {
+        "axes": [
+          7,
+          0,
+          4,
+          4,
+          3
+        ],
+        "sum": 18,
+        "agree": 26,
+        "comparisons": 30
+      }
+    },
+    "trial": {
+      "size": {
+        "entry": 2436,
+        "sequence": 1293,
+        "total": 32713,
+        "pass": true,
+        "sha256": "71bb8db17619afe716ad9ebe6037a7e28c573a918dc0705cc5a47d9c81ad45ba"
+      },
+      "problems": [],
+      "hard": true,
+      "validation": {
+        "axes": [
+          26,
+          35,
+          42,
+          11,
+          37
+        ],
+        "sum": 151,
+        "agree": 96,
+        "comparisons": 105
+      },
+      "images": {
+        "axes": [
+          8,
+          0,
+          8,
+          4,
+          5
+        ],
+        "sum": 25,
+        "agree": 29,
+        "comparisons": 30
+      }
+    },
+    "checks": {
+      "hard": true,
+      "strictGain": false,
+      "validationCore": false,
+      "imageCore": true,
+      "imageVotes": true
+    },
+    "keep": false,
+    "selected": "base",
+    "skill": "375c9dcc1a912fe2b6bdead42db532b73c08604ca594c864ce15acd1134834b5",
+    "binding": "1cc804c8a3ebd019f917c530183ce0cb577c408661e7c514f73b1dd4da159161"
+  },
+  "preferences": [
+    {
+      "win": 25,
+      "loss": 15,
+      "tie": 0,
+      "net": 10,
+      "agree": 15,
+      "leaveOne": [
+        8,
+        12
+      ]
+    },
+    {
+      "win": 17,
+      "loss": 23,
+      "tie": 0,
+      "net": -6,
+      "agree": 15,
+      "leaveOne": [
+        -8,
+        -4
+      ]
+    },
+    {
+      "win": 16,
+      "loss": 24,
+      "tie": 0,
+      "net": -8,
+      "agree": 16,
+      "leaveOne": [
+        -10,
+        -6
+      ]
+    }
+  ],
+  "checks": {
+    "hard": true,
+    "original": false,
+    "openGain": true,
+    "openCore": true,
+    "artCore": true,
+    "artSum": true,
+    "direction": true,
+    "storyboard": false,
+    "cinema": false
+  },
+  "keep": false,
+  "selected": "base",
+  "skill": "375c9dcc1a912fe2b6bdead42db532b73c08604ca594c864ce15acd1134834b5",
+  "binding": "7915bc051158d7282002c3bd538d2bfe4a58f43a3cd657f05129d307cbb7afd4"
+}

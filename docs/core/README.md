@@ -39,6 +39,7 @@ node tools/check-public.cjs
 | 创作与安装 | [需求](../color-storyboard/spec-astra.md) · [验收](../color-storyboard/ac-astra.md) · [接口](../color-storyboard/api-astra.md) · [可携带性](../adr/0001-portable-storyboard-astra.md) |
 | 调用和实图 | [规格](../color-eval/spec-astra.md) · [对照报告](../color-eval/report-astra.md) · [题目](../../eval/color/README.md) |
 | 四页故事 | [验收](../turns/ac-astra.md) · [保留和回退](../turns/selection-astra.md) · [结果](../turns/report-astra.md) |
+| 百题导演评测 | [立约](../director/spec-astra.md) · [门槛](../director/ac-astra.md) · [双组判法和试读](../../eval/director/README.md) · [回退与终验](../director/report-astra.md) · [第三批补件](../01-requirements/v3-intake-astra.md) |
 | 核心区自身 | [需求和 AC](spec-astra.md) · [设计、接口和 TDD](design-astra.md) · [选型](../adr/0006-core-astra.md) · [复核记录](review-astra.md) |
 
 历史试验按当时冻结的门槛复算。新增要求从下一次立约生效。
