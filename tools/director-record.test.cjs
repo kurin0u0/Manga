@@ -97,3 +97,38 @@ test('A7 绝对票锁先于对照票，单改任一份原稿或票据都不能�
   ]) change(dir,file,edit,run)
   assert.deepEqual(run(),data('decision'))
 })
+
+test('A7 公开终验与封卷摘要一致，编辑绑定、分母、过线结论、个人字段都不能通过',t=>{
+  const {fingerprint}=require('./director-contract.cjs')
+  const dir=copy(t),run=()=>director('verify',dir)
+  const result=run()
+  assert.deepEqual(result,data('exam'))
+  assert.equal(fingerprint(result),'5cbf41ae4332c0f9d48e8a08ab5d83680556cbf11085e4edc34a22ebf8c7a271')
+  assert.equal(result.version,data('decision').selected)
+  for(const [file,edit] of [
+    ['exam',v=>v.total.comparisons--],
+    ['exam',v=>v.passed=!v.passed],
+    ['exam',v=>v.open.id='无关字段'],
+    ['exam',v=>v.skill=sha('其他包')],
+    ['exam',v=>v.total.sum--],
+    ['decision',v=>v.binding=sha('重做')],
+    ['preferences',v=>v[0].rows[0].reasons[0]+='后来改动']
+  ]) change(dir,file,edit,run)
+  assert.deepEqual(run(),result)
+})
+
+test('离线文字试读只带公开稿件、判读和验收汇总，不得覆盖旧输出',t=>{
+  const {build}=require('./director-reader.cjs')
+  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'director-standalone-'))
+  t.after(()=>fs.rmSync(tmp,{recursive:true,force:true}))
+  assert.deepEqual(build(d,tmp),{stories:41,practice:50,localPages:0})
+  assert.deepEqual(fs.readdirSync(tmp),['第七轮翻页试读.html'])
+  const source=read(tmp,'第七轮翻页试读.html')
+  const x=JSON.parse(source.split('<script id="book" type="application/json">')[1].split('</script>')[0])
+  assert.equal(x.local,false)
+  assert.deepEqual(x.report,{decision:data('decision'),exam:data('exam')})
+  assert.deepEqual(Object.keys(x.all).sort(),['art','fixed','open','practice'])
+  for(const v of versions)for(const s of x.all.art)for(const page of s[v])assert(!('src' in page))
+  assert(!source.includes(tmp)&&!source.includes(d))
+  assert.throws(()=>build(d,tmp),{code:'EEXIST'})
+})
