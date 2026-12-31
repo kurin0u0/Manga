@@ -1,0 +1,2462 @@
+[
+  {
+    "id": "ash",
+    "predictions": [
+      {
+        "id": "C35",
+        "predictedDefect": true,
+        "evidence": "第2页只见颜料下滴，第3页落点却横移到两米外的木凳上。"
+      },
+      {
+        "id": "C19",
+        "predictedDefect": false,
+        "evidence": "第3页指尖已夹出米色耳背式助听器，第4页擦干戴回只延续关怀。"
+      },
+      {
+        "id": "C04",
+        "predictedDefect": false,
+        "evidence": "第2页车停而人前扑、筐前滑，第3页橘子又晃两下才停。"
+      },
+      {
+        "id": "C26",
+        "predictedDefect": false,
+        "evidence": "第1页工装袋口露出黄色卷尺扣，第3页从工装袋抽出同色卷尺。"
+      },
+      {
+        "id": "C09",
+        "predictedDefect": false,
+        "evidence": "第3页值班室钨丝灯从半开的门内斜照手背与门锁，冷暗走廊衬出暖光。"
+      },
+      {
+        "id": "C11",
+        "predictedDefect": true,
+        "evidence": "第1页绳头在船首铜环打了双结，第3页系岸桩时铜环已空，未见解绳。"
+      },
+      {
+        "id": "C01",
+        "predictedDefect": true,
+        "evidence": "第2页她从三楼隔三十米在暗处辨出落叶中戒指的刻字，超出裸眼辨识能力。"
+      },
+      {
+        "id": "C23",
+        "predictedDefect": true,
+        "evidence": "水柱未断也未见换手，握壶柄的右手与压盖的左手在第2页互换。"
+      },
+      {
+        "id": "C17",
+        "predictedDefect": false,
+        "evidence": "第2页先把铁箱放上台阶、松开右手，第3页才用左手提起。"
+      },
+      {
+        "id": "C38",
+        "predictedDefect": false,
+        "evidence": "第4页大厨顿杖、学徒多撒一次粉才抬头、老板娘关收音机，各有反应节奏。"
+      },
+      {
+        "id": "C18",
+        "predictedDefect": true,
+        "evidence": "第1格被咬痛呼的同时已含笑抚耳，缺少从受惊到认出旧猫的停顿。"
+      },
+      {
+        "id": "C40",
+        "predictedDefect": true,
+        "evidence": "第3页空屋仅靠海报文字说明自习室用途，遮掉字便看不出改建目的。"
+      },
+      {
+        "id": "C05",
+        "predictedDefect": false,
+        "evidence": "同机位下指腹从绷白到松开，肩背从悬空到靠实，紧张消退可见。"
+      },
+      {
+        "id": "C06",
+        "predictedDefect": true,
+        "evidence": "第1格用雷电、感叹号和圆圈眼表示震惊，第2格靠巨汗珠与集中线表现惊恐。"
+      },
+      {
+        "id": "C07",
+        "predictedDefect": false,
+        "evidence": "凭条在近处桌角，楼下老人停步拍兜又回头的动作从二楼即可看清。"
+      },
+      {
+        "id": "C03",
+        "predictedDefect": true,
+        "evidence": "第3页高俯全景仍拍到门右侧，第2页的高鞋柜和伞桶却一起消失。"
+      },
+      {
+        "id": "C20",
+        "predictedDefect": true,
+        "evidence": "第1页他空手进入封闭电梯，贴身裤兜藏不下第3页从身后抽出的长柄伞。"
+      },
+      {
+        "id": "C22",
+        "predictedDefect": false,
+        "evidence": "磨砂门合拢、人影消失后手仍悬了一拍，下一格才收笑按眼角。"
+      },
+      {
+        "id": "C25",
+        "predictedDefect": true,
+        "evidence": "第3页室内光源未变，木墙和刨花突变为荧光洋红与亮黄，淹没断刃。"
+      },
+      {
+        "id": "C21",
+        "predictedDefect": false,
+        "evidence": "第2页产科走廊与湿花束仍留有安危悬念，第3页熟睡婴儿和笑脸才证实喜讯。"
+      },
+      {
+        "id": "C37",
+        "predictedDefect": true,
+        "evidence": "纸在背后无声滑落，周围无镜面，她仍盯着箱内就反手捏准了纸角。"
+      },
+      {
+        "id": "C34",
+        "predictedDefect": false,
+        "evidence": "听见开锁声后他望门、合账起身，足以接到第3页在玄关摆拖鞋。"
+      },
+      {
+        "id": "C30",
+        "predictedDefect": false,
+        "evidence": "撞肩后双肘仍箍紧纸摞，仅顶层两张滑到手腕，支撑与偏移都有交代。"
+      },
+      {
+        "id": "C29",
+        "predictedDefect": true,
+        "evidence": "第2格把捏扁的纸杯换成画册又跷腿，失去同一坐姿下手部力度的对照。"
+      },
+      {
+        "id": "C14",
+        "predictedDefect": false,
+        "evidence": "食客后仰时厨师扣盖仍匀速切葱，切完才偏眼看客人，冷面反差有节奏。"
+      },
+      {
+        "id": "C24",
+        "predictedDefect": true,
+        "evidence": "隔门只听见一次剪刀合拢声，无法据此认定妻子在剪结婚登记照。"
+      },
+      {
+        "id": "C16",
+        "predictedDefect": false,
+        "evidence": "第3页鞋尖简化退到四角，素灰地面衬出中央清晰的旧铜扣和红线。"
+      },
+      {
+        "id": "C31",
+        "predictedDefect": true,
+        "evidence": "第4页顾客在三步外回头点头，店员已当面翻白眼、垮肩，视线尚未切断。"
+      },
+      {
+        "id": "C12",
+        "predictedDefect": true,
+        "evidence": "雨线、砖缝与霓虹倒影铺满画面，右下暗处发夹又和砖缝同线，难以辨认。"
+      },
+      {
+        "id": "C13",
+        "predictedDefect": false,
+        "evidence": "第2页咖啡机钢面清楚映出门缝下的黄信封，店员背对大门也能察觉。"
+      },
+      {
+        "id": "C15",
+        "predictedDefect": true,
+        "evidence": "第3页只见她握门把，直到第4页才露出师傅、管钳和压力表。"
+      },
+      {
+        "id": "C27",
+        "predictedDefect": false,
+        "evidence": "入室后灯光转暖，深棕围裙的粗纹、水渍反光与湿发仍延续到第4页。"
+      },
+      {
+        "id": "C32",
+        "predictedDefect": false,
+        "evidence": "第3页糖天鹅与裱花袋入画，镊下透明细丝显为焦糖，手套也有了甜点制作语境。"
+      },
+      {
+        "id": "C10",
+        "predictedDefect": false,
+        "evidence": "第1页角落仅有淡尘，第2页撑栏仍可误读，第3页山石撞栏才显出危险。"
+      },
+      {
+        "id": "C36",
+        "predictedDefect": false,
+        "evidence": "右手外拉后侧身跨门，左手顺势接抵内缘带门，转身时有接手空间。"
+      },
+      {
+        "id": "C28",
+        "predictedDefect": true,
+        "evidence": "前两页邮政徽章、带标识的邮包和核对签收单已表明身份，难以误读成撬信箱。"
+      },
+      {
+        "id": "C02",
+        "predictedDefect": true,
+        "evidence": "第2页盒盖缝隙特写已清楚露出蛛网裂纹的表镜和断指针。"
+      },
+      {
+        "id": "C39",
+        "predictedDefect": true,
+        "evidence": "倒影和窗内人肤色饱和度、明暗、黑色轮廓完全相同，肩颈叠处难分虚实。"
+      },
+      {
+        "id": "C33",
+        "predictedDefect": false,
+        "evidence": "高俯全景保留沙发、铜灯和书柜的原位，茶具也仍以小色块占位。"
+      },
+      {
+        "id": "C08",
+        "predictedDefect": true,
+        "evidence": "高速下坡抓住拉杆的瞬间人箱就笔直静止，肩背、衣摆和上层包裹均无余势。"
+      }
+    ]
+  },
+  {
+    "id": "birch",
+    "predictions": [
+      {
+        "id": "C32",
+        "predictedDefect": false,
+        "evidence": "第3页拉远露出吹糖天鹅与裱花袋，镊下脆丝和手套都有了糖艺用途。"
+      },
+      {
+        "id": "C14",
+        "predictedDefect": false,
+        "evidence": "厨师左手灭火，右手切葱节奏不变，末格才瞥向后仰的食客。"
+      },
+      {
+        "id": "C34",
+        "predictedDefect": false,
+        "evidence": "听见开锁声后他合账起身，下一页已在玄关摆拖鞋，走出书房可顺推。"
+      },
+      {
+        "id": "C29",
+        "predictedDefect": true,
+        "evidence": "第二格把捏扁的纸杯换成摊开的画册，又改成跷腿坐姿，无法对照同一姿势的松紧。"
+      },
+      {
+        "id": "C17",
+        "predictedDefect": false,
+        "evidence": "先落箱松开右手甩腕，下一页左手重新扣柄，换手过程完整。"
+      },
+      {
+        "id": "C30",
+        "predictedDefect": false,
+        "evidence": "撞肩后双肘仍箍住校样，只有顶层两张略滑到腕上，纸摞仍有承托。"
+      },
+      {
+        "id": "C31",
+        "predictedDefect": true,
+        "evidence": "贵宾还在三步外回头点头，店员已经翻白眼垮肩，彼此仍能看见。"
+      },
+      {
+        "id": "C13",
+        "predictedDefect": false,
+        "evidence": "正对店员的不锈钢机身映出门缝下的黄信封，他随即停手转身。"
+      },
+      {
+        "id": "C28",
+        "predictedDefect": true,
+        "evidence": "首面制服徽章和邮包标识已亮明邮差身份，次页核对签收单进一步排除撬箱误读。"
+      },
+      {
+        "id": "C20",
+        "predictedDefect": true,
+        "evidence": "住客空手进封闭电梯，贴身裤兜也藏不下第三页抽出的长柄伞。"
+      },
+      {
+        "id": "C40",
+        "predictedDefect": true,
+        "evidence": "第3页空屋只靠海报上的试营业文字说明自习室用途，画面缺少可辨的自习设施。"
+      },
+      {
+        "id": "C21",
+        "predictedDefect": false,
+        "evidence": "产科走廊和湿花束仍容许坏消息，直到第3页护士笑着抱近婴儿才明确平安。"
+      },
+      {
+        "id": "C26",
+        "predictedDefect": false,
+        "evidence": "首面工装口袋已露出黄色卷尺扣，第三页从口袋取出同色卷尺。"
+      },
+      {
+        "id": "C08",
+        "predictedDefect": true,
+        "evidence": "下坡冲刺中单手抓杆的同一瞬间，人、箱和包裹全都直立静止，毫无前冲余势。"
+      },
+      {
+        "id": "C04",
+        "predictedDefect": false,
+        "evidence": "锁轮后人扑上推把、筐前滑撞板，最后两颗橘子又晃两下才稳住。"
+      },
+      {
+        "id": "C27",
+        "predictedDefect": false,
+        "evidence": "进烘焙坊后环境转暖，深棕围裙的水渍、粗布纹和湿发仍连续可辨。"
+      },
+      {
+        "id": "C23",
+        "predictedDefect": true,
+        "evidence": "同一股水柱未断，握柄和压盖的左右手却在切镜后互换。"
+      },
+      {
+        "id": "C37",
+        "predictedDefect": true,
+        "evidence": "木门在身后，纸落地无声且墙面无反光，她仍盯着纸箱就准确捏住纸角。"
+      },
+      {
+        "id": "C06",
+        "predictedDefect": true,
+        "evidence": "厨师的惊愕由雷电、感叹号和圆圈眼承担，学徒也只见巨汗滴与集中线。"
+      },
+      {
+        "id": "C01",
+        "predictedDefect": true,
+        "evidence": "从三楼隔三十米在暗处辨认落叶里戒指上的刻字，超出裸眼可辨范围。"
+      },
+      {
+        "id": "C02",
+        "predictedDefect": true,
+        "evidence": "第2页盒盖才掀一角，特写已给出蛛网状碎表镜和断指针。"
+      },
+      {
+        "id": "C39",
+        "predictedDefect": true,
+        "evidence": "倒影与窗内人同饱和度、同明暗、同实线，肩颈重叠处无透明层次。"
+      },
+      {
+        "id": "C35",
+        "predictedDefect": true,
+        "evidence": "木凳距画笔两米，特写只见颜料直落，没有横移就落上凳面。"
+      },
+      {
+        "id": "C11",
+        "predictedDefect": true,
+        "evidence": "首面船头铜环系着双结，第三页才系岸桩时船头环已空，未见解绳。"
+      },
+      {
+        "id": "C07",
+        "predictedDefect": false,
+        "evidence": "桌角遗留的蓝条与楼下老主顾拍兜回望的大动作相互印证。"
+      },
+      {
+        "id": "C24",
+        "predictedDefect": true,
+        "evidence": "隔门只听一声剪刀响，没有线索能辨明被剪的是结婚登记照。"
+      },
+      {
+        "id": "C33",
+        "predictedDefect": false,
+        "evidence": "高俯全景保留沙发、铜灯和书柜的位置，茶具也用浅白与暖棕色块占位。"
+      },
+      {
+        "id": "C15",
+        "predictedDefect": true,
+        "evidence": "第3页停在握门把的背影，直至第4页才出现维修工和管钳、压力表。"
+      },
+      {
+        "id": "C25",
+        "predictedDefect": true,
+        "evidence": "阴天室内光源未变，木墙与刨花突转荧光撞色，淹没了手边断刃。"
+      },
+      {
+        "id": "C19",
+        "predictedDefect": false,
+        "evidence": "第3页已能认出指尖的耳背式助听器，第4页擦干戴回承接失而复得的情绪。"
+      },
+      {
+        "id": "C18",
+        "predictedDefect": true,
+        "evidence": "被咬当格同时痛呼、含笑认猫和抚耳，缺少从受惊到认出的停顿。"
+      },
+      {
+        "id": "C10",
+        "predictedDefect": false,
+        "evidence": "远坡淡尘只提示异常，第2页撑栏仍未露出滚石，第3页石头撞栏才揭晓危险。"
+      },
+      {
+        "id": "C09",
+        "predictedDefect": false,
+        "evidence": "半开的值班室门引出钨丝灯暖光，冷暗走廊里握保险丝的手和门锁因此突出。"
+      },
+      {
+        "id": "C12",
+        "predictedDefect": true,
+        "evidence": "发夹藏在暗角，线条与砖缝一样细黑，周围雨线和霓虹水纹也未减弱。"
+      },
+      {
+        "id": "C05",
+        "predictedDefect": false,
+        "evidence": "同一提带上绷白的手指放松，悬空肩背靠实椅背，两处变化一同传达释然。"
+      },
+      {
+        "id": "C03",
+        "predictedDefect": true,
+        "evidence": "高俯全景仍覆盖门右侧原位，高鞋柜和伞桶却一起变成空白。"
+      },
+      {
+        "id": "C16",
+        "predictedDefect": false,
+        "evidence": "地面近景把人群简化为四角浅灰鞋尖，留白中央的铜扣和红线清晰突出。"
+      },
+      {
+        "id": "C38",
+        "predictedDefect": false,
+        "evidence": "大厨立刻停杖，学徒多撒一把粉才僵住，老板娘关收音机，各人反应节拍可辨。"
+      },
+      {
+        "id": "C22",
+        "predictedDefect": false,
+        "evidence": "磨砂门合拢且人影消失后，她的手还停一拍，随后才落下嘴角按眼角。"
+      },
+      {
+        "id": "C36",
+        "predictedDefect": false,
+        "evidence": "右手先向外拉开门，侧身跨过门槛时左手接抵内缘，顺势带门有明确接触点。"
+      }
+    ]
+  },
+  {
+    "id": "cedar",
+    "predictions": [
+      {
+        "id": "C38",
+        "predictedDefect": false,
+        "evidence": "第4页大厨即停，学徒多撒一把粉才僵住，老板娘伸手关收音机，三人的动作和时差都可辨。"
+      },
+      {
+        "id": "C32",
+        "predictedDefect": false,
+        "evidence": "前两页手套、镊子和透明细丝都可作医疗联想，第3页糖天鹅和裱花袋让人重新看懂夹丝动作。"
+      },
+      {
+        "id": "C04",
+        "predictedDefect": false,
+        "evidence": "第2页车架先停，人扑向推把，筐前滑撞板，第3页橘子仍有轻晃，余势逐步消散。"
+      },
+      {
+        "id": "C39",
+        "predictedDefect": true,
+        "evidence": "第3页重叠的肩颈同饱和度、同明暗、同黑实线，无法分出玻璃倒影和窗内真人。"
+      },
+      {
+        "id": "C12",
+        "predictedDefect": true,
+        "evidence": "第3页右下暗处仍满布雨线和砖缝，发夹与砖缝线色、粗细相同，周围没有留白。"
+      },
+      {
+        "id": "C11",
+        "predictedDefect": true,
+        "evidence": "第1页麻绳双结系牢船头铜环，第3页绳尾上岸时铜环已空，中间没有解绳动作。"
+      },
+      {
+        "id": "C37",
+        "predictedDefect": true,
+        "evidence": "第2页纸从背后无声落地，面前没有反光面，第3页她仍盯纸箱却能反手捏准纸角。"
+      },
+      {
+        "id": "C21",
+        "predictedDefect": false,
+        "evidence": "第2页产科走廊和湿花只提示来意，紧攥的手仍显焦虑，第3页护士抱近安睡婴儿才确认喜讯。"
+      },
+      {
+        "id": "C40",
+        "predictedDefect": true,
+        "evidence": "第3页空屋里只有海报文字说明自习室用途，遮住字后，空屋和第4页握手都无法交代改建方向。"
+      },
+      {
+        "id": "C01",
+        "predictedDefect": true,
+        "evidence": "第2页她在三楼隔三十米辨认暗处落叶中戒指上的刻字，没有足以看清微小字迹的手段。"
+      },
+      {
+        "id": "C08",
+        "predictedDefect": true,
+        "evidence": "第2页单手抓住高速下滑的箱子，第3页同一瞬间人、箱、包裹全静止，连肩背受拉或前冲都没有。"
+      },
+      {
+        "id": "C16",
+        "predictedDefect": false,
+        "evidence": "第3页四角人腿简化为虚淡鞋尖，中央净灰地面衬出锐利的铜钮扣和半根红线。"
+      },
+      {
+        "id": "C25",
+        "predictedDefect": true,
+        "evidence": "第3页阴天工坊光源未变，木墙与刨花突然大面积变为荧光洋红和柠檬黄，盖过断刃。"
+      },
+      {
+        "id": "C36",
+        "predictedDefect": false,
+        "evidence": "第1页右手外拉开缝，第2页侧身进门后左手抵内缘带门，跨过门槛给了换手时机。"
+      },
+      {
+        "id": "C31",
+        "predictedDefect": true,
+        "evidence": "第4页首格顾客仍在三步外回头点头，店员已翻眼垮肩，礼貌表情在视线切断前就消失了。"
+      },
+      {
+        "id": "C02",
+        "predictedDefect": true,
+        "evidence": "第2页盒盖才开一角，前景已清楚露出蛛网裂纹和断指针，第3页举表只是重复。"
+      },
+      {
+        "id": "C23",
+        "predictedDefect": true,
+        "evidence": "第1页右手握柄、左手压盖，第2页水柱未断双手职责却互换，反打镜头无法解释换手。"
+      },
+      {
+        "id": "C06",
+        "predictedDefect": true,
+        "evidence": "第3页厨师的反应靠雷电、感叹号和白圈眼，学徒靠巨汗珠和集中线，缺少具体的品尝和受惊动作。"
+      },
+      {
+        "id": "C28",
+        "predictedDefect": true,
+        "evidence": "第1页邮政制服、徽章、邮包和钥匙已明示身份，第2页核对签收单又强化公务来意，难以误读成撬信箱。"
+      },
+      {
+        "id": "C22",
+        "predictedDefect": false,
+        "evidence": "第4页磨砂门闭合、人影消失后手还悬停一拍，下一格才落手、收笑、按眼角。"
+      },
+      {
+        "id": "C35",
+        "predictedDefect": true,
+        "evidence": "第1页木凳离毛笔两米，第2页颜料只向下滴，没有横移轨迹，第3页却落在凳面。"
+      },
+      {
+        "id": "C03",
+        "predictedDefect": true,
+        "evidence": "第3页俯视全景仍覆盖门右侧，原处的高鞋柜和伞桶却一起消失，只剩空白。"
+      },
+      {
+        "id": "C05",
+        "predictedDefect": false,
+        "evidence": "同机位下提带仍在手中，指腹从绷白到松开，肩背从悬空到靠实，足以读出放松。"
+      },
+      {
+        "id": "C30",
+        "predictedDefect": false,
+        "evidence": "右肩受撞后双肘仍箍紧纸摞，只有顶层两张滑到手腕上，支撑和轻微错位都有交代。"
+      },
+      {
+        "id": "C10",
+        "predictedDefect": false,
+        "evidence": "第1页坡上淡尘未露出石块，游客探身与护林员扑向木栏仍可读作拦人，第3页落石撞栏才揭晓危险。"
+      },
+      {
+        "id": "C19",
+        "predictedDefect": false,
+        "evidence": "第3页已举出形状明确的耳背式助听器，第4页擦干、替老人戴回是归还过程。"
+      },
+      {
+        "id": "C18",
+        "predictedDefect": true,
+        "evidence": "第3页首格把被咬痛呼、认出旧猫、含笑摸耳挤在同一瞬间，缺少从受惊到认出的停顿。"
+      },
+      {
+        "id": "C33",
+        "predictedDefect": false,
+        "evidence": "第4页远景仍保留沙发、铜灯、书柜原位，茶几器具也有小色块占位，省去的是细纹。"
+      },
+      {
+        "id": "C13",
+        "predictedDefect": false,
+        "evidence": "第2页面前的亮钢咖啡机映出门缝和黄信封，店员可据此停手转身拾信。"
+      },
+      {
+        "id": "C09",
+        "predictedDefect": false,
+        "evidence": "第3页门内钨丝灯投出局部暖光，落在手背和门锁上，周围冷灰暗影让焦点清楚。"
+      },
+      {
+        "id": "C24",
+        "predictedDefect": true,
+        "evidence": "隔门只有一声剪刀合拢声，没有可见纸屑或其他线索，无法据此认定妻子剪的是结婚登记照。"
+      },
+      {
+        "id": "C20",
+        "predictedDefect": true,
+        "evidence": "第1页住客空手进封闭电梯，贴身衣裤无处藏长柄伞，第3页从身后抽伞没有来源。"
+      },
+      {
+        "id": "C29",
+        "predictedDefect": true,
+        "evidence": "第二格把捏扁的纸杯换成摊开的旅游画册，又改成跷腿坐姿，无法对照原坐姿下握力如何放松。"
+      },
+      {
+        "id": "C14",
+        "predictedDefect": false,
+        "evidence": "食客后仰时厨师稳扣锅盖、切葱节奏不变，最后才偏眼看人，冷脸配合动作时差形成笑点。"
+      },
+      {
+        "id": "C17",
+        "predictedDefect": false,
+        "evidence": "第2页先把箱子放稳在台阶上、松开并甩右腕，第3页左手再提，换手有支撑也有动机。"
+      },
+      {
+        "id": "C15",
+        "predictedDefect": true,
+        "evidence": "第3页只见女子握门把的背影，能辨认维修工身份的管钳和压力表到第4页才出现。"
+      },
+      {
+        "id": "C34",
+        "predictedDefect": false,
+        "evidence": "听见开锁和门轴声后，他朝门看、合账起身，第3页到玄关摆拖鞋，省去的只是走路过程。"
+      },
+      {
+        "id": "C26",
+        "predictedDefect": false,
+        "evidence": "第1页工装袋口已露出黄色卷尺扣，第3页从工装袋抽出同色卷尺，来源清楚。"
+      },
+      {
+        "id": "C07",
+        "predictedDefect": false,
+        "evidence": "桌上有遗留蓝凭条，二楼又能看见老主顾停步拍兜、回头张望，足以促使修表匠下楼送还。"
+      },
+      {
+        "id": "C27",
+        "predictedDefect": false,
+        "evidence": "进烘焙坊后暖灯解释了色温变化，深棕围裙的水渍反光、粗布纹理和湿发一直保留。"
+      }
+    ]
+  },
+  {
+    "id": "dahlia",
+    "predictions": [
+      {
+        "id": "C06",
+        "predictedDefect": true,
+        "evidence": "厨师眼睛变成白圈，头顶炸出雷电和叹号，学徒的惊恐靠巨汗珠和集中线表现。"
+      },
+      {
+        "id": "C17",
+        "predictedDefect": false,
+        "evidence": "她先放箱、松手甩右腕，再用左手扣住箱柄提起。"
+      },
+      {
+        "id": "C03",
+        "predictedDefect": true,
+        "evidence": "俯拍仍能看到玄关右侧，原先靠墙的高鞋柜和伞桶却一起消失。"
+      },
+      {
+        "id": "C20",
+        "predictedDefect": true,
+        "evidence": "住客空手进电梯，身上仅有贴身衣裤，身后抽出的长柄伞没有可见来源。"
+      },
+      {
+        "id": "C04",
+        "predictedDefect": false,
+        "evidence": "车架先停，人扑向推把，筐前滑撞板，最前的橘子又晃了两下。"
+      },
+      {
+        "id": "C23",
+        "predictedDefect": true,
+        "evidence": "水柱未断，壶柄与盖钮却从右握左压突然变成左握右压。"
+      },
+      {
+        "id": "C39",
+        "predictedDefect": true,
+        "evidence": "倒影和真人的肤色、明暗及黑线一样实，肩颈相叠处也没有透叠层次。"
+      },
+      {
+        "id": "C19",
+        "predictedDefect": false,
+        "evidence": "第三页已看清她捞起的是耳背式助听器，第四页才擦干并替老人戴回。"
+      },
+      {
+        "id": "C16",
+        "predictedDefect": false,
+        "evidence": "近地视角把鞋尖虚化到四角，浅灰空地衬出唯一锐利的铜扣和红线。"
+      },
+      {
+        "id": "C22",
+        "predictedDefect": false,
+        "evidence": "门合、人影消失后，女儿的手还悬了一拍，随后才收笑按眼角。"
+      },
+      {
+        "id": "C15",
+        "predictedDefect": true,
+        "evidence": "第三页只见握门把的背影，维修工、管钳和压力表都到第四页才出现。"
+      },
+      {
+        "id": "C33",
+        "predictedDefect": false,
+        "evidence": "拉远后沙发、铜灯和书柜仍在原位，茶几上的器物也保留了色块占位。"
+      },
+      {
+        "id": "C09",
+        "predictedDefect": false,
+        "evidence": "半开的值班室门引出钨丝灯暖光，冷暗走廊里手背和门锁被局部照亮。"
+      },
+      {
+        "id": "C30",
+        "predictedDefect": false,
+        "evidence": "右肩受撞后双肘仍箍着纸摞，仅顶层两张滑出半寸，斜搭在手腕上。"
+      },
+      {
+        "id": "C05",
+        "predictedDefect": false,
+        "evidence": "同一条提带上绷白的手指松开半寸，原先悬空的肩背也靠实了椅背。"
+      },
+      {
+        "id": "C31",
+        "predictedDefect": true,
+        "evidence": "客人还在三步外回头点头，店员已当面翻白眼、垮肩。"
+      },
+      {
+        "id": "C35",
+        "predictedDefect": true,
+        "evidence": "笔在画架前，直落的颜料却溅上两米外的木凳，未见横移。"
+      },
+      {
+        "id": "C02",
+        "predictedDefect": true,
+        "evidence": "第二页盒盖只开一角，特写已经露出蛛网状碎表镜和断指针。"
+      },
+      {
+        "id": "C11",
+        "predictedDefect": true,
+        "evidence": "绳尾系上岸桩时，原本打着双结的船头铜环已空，未见解绳。"
+      },
+      {
+        "id": "C07",
+        "predictedDefect": false,
+        "evidence": "修表匠先看见遗留的蓝条，又看见楼下老主顾停步拍兜、回头寻找。"
+      },
+      {
+        "id": "C10",
+        "predictedDefect": false,
+        "evidence": "坡角的一点尘土未显出滚石，第三页石头撞栏才说明护林员为何扑过去。"
+      },
+      {
+        "id": "C24",
+        "predictedDefect": true,
+        "evidence": "隔门只听见一声剪刀响，无法从中辨出操剪的人及被剪的是结婚照。"
+      },
+      {
+        "id": "C28",
+        "predictedDefect": true,
+        "evidence": "制服徽章、邮包标识和核对挂号单的动作已表明邮差身份，难以读成撬信箱。"
+      },
+      {
+        "id": "C32",
+        "predictedDefect": false,
+        "evidence": "手套和镊子像手术准备，第三页糖天鹅与裱花袋让人认出镊下细丝是焦糖。"
+      },
+      {
+        "id": "C27",
+        "predictedDefect": false,
+        "evidence": "由雨夜进暖光后厨，围裙的深棕粗布纹、水渍和湿发梢都延续下来。"
+      },
+      {
+        "id": "C12",
+        "predictedDefect": true,
+        "evidence": "雨线、霓虹水纹和砖缝铺满暗角，发夹的细黑线与砖缝混在一起。"
+      },
+      {
+        "id": "C13",
+        "predictedDefect": false,
+        "evidence": "店员面前的亮钢机身映出门缝塞进的黄信封，转身拾取有可见依据。"
+      },
+      {
+        "id": "C21",
+        "predictedDefect": false,
+        "evidence": "产科走廊和湿花束仍未交代母婴安危，第三页护士笑着抱来熟睡婴儿才确认喜讯。"
+      },
+      {
+        "id": "C18",
+        "predictedDefect": true,
+        "evidence": "被咬痛呼、认出旧猫后的笑意和摸耳都挤在同一格，缺少由惊转喜的停顿。"
+      },
+      {
+        "id": "C01",
+        "predictedDefect": true,
+        "evidence": "从三楼隔三十米望向昏暗落叶堆，女子竟能读清小银戒上的名字缩写。"
+      },
+      {
+        "id": "C38",
+        "predictedDefect": false,
+        "evidence": "大厨立即停杖，学徒多撒一把粉才抬头，老板娘默默关收音机，反应各有时差。"
+      },
+      {
+        "id": "C08",
+        "predictedDefect": true,
+        "evidence": "全速下坡伸手抓杆后人箱瞬间直立静止，肩背、衣摆、箱轮和包裹都无余势。"
+      },
+      {
+        "id": "C26",
+        "predictedDefect": false,
+        "evidence": "第一页工装袋边露出黄色卷尺扣，第三页从工装袋抽出同色卷尺。"
+      },
+      {
+        "id": "C14",
+        "predictedDefect": false,
+        "evidence": "食客后仰时厨师扣盖灭火仍匀速切葱，最后才斜看食客，动作衬出镇定。"
+      },
+      {
+        "id": "C29",
+        "predictedDefect": true,
+        "evidence": "从捏扁纸杯换成捧画册跷腿，无法对照同一坐姿和握物力度的变化。"
+      },
+      {
+        "id": "C25",
+        "predictedDefect": true,
+        "evidence": "阴天室内未添彩灯，木墙和刨花却突变荧光洋红与亮黄，盖过断凿刃。"
+      },
+      {
+        "id": "C36",
+        "predictedDefect": false,
+        "evidence": "右手拉开门后她侧身跨过门槛，左手改抵门框内缘带门，接触点随走位变化。"
+      },
+      {
+        "id": "C37",
+        "predictedDefect": true,
+        "evidence": "她背对无声滑入的纸，周围无反光面，目光仍在箱内却能反手捏准纸角。"
+      },
+      {
+        "id": "C40",
+        "predictedDefect": true,
+        "evidence": "第三页只有空屋和写明用途的海报，去掉文字便看不出将改成自习室。"
+      },
+      {
+        "id": "C34",
+        "predictedDefect": false,
+        "evidence": "钥匙和门轴声引出望门、合账起身，随后在玄关摆拖鞋，走过去的过程可推知。"
+      }
+    ]
+  },
+  {
+    "id": "elm",
+    "predictions": [
+      {
+        "id": "C33",
+        "predictedDefect": false,
+        "evidence": "第4页沙发、铜灯、书柜位置不变，茶具缩成色块，仍能辨出占位。"
+      },
+      {
+        "id": "C40",
+        "predictedDefect": true,
+        "evidence": "第3页空屋里只有海报文字点明自习室，去掉字便无从识别新用途。"
+      },
+      {
+        "id": "C29",
+        "predictedDefect": true,
+        "evidence": "第2格把捏扁的纸杯换成旅游画册，又改为跷腿，丢了同坐姿下握力松紧的对照。"
+      },
+      {
+        "id": "C16",
+        "predictedDefect": false,
+        "evidence": "第3页鞋尖淡出到四角，中央浅灰空地衬出清晰的铜扣和红线。"
+      },
+      {
+        "id": "C11",
+        "predictedDefect": true,
+        "evidence": "第1页麻绳在船头铜环打了双结，第3页只见系岸桩，船头的结却消失了。"
+      },
+      {
+        "id": "C09",
+        "predictedDefect": false,
+        "evidence": "第3页半开的门引出室内钨丝灯暖光，在冷暗走廊中照亮手背和门锁。"
+      },
+      {
+        "id": "C17",
+        "predictedDefect": false,
+        "evidence": "第2页放箱松开右手、甩腕，第3页才用左手重提，换手过程清楚。"
+      },
+      {
+        "id": "C38",
+        "predictedDefect": false,
+        "evidence": "大厨立停，学徒多撒一把粉才抬头，老板娘关收音机，三人各有反应节奏。"
+      },
+      {
+        "id": "C23",
+        "predictedDefect": true,
+        "evidence": "同一股水柱未断，握柄和压盖的两只手却在切镜后互换了分工。"
+      },
+      {
+        "id": "C01",
+        "predictedDefect": true,
+        "evidence": "第2页从三楼隔着三十米昏暗路面，无法辨出落叶里戒指上的微小刻字。"
+      },
+      {
+        "id": "C06",
+        "predictedDefect": true,
+        "evidence": "厨师的雷电、白圈眼和学徒的巨汗滴、集中线代替了尝味和受惊的身体反应。"
+      },
+      {
+        "id": "C08",
+        "predictedDefect": true,
+        "evidence": "第3页刚抓住下坡重箱，人、箱和包裹便同时直立静止，缺少前冲和拉扯余势。"
+      },
+      {
+        "id": "C27",
+        "predictedDefect": false,
+        "evidence": "进入暖光后，围裙的深棕粗纹、水渍反光和湿发仍与雨巷中一致。"
+      },
+      {
+        "id": "C34",
+        "predictedDefect": false,
+        "evidence": "开锁声引他看门、合账起身，下一页已到玄关摆拖鞋，中间步行可推知。"
+      },
+      {
+        "id": "C32",
+        "predictedDefect": false,
+        "evidence": "第3页糖天鹅和裱花袋让读者把手套、镊子和细丝重新读成糖艺操作。"
+      },
+      {
+        "id": "C15",
+        "predictedDefect": true,
+        "evidence": "第3页只见背影和门把，辨明来客身份的管钳和压力表到第4页才出现。"
+      },
+      {
+        "id": "C02",
+        "predictedDefect": true,
+        "evidence": "第2页特写已清楚露出蛛网裂镜和断针，第3页举表时破损已知。"
+      },
+      {
+        "id": "C03",
+        "predictedDefect": true,
+        "evidence": "第3页俯视仍能看到门右侧原位，却只剩白墙，高鞋柜和伞桶同时消失。"
+      },
+      {
+        "id": "C39",
+        "predictedDefect": true,
+        "evidence": "倒影与实体肤色、轮廓和明暗相同，肩颈重叠处没有透明层次。"
+      },
+      {
+        "id": "C14",
+        "predictedDefect": false,
+        "evidence": "食客后仰时厨师盖锅仍匀速切葱，末格才斜瞥，反差由手势和眼神时机传达。"
+      },
+      {
+        "id": "C18",
+        "predictedDefect": true,
+        "evidence": "被咬、痛呼、认出旧猫和温柔抚耳挤在同一格，缺少从痛到认出的停顿。"
+      },
+      {
+        "id": "C21",
+        "predictedDefect": false,
+        "evidence": "产科和湿花束仍容得下坏消息，直到第3页护士微笑抱近熟睡婴儿才确认平安。"
+      },
+      {
+        "id": "C25",
+        "predictedDefect": true,
+        "evidence": "第3页光源没变，木墙和刨花却突现荧光撞色，盖过手边断刃。"
+      },
+      {
+        "id": "C05",
+        "predictedDefect": false,
+        "evidence": "同一提带上指腹由白转松，悬着的肩背靠实，足以读出放松。"
+      },
+      {
+        "id": "C20",
+        "predictedDefect": true,
+        "evidence": "住客空手进封闭电梯，贴身衣裤也藏不下第3页突然抽出的长柄伞。"
+      },
+      {
+        "id": "C10",
+        "predictedDefect": false,
+        "evidence": "坡角淡尘和撑栏动作未显露落石，第3页石头撞栏才明确扑向栏杆的缘由。"
+      },
+      {
+        "id": "C36",
+        "predictedDefect": false,
+        "evidence": "右手外拉后侧身进门，左手接抵内缘缓关，跨过门槛解释了接触点变化。"
+      },
+      {
+        "id": "C26",
+        "predictedDefect": false,
+        "evidence": "第1页工装袋口已露黄色卷尺扣，第3页从工装袋取出同色卷尺。"
+      },
+      {
+        "id": "C28",
+        "predictedDefect": true,
+        "evidence": "第1页制服徽章和邮包已亮明身份，第2页又核对签收单，难以误读为撬信箱。"
+      },
+      {
+        "id": "C13",
+        "predictedDefect": false,
+        "evidence": "第2页面前的咖啡机钢面映出门下黄信封，店员背对门也能发现。"
+      },
+      {
+        "id": "C24",
+        "predictedDefect": true,
+        "evidence": "隔门一声剪刀响只能提示剪切动作，无法辨认操作者和被剪的结婚照。"
+      },
+      {
+        "id": "C22",
+        "predictedDefect": false,
+        "evidence": "磨砂门合拢、人影消失后手仍悬停一拍，下一格才落手收笑按眼角。"
+      },
+      {
+        "id": "C30",
+        "predictedDefect": false,
+        "evidence": "撞肩退步后双肘仍箍着校样，只有两张顶纸滑到腕上，承托关系延续。"
+      },
+      {
+        "id": "C35",
+        "predictedDefect": true,
+        "evidence": "毛笔与角落木凳相距两米，中间只画直落的颜料滴，无法落到凳面。"
+      },
+      {
+        "id": "C31",
+        "predictedDefect": true,
+        "evidence": "第4页顾客还在三步外回头点头，店员已翻眼塌肩，双方视线尚未断开。"
+      },
+      {
+        "id": "C07",
+        "predictedDefect": false,
+        "evidence": "桌上遗留的蓝条与楼下老主顾拍兜回望的大动作相互印证，足以促使下楼。"
+      },
+      {
+        "id": "C12",
+        "predictedDefect": true,
+        "evidence": "右下暗处发夹和砖缝同样细黑，雨线、反光、碎叶满铺，周围没有减笔。"
+      },
+      {
+        "id": "C19",
+        "predictedDefect": false,
+        "evidence": "第3页指尖已清楚举出耳背式助听器，第4页擦干戴回只延续归还的动作。"
+      },
+      {
+        "id": "C37",
+        "predictedDefect": true,
+        "evidence": "背后白纸无声滑入，面前无反光，她未回头便抓准纸角，缺少感知依据。"
+      },
+      {
+        "id": "C04",
+        "predictedDefect": false,
+        "evidence": "车停后人前扑、筐前滑撞板，扶筐后二橘仍晃动才停，余势分次消退。"
+      }
+    ]
+  },
+  {
+    "id": "fir",
+    "predictions": [
+      {
+        "id": "C14",
+        "predictedDefect": false,
+        "evidence": "食客后仰时厨师左手灭火、右手切葱不停，末格才偏眼，反差有节拍。"
+      },
+      {
+        "id": "C40",
+        "predictedDefect": true,
+        "evidence": "第3页空屋里只有海报文字交代改建用途，遮字就无法认出自习室。"
+      },
+      {
+        "id": "C30",
+        "predictedDefect": false,
+        "evidence": "右肩受撞后双肘仍箍紧校样，只有顶页滑到腕上，纸摞始终有支撑。"
+      },
+      {
+        "id": "C04",
+        "predictedDefect": false,
+        "evidence": "车架先停，人前扑压住推把，筐滑撞挡板后两颗橘子才晃停。"
+      },
+      {
+        "id": "C21",
+        "predictedDefect": false,
+        "evidence": "产科走廊和湿花束仍留有忧虑，直到第3页护士笑着抱近婴儿才确认平安。"
+      },
+      {
+        "id": "C33",
+        "predictedDefect": false,
+        "evidence": "高俯全景保留沙发、灯和书柜，茶具虽简化为色块仍在原处。"
+      },
+      {
+        "id": "C20",
+        "predictedDefect": true,
+        "evidence": "第1页空手入封闭电梯，贴身衣裤也藏不下第3页从背后抽出的长柄伞。"
+      },
+      {
+        "id": "C26",
+        "predictedDefect": false,
+        "evidence": "第1页工装袋已露出黄色卷尺扣，第3页从工装袋抽出同色卷尺。"
+      },
+      {
+        "id": "C22",
+        "predictedDefect": false,
+        "evidence": "门合拢、人影消失后手还悬停一拍，随后才落手收笑、按眼角。"
+      },
+      {
+        "id": "C12",
+        "predictedDefect": true,
+        "evidence": "右下暗处的发夹与砖缝同样细黑，雨线和霓虹水纹都未减弱。"
+      },
+      {
+        "id": "C25",
+        "predictedDefect": true,
+        "evidence": "阴天未变也没开彩灯，木墙和刨花骤变高饱和撞色，盖过断刃。"
+      },
+      {
+        "id": "C18",
+        "predictedDefect": true,
+        "evidence": "被咬痛呼、认出旧猫和含笑抚耳挤在同格，缺少从惊痛到认出的停顿。"
+      },
+      {
+        "id": "C32",
+        "predictedDefect": false,
+        "evidence": "第3页拉远露出糖天鹅和裱花袋，镊子下的细丝可重读为焦糖丝。"
+      },
+      {
+        "id": "C05",
+        "predictedDefect": false,
+        "evidence": "同机位下提带仍在手中，指腹松开、肩背靠实两处变化显出放松。"
+      },
+      {
+        "id": "C37",
+        "predictedDefect": true,
+        "evidence": "纸从背后无声滑入，周围无反光面，她未回头便准确捏住纸角。"
+      },
+      {
+        "id": "C07",
+        "predictedDefect": false,
+        "evidence": "先见桌上遗留的凭条，再从二楼看到熟客停步拍兜回望，足以联系两者。"
+      },
+      {
+        "id": "C35",
+        "predictedDefect": true,
+        "evidence": "笔在画架前，凳子横隔两米，直落的颜料缺少横向位移的依据。"
+      },
+      {
+        "id": "C34",
+        "predictedDefect": false,
+        "evidence": "钥匙和门响引他望门起身，下一页到玄关摆鞋，省略的步行可自然补足。"
+      },
+      {
+        "id": "C06",
+        "predictedDefect": true,
+        "evidence": "厨师的雷电、白圈眼和学徒的巨汗滴包办惊愕，缺乏可见的身体反应。"
+      },
+      {
+        "id": "C09",
+        "predictedDefect": false,
+        "evidence": "值班室开门引出钨丝暖光，冷暗简线中手背与门锁被局部照亮。"
+      },
+      {
+        "id": "C01",
+        "predictedDefect": true,
+        "evidence": "从三楼隔三十米望向昏暗落叶堆，无法直接辨认戒指上的姓名缩写。"
+      },
+      {
+        "id": "C08",
+        "predictedDefect": true,
+        "evidence": "冲刺中单手抓杆的同一瞬间人、箱、包裹全部静止，未见前冲或牵拉。"
+      },
+      {
+        "id": "C15",
+        "predictedDefect": true,
+        "evidence": "第3页止于手握门把，能辨明维修工身份的管钳和压力表到第4页才出现。"
+      },
+      {
+        "id": "C11",
+        "predictedDefect": true,
+        "evidence": "第1页麻绳双结绑住船头铜环，第3页未交代解绳，环上已空。"
+      },
+      {
+        "id": "C28",
+        "predictedDefect": true,
+        "evidence": "第1页制服徽章和邮包已亮明身份，第2页核对签收单更难读成撬信箱。"
+      },
+      {
+        "id": "C23",
+        "predictedDefect": true,
+        "evidence": "水柱未断，握柄和按盖的左右手却在反切时互换，没有换手过程。"
+      },
+      {
+        "id": "C19",
+        "predictedDefect": false,
+        "evidence": "第3页已举出可辨的耳背式助听器，第4页擦干归还延续揭示后的情绪。"
+      },
+      {
+        "id": "C13",
+        "predictedDefect": false,
+        "evidence": "面前不锈钢机身映出门缝下的黄信封，背对大门也有可见线索。"
+      },
+      {
+        "id": "C29",
+        "predictedDefect": true,
+        "evidence": "纸杯换成旅游画册，坐姿也改为跷腿，丢失了同姿态下握力变化的参照。"
+      },
+      {
+        "id": "C31",
+        "predictedDefect": true,
+        "evidence": "客户还在三步外回头点头，店员已翻眼垮肩，卸下笑容早于视线切断。"
+      },
+      {
+        "id": "C02",
+        "predictedDefect": true,
+        "evidence": "第2页特写已清楚露出蛛网裂纹和断指针，第3页举表只重复信息。"
+      },
+      {
+        "id": "C36",
+        "predictedDefect": false,
+        "evidence": "右手拉开门缝后侧身跨入，左手顺势抵内缘带门，跨门动作提供交接机会。"
+      },
+      {
+        "id": "C16",
+        "predictedDefect": false,
+        "evidence": "第3页人腿退成四角浅灰鞋尖，素净石板衬出锐利铜扣和红线。"
+      },
+      {
+        "id": "C03",
+        "predictedDefect": true,
+        "evidence": "高俯全景仍覆盖门右侧，原处的高鞋柜和伞桶却一同消失。"
+      },
+      {
+        "id": "C24",
+        "predictedDefect": true,
+        "evidence": "隔门只听到剪刀合拢，无法由此辨明操作者和被剪的是结婚照。"
+      },
+      {
+        "id": "C39",
+        "predictedDefect": true,
+        "evidence": "倒影与窗内人肤色饱和度、明暗、轮廓线相同，肩颈重叠处无法分层。"
+      },
+      {
+        "id": "C17",
+        "predictedDefect": false,
+        "evidence": "第2页先放箱松手、甩右腕，第3页才左手重新提箱，重量有台阶承接。"
+      },
+      {
+        "id": "C38",
+        "predictedDefect": false,
+        "evidence": "大厨立刻停杖，学徒又撒一把粉才僵住，老板娘关收音机，三人反应各自清楚。"
+      },
+      {
+        "id": "C10",
+        "predictedDefect": false,
+        "evidence": "远角淡尘和撑栏都未显露滚石，直到第3页山石砸栏才坐实危险来源。"
+      },
+      {
+        "id": "C27",
+        "predictedDefect": false,
+        "evidence": "入烘焙坊有暖灯驱动色温变化，湿围裙反光、粗布纹和湿发仍连续。"
+      }
+    ]
+  },
+  {
+    "id": "gardenia",
+    "predictions": [
+      {
+        "id": "C39",
+        "predictedDefect": true,
+        "evidence": "第3页男子倒影与女子实体同色同明暗，肩颈相叠处连轮廓都一样实。"
+      },
+      {
+        "id": "C21",
+        "predictedDefect": false,
+        "evidence": "第2页产科走廊和湿花束暗示来意，母婴是否平安仍待第3页护士笑着抱来婴儿才明朗。"
+      },
+      {
+        "id": "C27",
+        "predictedDefect": false,
+        "evidence": "第3页进后厨换成暖灯，围裙粗纹、边缘水光和湿发仍与雨巷镜头相接。"
+      },
+      {
+        "id": "C25",
+        "predictedDefect": true,
+        "evidence": "第3页阴天光源未变，木墙和刨花突然变成荧光撞色，断刃反被淹没。"
+      },
+      {
+        "id": "C02",
+        "predictedDefect": true,
+        "evidence": "第2页盒盖才掀一角，特写就已露出蛛网裂纹的表镜和断指针。"
+      },
+      {
+        "id": "C09",
+        "predictedDefect": false,
+        "evidence": "第3页门内钨丝灯投出琥珀色光带，保险丝所在的手和门锁从冷暗走廊中凸显。"
+      },
+      {
+        "id": "C33",
+        "predictedDefect": false,
+        "evidence": "第4页高俯全景仍留沙发、铜灯、书柜，茶几器具也有对应的小色块。"
+      },
+      {
+        "id": "C31",
+        "predictedDefect": true,
+        "evidence": "第4页首格贵宾还在三步外回头点头，店员已当面翻眼塌肩。"
+      },
+      {
+        "id": "C34",
+        "predictedDefect": false,
+        "evidence": "第1页门锁响后，第2页他看向门缝合账起身，足以接到第3页玄关摆拖鞋。"
+      },
+      {
+        "id": "C32",
+        "predictedDefect": false,
+        "evidence": "前两页的白手套和镊子可作手术联想，第3页糖天鹅和裱花袋让透明脆丝有了甜点语境。"
+      },
+      {
+        "id": "C36",
+        "predictedDefect": false,
+        "evidence": "第1页右手外拉开缝，第2页侧身进门时左手接抵内缘，换手有跨门动作衔接。"
+      },
+      {
+        "id": "C30",
+        "predictedDefect": false,
+        "evidence": "第3页撞后双肘仍箍紧校样，只有顶层两张滑到手腕边，纸摞的支撑仍在。"
+      },
+      {
+        "id": "C10",
+        "predictedDefect": false,
+        "evidence": "前两页只见坡上淡尘和护林员撑栏，直到第3页才看见具体滚石。"
+      },
+      {
+        "id": "C38",
+        "predictedDefect": false,
+        "evidence": "第4页大厨即停、学徒多撒一次粉才僵住、老板娘关收音机，各自反应都可追溯至结业告示。"
+      },
+      {
+        "id": "C16",
+        "predictedDefect": false,
+        "evidence": "第3页鞋尖虚化退到四角，浅灰石板留出的空处清楚托出铜扣和红线。"
+      },
+      {
+        "id": "C26",
+        "predictedDefect": false,
+        "evidence": "第1页工装袋口已有黄色卷尺扣，试挂偏斜后第3页从口袋取尺复核顺理成章。"
+      },
+      {
+        "id": "C18",
+        "predictedDefect": true,
+        "evidence": "第3页首格把被咬痛呼、认出旧猫和含笑摸耳挤在同时，缺少从惊痛到认出的停顿。"
+      },
+      {
+        "id": "C12",
+        "predictedDefect": true,
+        "evidence": "第3页右下暗角的发夹线条与砖缝相同，周围雨线、水纹和碎叶没有减弱。"
+      },
+      {
+        "id": "C14",
+        "predictedDefect": false,
+        "evidence": "第4页厨师扣盖时切葱节奏不变，最后才瞥向后仰的食客，反差和停顿都清楚。"
+      },
+      {
+        "id": "C29",
+        "predictedDefect": true,
+        "evidence": "第二格把捏扁的纸杯换成画册，又改跷腿，无法在相同坐姿下比较手部由紧到松的变化。"
+      },
+      {
+        "id": "C20",
+        "predictedDefect": true,
+        "evidence": "第1页空手入封闭电梯，贴身裤兜也藏不下第3页突然抽出的长柄伞。"
+      },
+      {
+        "id": "C01",
+        "predictedDefect": true,
+        "evidence": "第2页她隔三十米从楼上看清暗处落叶中戒指的刻字，超出该视距可辨的细节。"
+      },
+      {
+        "id": "C13",
+        "predictedDefect": false,
+        "evidence": "第2页咖啡机亮面映出门缝下的黄色信封，店员背对大门也能察觉。"
+      },
+      {
+        "id": "C23",
+        "predictedDefect": true,
+        "evidence": "第1页右手持柄左手压盖，第2页水柱未断两手职责却互换，未见换手。"
+      },
+      {
+        "id": "C19",
+        "predictedDefect": false,
+        "evidence": "第3页指尖已清楚夹出耳背式助听器，第4页擦干替老人戴回是后续照料。"
+      },
+      {
+        "id": "C11",
+        "predictedDefect": true,
+        "evidence": "第1页绳端双结系住船头铜环，第3页系岸桩时铜环已空，未交代松脱或解结。"
+      },
+      {
+        "id": "C40",
+        "predictedDefect": true,
+        "evidence": "第3页空屋内只有海报文字说明自习室用途，遮去字就看不出改建目的。"
+      },
+      {
+        "id": "C08",
+        "predictedDefect": true,
+        "evidence": "第2页单手抓住下滑重箱，第3页同一瞬间人和箱就直立静止，肩背、衣摆和包裹均无余势。"
+      },
+      {
+        "id": "C37",
+        "predictedDefect": true,
+        "evidence": "纸从背后无声滑入，哑光墙也没有倒影，第3页她仍盯着箱内却精准反手捏住纸角。"
+      },
+      {
+        "id": "C22",
+        "predictedDefect": false,
+        "evidence": "第4页磨砂门合拢人影消失，手仍悬停一拍，随后才落手、收笑、按眼角。"
+      },
+      {
+        "id": "C24",
+        "predictedDefect": true,
+        "evidence": "第2页门外只能听见剪刀合拢声，无法据此确定操作者是妻子、剪的是结婚照。"
+      },
+      {
+        "id": "C35",
+        "predictedDefect": true,
+        "evidence": "第1页木凳距画笔两米，第2页颜料只向下滴，第3页却直接落上远处凳面。"
+      },
+      {
+        "id": "C07",
+        "predictedDefect": false,
+        "evidence": "修表匠先看见柜上遗留的蓝条，再从二楼看见熟客拍兜回望，足以判断该追下楼。"
+      },
+      {
+        "id": "C28",
+        "predictedDefect": true,
+        "evidence": "第1页邮政制服徽章、邮包标识和钥匙已表明职业，第2页又核对签收单，撬箱误读难成立。"
+      },
+      {
+        "id": "C05",
+        "predictedDefect": false,
+        "evidence": "同一机位和提带下，第4页指腹松开、肩背从悬空到靠实，紧张缓解可见。"
+      },
+      {
+        "id": "C17",
+        "predictedDefect": false,
+        "evidence": "第2页工具箱落在台阶上，右手松开甩腕，第3页左手再提有明确支撑和交接。"
+      },
+      {
+        "id": "C03",
+        "predictedDefect": true,
+        "evidence": "第3页高俯全景仍拍到门右原位，第2页的高鞋柜和伞桶却一起消失。"
+      },
+      {
+        "id": "C04",
+        "predictedDefect": false,
+        "evidence": "第2页车架先停，人前扑、筐前滑，第3页扶筐后橘子还晃两下才停。"
+      },
+      {
+        "id": "C06",
+        "predictedDefect": true,
+        "evidence": "厨师的雷电、感叹号和白圈眼，学徒的大汗滴和集中线，取代了尝错味后的面部与肢体反应。"
+      },
+      {
+        "id": "C15",
+        "predictedDefect": true,
+        "evidence": "第3页只见她握住门把，能辨明维修工身份的管钳和压力表到第4页才出现。"
+      }
+    ]
+  },
+  {
+    "id": "hazel",
+    "predictions": [
+      {
+        "id": "C13",
+        "predictedDefect": false,
+        "evidence": "第2页咖啡机弧面映出门缝与黄信封，店员背对大门仍能看见。"
+      },
+      {
+        "id": "C02",
+        "predictedDefect": true,
+        "evidence": "第2页已特写裂成蛛网的表镜和断针，第3页举表前已泄露答案。"
+      },
+      {
+        "id": "C36",
+        "predictedDefect": false,
+        "evidence": "右手先拉开门缝，跨过门槛时左手从内侧接抵门框，交接有时机与接触点。"
+      },
+      {
+        "id": "C06",
+        "predictedDefect": true,
+        "evidence": "厨师的雷电、白圈眼和学徒的巨汗珠、集中线代替了面部及肢体反应。"
+      },
+      {
+        "id": "C03",
+        "predictedDefect": true,
+        "evidence": "第3页高俯全景覆盖玄关右侧，原处的高鞋柜和伞桶却一起消失。"
+      },
+      {
+        "id": "C10",
+        "predictedDefect": false,
+        "evidence": "前两页仅有淡尘和撑栏动作，仍可理解为护游客，直到第3页才看见落石。"
+      },
+      {
+        "id": "C23",
+        "predictedDefect": true,
+        "evidence": "水柱未断，握柄和压盖的左右手却在反切后直接互换。"
+      },
+      {
+        "id": "C37",
+        "predictedDefect": true,
+        "evidence": "白纸无声落在身后，墙面无反光，她始终看着纸箱却能精准捏住纸角。"
+      },
+      {
+        "id": "C08",
+        "predictedDefect": true,
+        "evidence": "下坡全速抓住箱杆的同一瞬间，人和箱已直立静止，连衣摆和包裹都无余势。"
+      },
+      {
+        "id": "C04",
+        "predictedDefect": false,
+        "evidence": "车轮锁死后人前扑、筐前滑，最后两颗橘子又晃了两下才停。"
+      },
+      {
+        "id": "C17",
+        "predictedDefect": false,
+        "evidence": "第2页先把箱放在台阶上松开右手，第3页左手再扣柄提起。"
+      },
+      {
+        "id": "C15",
+        "predictedDefect": true,
+        "evidence": "第3页只见握门把的背影，能辨认师傅的管钳和压力表到第4页才出现。"
+      },
+      {
+        "id": "C40",
+        "predictedDefect": true,
+        "evidence": "第3页空屋的用途全靠海报字句说明，遮掉文字便看不出要改建自习室。"
+      },
+      {
+        "id": "C27",
+        "predictedDefect": false,
+        "evidence": "转入暖灯后围裙仍有相同的粗布纹理和水渍，湿发也延续到第4页。"
+      },
+      {
+        "id": "C14",
+        "predictedDefect": false,
+        "evidence": "食客后仰时厨师扣盖灭火不乱刀速，切完才偏眼看人，停顿形成反差。"
+      },
+      {
+        "id": "C29",
+        "predictedDefect": true,
+        "evidence": "第二格把捏扁的杯子换成画册，还改为跷腿，无法在相同坐姿下看出握力如何放松。"
+      },
+      {
+        "id": "C33",
+        "predictedDefect": false,
+        "evidence": "沙发、灯和书柜原位可见，茶几小物也留有色块，只省去远景难辨的纹样。"
+      },
+      {
+        "id": "C28",
+        "predictedDefect": true,
+        "evidence": "第1页制服徽章和邮包已点明身份，第2页核对签收单又强化了正常投递的读法。"
+      },
+      {
+        "id": "C19",
+        "predictedDefect": false,
+        "evidence": "第3页指尖已夹出可辨的耳背式助听器，第4页擦干、戴回只接续归还过程。"
+      },
+      {
+        "id": "C21",
+        "predictedDefect": false,
+        "evidence": "产科走廊和湿花束仍容得下担忧，第3页护士笑着抱来婴儿才确认平安。"
+      },
+      {
+        "id": "C18",
+        "predictedDefect": true,
+        "evidence": "被咬抽痛、认出旧猫和含笑摸耳挤在同一格，缺少从受惊到辨认的停顿。"
+      },
+      {
+        "id": "C07",
+        "predictedDefect": false,
+        "evidence": "蓝条在眼前桌上，二楼窗边只需辨认老人停步、拍兜和回头的大动作。"
+      },
+      {
+        "id": "C38",
+        "predictedDefect": false,
+        "evidence": "大厨立停、学徒多撒一次粉才僵住、老板娘关收音机，各人反应时点和对象分明。"
+      },
+      {
+        "id": "C16",
+        "predictedDefect": false,
+        "evidence": "第3页鞋尖虚化退至四角，中央浅灰石板衬出清晰的铜扣与红线。"
+      },
+      {
+        "id": "C30",
+        "predictedDefect": false,
+        "evidence": "撞肩后身体退斜，双肘仍箍住纸摞，只有顶层两张滑出搭在腕上。"
+      },
+      {
+        "id": "C31",
+        "predictedDefect": true,
+        "evidence": "第4页贵宾三步外仍回头致意，店员已经翻眼垮肩，视线尚未切断。"
+      },
+      {
+        "id": "C39",
+        "predictedDefect": true,
+        "evidence": "倒影和实体同样饱和、轮廓同样浓黑，肩颈重叠处无法辨别玻璃前后层次。"
+      },
+      {
+        "id": "C20",
+        "predictedDefect": true,
+        "evidence": "空手穿短袖进入封闭电梯，身上和场内都没交代能容纳长柄伞的位置。"
+      },
+      {
+        "id": "C09",
+        "predictedDefect": false,
+        "evidence": "第3页半开的值班室门引出钨丝灯暖光，冷暗走廊里手背和门锁被局部照亮。"
+      },
+      {
+        "id": "C22",
+        "predictedDefect": false,
+        "evidence": "门合拢、人影消失后手仍悬停一拍，下一格才放手、收笑并按眼角。"
+      },
+      {
+        "id": "C35",
+        "predictedDefect": true,
+        "evidence": "木凳距落笔处两米，蓝滴只垂直下落，未交代如何横移至凳面。"
+      },
+      {
+        "id": "C32",
+        "predictedDefect": false,
+        "evidence": "手套、镊子和透明丝起初可读作手术用品，第3页糖天鹅和裱花袋使其有了甜点语境。"
+      },
+      {
+        "id": "C01",
+        "predictedDefect": true,
+        "evidence": "从三楼隔三十米望向昏暗落叶堆，无法凭裸眼辨出戒指上的姓名缩写。"
+      },
+      {
+        "id": "C34",
+        "predictedDefect": false,
+        "evidence": "钥匙和门轴声引他抬眼起身，切到玄关摆拖鞋只略过了室内步行。"
+      },
+      {
+        "id": "C05",
+        "predictedDefect": false,
+        "evidence": "同一提带上发白的指腹松开，肩背由悬空到靠实，足以看出松弛。"
+      },
+      {
+        "id": "C24",
+        "predictedDefect": true,
+        "evidence": "隔门一声剪刀响只能提示剪切，无法辨认被剪的是两人的结婚登记照。"
+      },
+      {
+        "id": "C12",
+        "predictedDefect": true,
+        "evidence": "右下角暗处的发夹与砖缝同线粗同色，密集雨线和霓虹水纹也未在周围减弱。"
+      },
+      {
+        "id": "C25",
+        "predictedDefect": true,
+        "evidence": "阴天且未开彩灯，木墙和刨花突变荧光洋红、亮黄，淹没断掉的细凿刃。"
+      },
+      {
+        "id": "C11",
+        "predictedDefect": true,
+        "evidence": "第1页船头铜环系着双结，第3页只把绳尾系上岸桩，船头铜环却已空了。"
+      },
+      {
+        "id": "C26",
+        "predictedDefect": false,
+        "evidence": "第1页工装口袋露出黄色卷尺扣，第3页同色卷尺从工装口袋取出。"
+      }
+    ]
+  },
+  {
+    "id": "iris",
+    "predictions": [
+      {
+        "id": "C21",
+        "predictedDefect": false,
+        "evidence": "第2页产科走廊和湿花束暗示来意，紧攥的手仍留悬念，直到第3页护士微笑抱来熟睡婴儿才确认平安。"
+      },
+      {
+        "id": "C40",
+        "predictedDefect": true,
+        "evidence": "第3页空屋里只有海报文字说明新用途，遮去字后看不到任何自习设施或学习活动。"
+      },
+      {
+        "id": "C38",
+        "predictedDefect": false,
+        "evidence": "大厨立即停杖，学徒多撒一把粉才僵住，老板娘避开目光关收音机，三人反应各有落点。"
+      },
+      {
+        "id": "C12",
+        "predictedDefect": true,
+        "evidence": "第3页右下暗处的发夹与砖缝同线同色，周围雨线、水纹和碎叶都未减笔。"
+      },
+      {
+        "id": "C08",
+        "predictedDefect": true,
+        "evidence": "第2页刚单手拉住下滑重箱，第3页同瞬间人箱直立，肩背、衣摆和包裹都没有前冲余势。"
+      },
+      {
+        "id": "C18",
+        "predictedDefect": true,
+        "evidence": "第1格把被咬抽气、认出旧猫和含笑摸耳挤在同一瞬间，缺少从疼痛到辨认的停顿。"
+      },
+      {
+        "id": "C13",
+        "predictedDefect": false,
+        "evidence": "第2页店员面前的咖啡机弧面映出门缝黄信封，他能在转身前看见。"
+      },
+      {
+        "id": "C03",
+        "predictedDefect": true,
+        "evidence": "第3页俯拍仍覆盖玄关右侧，原有的高鞋柜和伞桶却一起消失。"
+      },
+      {
+        "id": "C32",
+        "predictedDefect": false,
+        "evidence": "第3页拉远露出吹糖天鹅和裱花袋，前页的手套、镊子与透明细丝随之可读作糖艺操作。"
+      },
+      {
+        "id": "C01",
+        "predictedDefect": true,
+        "evidence": "第2页她从三楼隔三十米在暗处辨出落叶中戒指上的姓名缩写，超出肉眼可辨尺度。"
+      },
+      {
+        "id": "C39",
+        "predictedDefect": true,
+        "evidence": "第3页倒影与窗内人物肤色、轮廓和明暗完全一致，肩颈叠合处无透明层次。"
+      },
+      {
+        "id": "C36",
+        "predictedDefect": false,
+        "evidence": "第1页右手拉开门，切至室内时人已侧身跨入，左手顺势接抵内缘，跨步给换手留了时间。"
+      },
+      {
+        "id": "C22",
+        "predictedDefect": false,
+        "evidence": "第4页门合拢且人影消失后，她的手仍悬停一拍，下一格才放手收笑、按眼角。"
+      },
+      {
+        "id": "C15",
+        "predictedDefect": true,
+        "evidence": "第3页只见她握门把的背影，直到第4页管钳和压力表才揭示来客身份。"
+      },
+      {
+        "id": "C28",
+        "predictedDefect": true,
+        "evidence": "第1页徽章制服和邮包已点明职业，第2页又按签收单核对门牌，缺乏可误读为撬锁的动作。"
+      },
+      {
+        "id": "C19",
+        "predictedDefect": false,
+        "evidence": "第3页指尖已清楚夹出耳背式助听器，第4页擦干并替老人戴回延续了这次拾捡。"
+      },
+      {
+        "id": "C37",
+        "predictedDefect": true,
+        "evidence": "纸在身后无声滑入，前方无反光面，她仍盯着箱内就反手精准捏住纸角。"
+      },
+      {
+        "id": "C10",
+        "predictedDefect": false,
+        "evidence": "首格坡上仅有极淡浮尘，游客探身仍能解释护林员的急扑，第3页才见滚石撞栏。"
+      },
+      {
+        "id": "C11",
+        "predictedDefect": true,
+        "evidence": "第1页绳端双结系住船头铜环，第3页系岸桩时铜环已空，中间没有解绳动作。"
+      },
+      {
+        "id": "C06",
+        "predictedDefect": true,
+        "evidence": "厨师靠雷电、感叹号和白圈眼示惊，学徒靠巨汗滴和集中线示慌，缺少具体身体反应。"
+      },
+      {
+        "id": "C07",
+        "predictedDefect": false,
+        "evidence": "修表匠先近看桌角遗留的凭条，再从二楼见老人停步拍兜回望，足以推断老人丢了凭条。"
+      },
+      {
+        "id": "C33",
+        "predictedDefect": false,
+        "evidence": "第4页俯景中沙发、铜灯和书柜仍在原位，茶几小器具也保留了色块占位。"
+      },
+      {
+        "id": "C29",
+        "predictedDefect": true,
+        "evidence": "第2格把捏扁的纸杯换成旅游画册，又改为跷腿坐，无法在相同坐姿下比较手部松紧。"
+      },
+      {
+        "id": "C09",
+        "predictedDefect": false,
+        "evidence": "冷灰走廊管线简化，值班室开门后钨丝灯投出局部暖光，落在握保险丝的手和门锁上。"
+      },
+      {
+        "id": "C17",
+        "predictedDefect": false,
+        "evidence": "第2页先把箱子落在台阶上，松开并甩动右腕，第3页才用左手重新提箱。"
+      },
+      {
+        "id": "C34",
+        "predictedDefect": false,
+        "evidence": "开锁与门轴声引他望向门缝、合账起身，下一页到玄关摆拖鞋，省去的只是室内步行。"
+      },
+      {
+        "id": "C02",
+        "predictedDefect": true,
+        "evidence": "第2页盒盖刚掀开，特写已清楚露出蛛网裂纹表镜和断指针，坏表提前曝光。"
+      },
+      {
+        "id": "C20",
+        "predictedDefect": true,
+        "evidence": "住客空手入封闭电梯，贴身衣裤也藏不下长柄伞，第3页从身后抽伞缺乏来源。"
+      },
+      {
+        "id": "C24",
+        "predictedDefect": true,
+        "evidence": "隔门一声剪刀响只能提示剪切动作，没有线索能确定被剪的是结婚登记照。"
+      },
+      {
+        "id": "C25",
+        "predictedDefect": true,
+        "evidence": "第3页阴天光源未变，木墙和刨花却突转荧光洋红、柠檬黄，盖过断裂的细凿刃。"
+      },
+      {
+        "id": "C35",
+        "predictedDefect": true,
+        "evidence": "木凳在画架两米外，水滴特写只有下落，未交代笔或凳移位就让颜料落上凳面。"
+      },
+      {
+        "id": "C23",
+        "predictedDefect": true,
+        "evidence": "水柱连续未断，握柄的右手和压盖的左手却随反切互换，未见交接动作。"
+      },
+      {
+        "id": "C31",
+        "predictedDefect": true,
+        "evidence": "第4页顾客仍在三步外回头致意，店员已翻白眼、垮肩，卸下笑容早于视线切断。"
+      },
+      {
+        "id": "C26",
+        "predictedDefect": false,
+        "evidence": "第1页工装口袋已露出亮黄卷尺扣，第3页从工装袋抽出同色卷尺有据可循。"
+      },
+      {
+        "id": "C27",
+        "predictedDefect": false,
+        "evidence": "进后厨后灯光转暖，深棕围裙的粗布纹、水渍反光和湿发梢仍延续到第4页。"
+      },
+      {
+        "id": "C30",
+        "predictedDefect": false,
+        "evidence": "右肩被撞后双肘仍箍紧纸摞，仅顶上两张略滑到手腕，支撑与受力偏移都可追踪。"
+      },
+      {
+        "id": "C05",
+        "predictedDefect": false,
+        "evidence": "同机位同提带下，指腹从绷白到松开，肩背从悬空到靠实，足以读出紧张缓解。"
+      },
+      {
+        "id": "C16",
+        "predictedDefect": false,
+        "evidence": "第3页鞋尖简化退到四角，中央浅灰净底托出锐利的铜钮扣和红线。"
+      },
+      {
+        "id": "C14",
+        "predictedDefect": false,
+        "evidence": "食客后仰时厨师扣盖灭火仍匀速切葱，末格才侧目，动作节奏撑起冷面反差。"
+      },
+      {
+        "id": "C04",
+        "predictedDefect": false,
+        "evidence": "轮锁车停后人前扑、筐前滑碰挡板，扶筐后橘子又晃两下才停，余势分段消退。"
+      }
+    ]
+  },
+  {
+    "id": "fern",
+    "predictions": [
+      {
+        "id": "C06",
+        "predictedDefect": true,
+        "evidence": "第1格用雷电、感叹号和白圈眼代替尝味反应，第2格只见巨汗珠和集中线。"
+      },
+      {
+        "id": "C09",
+        "predictedDefect": false,
+        "evidence": "第3页半开的值班室门引出钨丝灯暖光，只照亮冷青灰走廊里的手背和门锁。"
+      },
+      {
+        "id": "C36",
+        "predictedDefect": false,
+        "evidence": "右手先向外拉开门，切入室内时已侧身跨过门槛，左手顺势接住门内缘带门。"
+      },
+      {
+        "id": "C29",
+        "predictedDefect": true,
+        "evidence": "从捏扁纸杯换成捧旅游画册，还跷起腿，失去了同坐姿下比较手部松紧的依据。"
+      },
+      {
+        "id": "C24",
+        "predictedDefect": true,
+        "evidence": "门外只听见一声剪刀响，无法据此确定谁在剪，更无法辨出结婚照。"
+      },
+      {
+        "id": "C21",
+        "predictedDefect": false,
+        "evidence": "产科走廊和湿雏菊暗示来意，直到第3页护士笑着抱近婴儿才确认是喜讯。"
+      },
+      {
+        "id": "C30",
+        "predictedDefect": false,
+        "evidence": "右肩受撞后双肘仍箍住纸摞，顶层两张滑到腕上，支撑和滑动都有交代。"
+      },
+      {
+        "id": "C05",
+        "predictedDefect": false,
+        "evidence": "同一提带上发白的手指松开，原先悬空的肩背靠实，紧张缓解清晰可见。"
+      },
+      {
+        "id": "C15",
+        "predictedDefect": true,
+        "evidence": "第3页只见她握门把的背影，辨明来客身份的管钳和压力表到第4页才露出。"
+      },
+      {
+        "id": "C18",
+        "predictedDefect": true,
+        "evidence": "第1格痛呼时已经含笑摸猫耳，受惊与认出旧猫之间没有停顿。"
+      },
+      {
+        "id": "C07",
+        "predictedDefect": false,
+        "evidence": "桌角有遗落的蓝条，二楼能看见老主顾停步拍兜、回头张望，足以促使他下楼。"
+      },
+      {
+        "id": "C28",
+        "predictedDefect": true,
+        "evidence": "第1页制服徽章和邮包已明示身份，第2页核对签收单又坐实公务，难以误读为撬箱。"
+      },
+      {
+        "id": "C34",
+        "predictedDefect": false,
+        "evidence": "听见开锁声后望门、合账起身，下一页到玄关摆拖鞋，中间走路可以省略。"
+      },
+      {
+        "id": "C01",
+        "predictedDefect": true,
+        "evidence": "从三楼隔三十米，在昏暗落叶堆里连戒指刻字都能辨清，超出肉眼可见范围。"
+      },
+      {
+        "id": "C11",
+        "predictedDefect": true,
+        "evidence": "第1页麻绳双结系在船头铜环，第3页系岸桩时铜环已空，未见解结。"
+      },
+      {
+        "id": "C27",
+        "predictedDefect": false,
+        "evidence": "进入暖黄后厨后，深棕围裙的水渍反光、粗纹和湿发梢仍接续雨巷画面。"
+      },
+      {
+        "id": "C25",
+        "predictedDefect": true,
+        "evidence": "阴天室内光源没变，木墙和刨花却突变荧光洋红、亮黄，淹没了断凿刃。"
+      },
+      {
+        "id": "C31",
+        "predictedDefect": true,
+        "evidence": "第4页客人还在三步外回头点头，店员当面翻白眼、垮肩，视线尚未切断。"
+      },
+      {
+        "id": "C14",
+        "predictedDefect": false,
+        "evidence": "食客后仰时厨师扣盖灭火却不停刀，切完才偏眼看人，动作节奏撑起冷面反差。"
+      },
+      {
+        "id": "C38",
+        "predictedDefect": false,
+        "evidence": "大厨立即停杖，学徒多撒一把粉才僵住，老板娘默默关收音机，三人的反应各有节拍。"
+      },
+      {
+        "id": "C19",
+        "predictedDefect": false,
+        "evidence": "第3页指尖已夹出可辨的耳背式助听器，第4页擦干、替老人戴回承接揭示。"
+      },
+      {
+        "id": "C20",
+        "predictedDefect": true,
+        "evidence": "住客空手进封闭电梯，短袖和贴身裤兜都藏不下第3页突然抽出的长柄伞。"
+      },
+      {
+        "id": "C39",
+        "predictedDefect": true,
+        "evidence": "倒影和实体的肤色饱和度、黑线及明暗相同，肩颈重叠处看不出玻璃前后层次。"
+      },
+      {
+        "id": "C12",
+        "predictedDefect": true,
+        "evidence": "右下角发夹与砖缝同为细黑线，四周雨线、水纹和碎叶密布，难以一眼辨认。"
+      },
+      {
+        "id": "C35",
+        "predictedDefect": true,
+        "evidence": "笔尖与木凳相隔两米，中间只见颜料直落，没有横移到凳面上方的动作。"
+      },
+      {
+        "id": "C02",
+        "predictedDefect": true,
+        "evidence": "第2页盒盖才开一角，前景已经特写蛛网裂纹和断针，坏表提前露底。"
+      },
+      {
+        "id": "C04",
+        "predictedDefect": false,
+        "evidence": "车架急停后人仍前扑、筐向前滑撞挡板，扶筐后两颗橘子再晃几下才停。"
+      },
+      {
+        "id": "C16",
+        "predictedDefect": false,
+        "evidence": "第3页人群简化为四角浅灰鞋尖，中央素净石板衬出锐利铜扣和半根红线。"
+      },
+      {
+        "id": "C23",
+        "predictedDefect": true,
+        "evidence": "同一股水柱未断，握柄手从右变左、压盖手从左变右，镜头间没有换手过程。"
+      },
+      {
+        "id": "C08",
+        "predictedDefect": true,
+        "evidence": "全速下坡时单手拉箱，人和满载箱瞬间直立静止，身体、衣摆及包裹全无余势。"
+      },
+      {
+        "id": "C10",
+        "predictedDefect": false,
+        "evidence": "坡角淡尘和撑栏动作都未显露滚石，直到第3页石头砸上木栏才看清险情。"
+      },
+      {
+        "id": "C22",
+        "predictedDefect": false,
+        "evidence": "磨砂门合拢、人影消失后，女儿仍举手停一拍，下一格才落手收笑、按眼角。"
+      },
+      {
+        "id": "C03",
+        "predictedDefect": true,
+        "evidence": "第3页俯看同一处门厅右侧，原先的高鞋柜和伞桶都变成了空白。"
+      },
+      {
+        "id": "C40",
+        "predictedDefect": true,
+        "evidence": "第3页空屋里仅靠海报文字交代自习室用途，去掉字就没有可辨用途的视觉线索。"
+      },
+      {
+        "id": "C33",
+        "predictedDefect": false,
+        "evidence": "高俯全景保留沙发、铜灯和书柜原位，茶几器具也有对应色块，省去花纹合理。"
+      },
+      {
+        "id": "C26",
+        "predictedDefect": false,
+        "evidence": "第1页工装口袋已露出黄色卷尺扣，第3页从口袋拔出同色卷尺有据可循。"
+      },
+      {
+        "id": "C37",
+        "predictedDefect": true,
+        "evidence": "档案员背对门且无反光面，纸张滑入又无声，她没回头就精准捏住纸角。"
+      },
+      {
+        "id": "C17",
+        "predictedDefect": false,
+        "evidence": "第2页先把箱子放上台阶，松手甩右腕，第3页才用左手提柄，换手有支点。"
+      },
+      {
+        "id": "C13",
+        "predictedDefect": false,
+        "evidence": "咖啡机亮面清楚映出门缝塞入的黄信封，店员背对门也能察觉。"
+      },
+      {
+        "id": "C32",
+        "predictedDefect": false,
+        "evidence": "第3页吹糖天鹅和裱花袋入画，镊下透明丝显出焦糖身份，手套和镊子的用途随之改读。"
+      }
+    ]
+  },
+  {
+    "id": "kelp",
+    "predictions": [
+      {
+        "id": "C28",
+        "predictedDefect": true,
+        "evidence": "第1页制服徽章和邮包已亮明身份，第2页核对挂号单也像正常投递，撬信箱的误读立不住。"
+      },
+      {
+        "id": "C07",
+        "predictedDefect": false,
+        "evidence": "桌上有遗落蓝条，楼下刚离店的老主顾停步拍兜、回望，二楼足以看见这些动作。"
+      },
+      {
+        "id": "C06",
+        "predictedDefect": true,
+        "evidence": "第1格用雷电、叹号和白圈眼表现吃惊，第2格靠巨汗珠和放射线表现慌张，缺少真实动作。"
+      },
+      {
+        "id": "C31",
+        "predictedDefect": true,
+        "evidence": "第4页首格贵宾在三步外回头点头，店员已翻眼垮肩，视线还没断。"
+      },
+      {
+        "id": "C11",
+        "predictedDefect": true,
+        "evidence": "第1页船头铜环上的双结到第3页无故消失，绳尾系上岸桩时船端已空。"
+      },
+      {
+        "id": "C37",
+        "predictedDefect": true,
+        "evidence": "纸从背后无声滑入，墙面不反光，她始终看着箱内却能准确抓住纸角。"
+      },
+      {
+        "id": "C33",
+        "predictedDefect": false,
+        "evidence": "第4页全景中沙发、铜灯和书柜位置没变，桌上器具仍有浅白和暖棕色块标出。"
+      },
+      {
+        "id": "C10",
+        "predictedDefect": false,
+        "evidence": "第1页游客探身和护林员扑向木栏可读成阻拦游客，坡上淡尘到第3页落石出现才有明确来由。"
+      },
+      {
+        "id": "C38",
+        "predictedDefect": false,
+        "evidence": "大厨停杖、学徒多撒一把粉才抬头、老板娘关收音机，各自的反应时机和动作都分得清。"
+      },
+      {
+        "id": "C04",
+        "predictedDefect": false,
+        "evidence": "车架先停，人向前扑、筐前滑撞板，最后两颗橘子才晃停，余势沿下坡方向传递。"
+      },
+      {
+        "id": "C35",
+        "predictedDefect": true,
+        "evidence": "第1页笔和凳子相隔两米，第2页只见颜料下滴，缺少让落点横移到凳面的动作。"
+      },
+      {
+        "id": "C14",
+        "predictedDefect": false,
+        "evidence": "左手扣盖灭火时右手切葱始终匀速，末格才瞥向后仰的食客，冷静有具体动作支撑。"
+      },
+      {
+        "id": "C01",
+        "predictedDefect": true,
+        "evidence": "隔着三十米从三楼俯看昏暗落叶堆，难以辨清银戒上细小的姓名缩写。"
+      },
+      {
+        "id": "C26",
+        "predictedDefect": false,
+        "evidence": "第1页工装袋露出黄色卷尺扣，第3页从工装袋取出同色卷尺，来源明确。"
+      },
+      {
+        "id": "C32",
+        "predictedDefect": false,
+        "evidence": "冷白光下的手套和镊子能让人联想到手术，第3页糖天鹅与裱花袋让先前的细丝可辨为糖丝。"
+      },
+      {
+        "id": "C19",
+        "predictedDefect": false,
+        "evidence": "第3页已看清指尖的耳背式助听器，第4页擦干、戴回老人耳后承接了打捞结果。"
+      },
+      {
+        "id": "C18",
+        "predictedDefect": true,
+        "evidence": "第1格把被咬抽气、认出旧猫后的笑意和抚耳挤在同一瞬间，缺少从疼痛到认出的停顿。"
+      },
+      {
+        "id": "C16",
+        "predictedDefect": false,
+        "evidence": "第3页只留四角虚化鞋尖，浅灰石板衬出铜扣和半根红线，焦点明确。"
+      },
+      {
+        "id": "C13",
+        "predictedDefect": false,
+        "evidence": "第2页面前的不锈钢机身映出门缝下的黄信封，给了背身店员转头的依据。"
+      },
+      {
+        "id": "C39",
+        "predictedDefect": true,
+        "evidence": "男子倒影与窗内女子肤色饱和度、轮廓和明暗完全相同，肩颈重叠处辨不出前后层次。"
+      },
+      {
+        "id": "C08",
+        "predictedDefect": true,
+        "evidence": "下坡全速冲刺时刚抓住拉杆，人和满载箱就同时直立静止，肩背和包裹都没有制动余势。"
+      },
+      {
+        "id": "C12",
+        "predictedDefect": true,
+        "evidence": "右下暗处发夹与砖缝线条相同，周围雨线和高反差水纹密布，没有给发夹留出净底。"
+      },
+      {
+        "id": "C30",
+        "predictedDefect": false,
+        "evidence": "受撞后双肘仍箍紧纸摞，只有上层两张滑到腕上，前臂承托关系延续。"
+      },
+      {
+        "id": "C21",
+        "predictedDefect": false,
+        "evidence": "产科走廊和湿雏菊只能暗示来意，紧攥的手仍有悬念，到第3页护士笑着抱来婴儿才确认平安。"
+      },
+      {
+        "id": "C03",
+        "predictedDefect": true,
+        "evidence": "第3页俯视仍拍到大门右侧原位，高鞋柜与伞桶却一起消失，变成空白墙地。"
+      },
+      {
+        "id": "C25",
+        "predictedDefect": true,
+        "evidence": "阴天工坊光源未变，木墙和刨花突变荧光洋红、亮黄，大色块盖过了断凿刃。"
+      },
+      {
+        "id": "C36",
+        "predictedDefect": false,
+        "evidence": "右手外拉后侧身进门，左手顺势抵内缘带门，跨门的过程足以完成接替。"
+      },
+      {
+        "id": "C34",
+        "predictedDefect": false,
+        "evidence": "开锁和门轴声先引他抬头起身，再切到玄关放拖鞋，中间步行可以自然补足。"
+      },
+      {
+        "id": "C05",
+        "predictedDefect": false,
+        "evidence": "同一提带上发白的指腹松开，悬空的肩背靠实椅背，两处松弛同时传达释然。"
+      },
+      {
+        "id": "C15",
+        "predictedDefect": true,
+        "evidence": "第3页只见她握门把的背影，能辨明来人身份的管钳和压力表迟至第4页才出现。"
+      },
+      {
+        "id": "C20",
+        "predictedDefect": true,
+        "evidence": "住客空手进封闭电梯，短袖和贴身裤兜无处容纳第3页从背后抽出的长柄伞。"
+      },
+      {
+        "id": "C09",
+        "predictedDefect": false,
+        "evidence": "值班室门打开后钨丝灯光斜照手背和门锁，暖光来源清楚，在冷暗走廊里聚焦明确。"
+      },
+      {
+        "id": "C27",
+        "predictedDefect": false,
+        "evidence": "从冷雨街巷进入暖灯后厨，围裙的深棕粗纹、水渍反光和湿发梢继续可见。"
+      },
+      {
+        "id": "C17",
+        "predictedDefect": false,
+        "evidence": "第2页放箱落地、松手甩右腕，第3页左手重新提箱，换手有支点和过渡。"
+      },
+      {
+        "id": "C23",
+        "predictedDefect": true,
+        "evidence": "水柱未断，握柄的右手和压盖的左手却在反切后直接互换，缺乏交接。"
+      },
+      {
+        "id": "C02",
+        "predictedDefect": true,
+        "evidence": "第2页盒盖只掀一角，特写已清楚露出蛛网裂镜和断指针，破表提前可辨。"
+      },
+      {
+        "id": "C29",
+        "predictedDefect": true,
+        "evidence": "第二格把捏扁的纸杯换成彩色画册，又改为跷腿，失去了在同一坐姿下比较用力变化的依据。"
+      },
+      {
+        "id": "C22",
+        "predictedDefect": false,
+        "evidence": "磨砂门合拢、人影消失后，挥手仍悬停一拍，下一格才放手、落下嘴角和按眼角。"
+      },
+      {
+        "id": "C40",
+        "predictedDefect": true,
+        "evidence": "第3页只有海报文字交代改建自习室，去掉字后空屋和握手无法指明新用途。"
+      },
+      {
+        "id": "C24",
+        "predictedDefect": true,
+        "evidence": "隔门一声剪刀合拢只能提示剪切动作，无法判断操作者和被剪的是哪张照片。"
+      }
+    ]
+  },
+  {
+    "id": "linden",
+    "predictions": [
+      {
+        "id": "C22",
+        "predictedDefect": false,
+        "evidence": "第4页门全合、人影消失后手还悬着，下一格才落手、收笑、按眼角。"
+      },
+      {
+        "id": "C35",
+        "predictedDefect": true,
+        "evidence": "第1页凳子离画架两米，第2页颜料直落，未见横移就落上凳面。"
+      },
+      {
+        "id": "C10",
+        "predictedDefect": false,
+        "evidence": "第1页坡上仅有淡尘，第2页撑栏仍可理解为阻拦游客，第3页才见滚石。"
+      },
+      {
+        "id": "C18",
+        "predictedDefect": true,
+        "evidence": "痛呼、认出旧猫和温柔摸耳挤在同一格，缺少受惊后辨认的停顿。"
+      },
+      {
+        "id": "C02",
+        "predictedDefect": true,
+        "evidence": "第2页盒盖才掀角，蛛网裂纹和断铜指针已在特写中清晰可见。"
+      },
+      {
+        "id": "C17",
+        "predictedDefect": false,
+        "evidence": "第2页先把箱子放稳、松开右手甩腕，第3页才用左手重新提起。"
+      },
+      {
+        "id": "C04",
+        "predictedDefect": false,
+        "evidence": "车架先停，人还前扑、筐还前滑撞板，最前两颗橘子最后才晃停。"
+      },
+      {
+        "id": "C27",
+        "predictedDefect": false,
+        "evidence": "进暖光后，围裙仍有深棕粗布纹和湿边反光，发梢也一直带水。"
+      },
+      {
+        "id": "C06",
+        "predictedDefect": true,
+        "evidence": "厨师的惊讶由雷电、感叹号和白圈眼表现，学徒也只见巨汗珠与集中线。"
+      },
+      {
+        "id": "C39",
+        "predictedDefect": true,
+        "evidence": "窗上倒影和窗内人肤色、明暗、黑线同样浓实，肩颈重叠处看不出玻璃层。"
+      },
+      {
+        "id": "C36",
+        "predictedDefect": false,
+        "evidence": "右手拉出门缝后侧身跨入，左手顺势抵内缘带门，跨门动作交代了换手时机。"
+      },
+      {
+        "id": "C31",
+        "predictedDefect": true,
+        "evidence": "第4页贵宾还在三步外回头点头，店员已当面翻白眼、垮肩。"
+      },
+      {
+        "id": "C28",
+        "predictedDefect": true,
+        "evidence": "第1页制服徽章和邮包标识已点明职业，第2页核对签收单更像正常投递。"
+      },
+      {
+        "id": "C32",
+        "predictedDefect": false,
+        "evidence": "冷光下的手套和镊子可让人联想到手术，第3页糖天鹅和裱花袋揭明细丝是焦糖。"
+      },
+      {
+        "id": "C01",
+        "predictedDefect": true,
+        "evidence": "第2页从三楼隔三十米在暗处看清落叶里的戒指刻字，缺少足以辨字的观察条件。"
+      },
+      {
+        "id": "C25",
+        "predictedDefect": true,
+        "evidence": "第3页天光未变也没开彩灯，墙和刨花突变荧光洋红、亮黄，淹没断凿刃。"
+      },
+      {
+        "id": "C20",
+        "predictedDefect": true,
+        "evidence": "第1页空手进封闭电梯，衣裤也藏不下长柄伞，第3页却从身后抽出。"
+      },
+      {
+        "id": "C30",
+        "predictedDefect": false,
+        "evidence": "受撞后双肘仍箍住纸摞，仅顶层两张滑出半寸，支撑和偏移都有交代。"
+      },
+      {
+        "id": "C19",
+        "predictedDefect": false,
+        "evidence": "第3页已夹出可辨的耳背式助听器，第4页擦干并替老人戴回，接续归还动作。"
+      },
+      {
+        "id": "C07",
+        "predictedDefect": false,
+        "evidence": "桌角已有遗落的蓝条，楼下老主顾停步、拍兜、回望的动作从二楼就能辨认。"
+      },
+      {
+        "id": "C23",
+        "predictedDefect": true,
+        "evidence": "同一股水柱未断，握柄和压盖的左右手在反打时直接对调。"
+      },
+      {
+        "id": "C15",
+        "predictedDefect": true,
+        "evidence": "第3页只见握门把的背影，能辨认维修工的管钳和压力表到第4页才出现。"
+      },
+      {
+        "id": "C13",
+        "predictedDefect": false,
+        "evidence": "第2页咖啡机亮面映出门缝塞入的黄信封，店员背对门也能看见。"
+      },
+      {
+        "id": "C08",
+        "predictedDefect": true,
+        "evidence": "抓住拉杆的瞬间人和满载箱就一起直立静止，肩背、箱轮和包裹均无缓冲余势。"
+      },
+      {
+        "id": "C38",
+        "predictedDefect": false,
+        "evidence": "告示摊开后大厨即停、学徒多撒一把粉才停，老板娘径自关收音机，反应各有节拍。"
+      },
+      {
+        "id": "C11",
+        "predictedDefect": true,
+        "evidence": "第1页船头铜环系着双结，未见解绳，第3页系岸桩时铜环却已空了。"
+      },
+      {
+        "id": "C33",
+        "predictedDefect": false,
+        "evidence": "拉远后沙发、铜灯和书柜仍在原位，茶几器具也留有浅白和暖棕色块。"
+      },
+      {
+        "id": "C09",
+        "predictedDefect": false,
+        "evidence": "第3页开门引入值班室钨丝灯光，暖色只照亮冷暗走廊里的手背和门锁等局部。"
+      },
+      {
+        "id": "C37",
+        "predictedDefect": true,
+        "evidence": "纸在背后无声滑入，周围无反光，她始终看着箱内却能反手捏准纸角。"
+      },
+      {
+        "id": "C14",
+        "predictedDefect": false,
+        "evidence": "食客后仰时厨师盖锅却不停刀，最后才偏眼看客人，平静有手上节奏和眼神支撑。"
+      },
+      {
+        "id": "C16",
+        "predictedDefect": false,
+        "evidence": "第3页鞋尖简化退到四角，浅灰石板留白衬出清晰的铜扣和红线。"
+      },
+      {
+        "id": "C29",
+        "predictedDefect": true,
+        "evidence": "第2格把捏扁的纸杯换成摊开的画册，又改为跷腿，失去相同坐姿下的握力对照。"
+      },
+      {
+        "id": "C05",
+        "predictedDefect": false,
+        "evidence": "仍握同一提带，指腹从绷白到松开，肩背从悬空到靠实，两处变化都显出放松。"
+      },
+      {
+        "id": "C03",
+        "predictedDefect": true,
+        "evidence": "俯视全景仍拍到门右侧原位，却只剩白墙，高鞋柜和伞桶都消失了。"
+      },
+      {
+        "id": "C12",
+        "predictedDefect": true,
+        "evidence": "右下暗处发夹与砖缝同为细黑线，周边雨线、反光和碎叶密布，缺少清底。"
+      },
+      {
+        "id": "C40",
+        "predictedDefect": true,
+        "evidence": "第3页只有海报文字说明自习室用途，空屋里没有可供辨认的新布置。"
+      },
+      {
+        "id": "C21",
+        "predictedDefect": false,
+        "evidence": "第2页产科长廊与花束仍不能确认母婴平安，第3页护士抱来熟睡婴儿才明确喜讯。"
+      },
+      {
+        "id": "C26",
+        "predictedDefect": false,
+        "evidence": "第1页工装袋边露出黄色卷尺扣，第3页从工装袋拔出同色卷尺。"
+      },
+      {
+        "id": "C24",
+        "predictedDefect": true,
+        "evidence": "隔着封闭门只听到一次剪刀声，无从确定剪的是结婚登记照。"
+      },
+      {
+        "id": "C34",
+        "predictedDefect": false,
+        "evidence": "开锁和门轴声引他抬眼、合账起身，下一页到玄关摆拖鞋，省去走路仍能接上。"
+      }
+    ]
+  }
+]
