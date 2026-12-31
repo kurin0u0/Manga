@@ -1201,7 +1201,7 @@ const instructions={
   D12:['前情　两名拳手刚打完，坐在联椅两头。','让读者看见一个人犹豫着靠近对手。','卷毛是一下子到了对方身旁，还是花了一点时间才决定靠近？','两稿五问都获 10/10。导演一人一票。分镜两票给候选，越肩和反打让人错把冰袋看成拳头。电影感两票给主线，挪过一个座位再挪一个，让犹豫有了时长。']
 }
 let active='D17'
-const localNotes={D12:'',D17:''}
+const localNotes=Object.fromEntries(Object.keys(scenes).map(id=>[id,'']))
 let removed=false,after=false
 function showPage(){
   const {brief,pages}=scenes[active]
@@ -1227,7 +1227,7 @@ function showPage(){
   $('turn').textContent=after?'← 回到上一页':'翻到第 '+pages[1].page+' 页　→'
   $('mark').textContent=removed?'删格试读':example?'练习原稿':'主线原稿'
   $('mark').className='pill'+(removed?' amber':'')
-  $('trace').textContent=removed?'差异　仅隐藏'+focus+'。同页 3 格变 2 格，后页不动。':
+  $('trace').textContent=after?'翻页后保持原文。回到上一页即可'+(removed?'恢复第 2 格。':'试删一格。'):removed?'差异　仅隐藏'+focus+'。同页 3 格变 2 格，后页不动。':
     $('confirm').checked?'范围已确认。仍为原稿，可试剪再恢复。':'尚未改动。勾选短规格后可试剪，翻页随时可用。'
   $('specTarget').textContent=goal
   $('fixed').textContent='只改'+focus+'。保留其他画面、颜色和下一页。'
