@@ -257,7 +257,8 @@ function opinion(root){
   const k=key(),exercise=group==='practice'
   root.append(head(exercise?'同题换一刀':'你的判断'))
   if(!reveal())root.append(para(exercise?'哪种剪法更经得起另一种解释？':'每篇甲乙阅读位置随机分配。可以保留平局，记录只在本次阅读中有效。','muted'))
-  const own=votes[k]||{group,id:story().id,order:pair(),decisions:{},note:''}
+  if(!reveal()&&group==='open')root.append(para('若要单独统计盲读，请先看完甲乙各六页，再于试剪和揭晓前选票。','muted'))
+  const own=votes[k]||{group,id:story().id,order:pair(),decisions:{},atVote:{},note:''}
   const list=exercise?['剪法']:screens
   for(const [i,name] of list.entries()){
     const line=tag('div','pick'),caption=tag('span')
@@ -265,8 +266,16 @@ function opinion(root){
     const buttons=tag('div')
     for(const t of ['甲','乙','平局']){
       buttons.append(button(t,()=>{
-        if(own.decisions[name]===t)delete own.decisions[name]
-        else own.decisions[name]=t
+        if(own.decisions[name]===t){
+          delete own.decisions[name]
+          delete own.atVote[name]
+        }else{
+          own.decisions[name]=t
+          own.atVote[name]={
+            complete:seen[k].every(pages=>pages.size===(group==='practice'?1:story().base.length)),
+            afterReveal:ever.has(k),edited:Boolean(cuts[k]?.length)
+          }
+        }
         own.afterReveal=Boolean(own.afterReveal||ever.has(k))
         votes[k]=own
         for(const b of buttons.children)b.setAttribute('aria-pressed',String(b.textContent===own.decisions[name]))
@@ -416,7 +425,7 @@ function render(){
 byId('save').onclick=()=>{
   const data=Object.values(votes).filter(x=>x.note||Object.keys(x.decisions).length).map(x=>({...x,readPages:seen[x.group+x.id].map(set=>[...set].map(i=>i+1))}))
   const edits=Object.entries(cuts).map(([key,attempts])=>({key,order:mask[key],attempts}))
-  const blob=new Blob([JSON.stringify({round:7,judgments:data,edits},null,2)],{type:'application/json'})
+  const blob=new Blob([JSON.stringify({round:7,format:1,judgments:data,edits},null,2)],{type:'application/json'})
   const a=tag('a')
   a.href=URL.createObjectURL(blob)
   a.download='我的第七轮试读.json'
