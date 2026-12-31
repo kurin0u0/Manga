@@ -229,13 +229,41 @@ def current(source):
                 risks=coverage(source, index(get(7, "train")), drawn))
 
 
+def contrast(source, kind):
+    """Count stories whose two versions differ, not readers or panels."""
+    rows = {arm: {} for arm in ARMS}
+    for judge in source.get(7, kind):
+        for arm in ARMS:
+            batch = (judge[arm] if kind != "images" else
+                     [x for x in judge["rows"] if x["version"] == arm])
+            for key, row in index(batch).items():
+                rows[arm].setdefault(key, []).append(row["binary"])
+    require(rows["base"].keys() == rows["trial"].keys(), "unpaired ballots")
+    pairs = {}
+    for key in rows["base"]:
+        scores = []
+        for arm in ARMS:
+            ballots = rows[arm][key]
+            require(len(ballots) == 2 and all(re.fullmatch("[01]{5}", b) for b in ballots),
+                    "two readers expected")
+            scores.append([sum(int(b[j]) for b in ballots) for j in range(5)])
+        pairs[key] = scores
+    return dict(n=len(pairs), wins=sum(sum(b) > sum(a) for a, b in pairs.values()),
+                loss=sum(sum(b) < sum(a) for a, b in pairs.values()),
+                cancel=[i for i, (a, b) in pairs.items() if a != b and sum(a) == sum(b)],
+                changed=[sum(a[j] != b[j] for a, b in pairs.values()) for j in range(5)],
+                bothPerfect=[sum(a[j] == b[j] == 2 for a, b in pairs.values()) for j in range(5)],
+                bothZero=[sum(a[j] == b[j] == 0 for a, b in pairs.values()) for j in range(5)])
+
+
 def calculate(source):
     files = catalog(source)
     art, hashes = artwork(source)
     return dict(batches={v: dict(Counter(x[4] for x in files if x[2] == v)) for v in (1, 2, 3)},
                 byWork={w: dict(Counter(x[4] for x in files if x[3] == w))
                         for w in sorted({x[3] for x in files})},
-                artNew=art, artDigests=len(hashes), history=history(source), r7=current(source))
+                artNew=art, artDigests=len(hashes), history=history(source), r7=current(source),
+                discrimination={k: contrast(source, k) for k in ("judges", "fixed-judges", "images")})
 
 
 def verify(source):
@@ -257,6 +285,10 @@ def verify(source):
     assert_snapshot(r["pageCounts"] == [120, 120, 105, 105] and r["selected"] == "base")
     assert_snapshot(sum(x["pages"] for x in h["rounds"].values()) == 279)
     assert_snapshot(sum(x["used"] for x in h["rounds"].values()) == 54)
+    comparison = d["discrimination"]
+    assert_snapshot([x["wins"]+x["loss"] for x in comparison.values()] == [1, 8, 6])
+    assert_snapshot(comparison["fixed-judges"]["cancel"] == ["VA10"])
+    assert_snapshot(comparison["images"]["bothZero"][1] == 6)
     return d
 
 
