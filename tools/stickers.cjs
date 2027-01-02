@@ -100,11 +100,34 @@ async function exportPack(pack, src, dst) {
   return check(pack, out)
 }
 
+async function review(pack, dir, inline = false) {
+  await check(pack, dir)
+  const base = await outside(dir)
+  const template = await fs.readFile(path.join(root, 'templates/sticker-review.html'), 'utf8')
+  const items = []
+  for (const { id, label, cue, look, emoji } of pack) {
+    const item = { id, label, cue, look, emoji }
+    if (inline) {
+      for (const ext of ['png', 'webp']) {
+        const file = await outside(path.join(base, ext, id + '.' + ext))
+        const mediaType = 'image/' + ext
+        item[ext] = `data:${mediaType};base64,${await fs.readFile(file, 'base64')}`
+      }
+    }
+    items.push(item)
+  }
+  const data = JSON.stringify(items).replaceAll('<', '\\u003c')
+  const file = path.join(base, inline ? 'standalone.html' : 'index.html')
+  await fs.writeFile(file, template.replace('/* PACK */ []', () => data), { flag: 'wx', mode: 0o600 })
+  return file
+}
+
 async function main([cmd, json, src, dst, ...rest]) {
-  if (rest.length || !src || !(cmd === 'export' && dst || cmd === 'check' && !dst)) {
-    throw Error('用法：node tools/stickers.cjs export 清单 原图目录 新目录 或 check 清单 导出目录')
+  if (rest.length || !src || (cmd === 'export' ? !dst : dst || !['check', 'review', 'standalone'].includes(cmd))) {
+    throw Error('用法：node tools/stickers.cjs export 清单 原图目录 新目录 或 check|review|standalone 清单 导出目录')
   }
   const pack = JSON.parse(await fs.readFile(json, 'utf8'))
+  if (cmd === 'review' || cmd === 'standalone') return console.log(await review(pack, src, cmd === 'standalone'))
   console.table(cmd === 'check' ? await check(pack, src) : await exportPack(pack, src, dst))
 }
 
@@ -112,4 +135,4 @@ if (require.main === module) main(process.argv.slice(2)).catch(err => {
   console.error(err.message)
   process.exitCode = 1
 })
-module.exports = { check, exportPack }
+module.exports = { check, exportPack, review }

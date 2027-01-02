@@ -4,7 +4,7 @@ const fs = require('node:fs/promises')
 const os = require('node:os')
 const path = require('node:path')
 const sharp = require('sharp')
-const { check, exportPack } = require('./stickers.cjs')
+const { check, exportPack, review } = require('./stickers.cjs')
 
 const pack = require('../references/liwen-stickers/pack.json')
 const sample = pack.slice(0, 2)
@@ -14,7 +14,7 @@ test('Liwen has four fox reactions and two of each human outfit', () => {
   assert.deepEqual(pack.map(s => s.look), ['赤狐', '赤狐', '赤狐', '赤狐', '清楚系', '清楚系', '量产系', '量产系'])
   assert.equal(new Set(pack.map(s => s.label)).size, 8)
   for (const s of pack) {
-    assert.ok(s.label && s.emoji.length && s.emoji.every(e => /\p{Extended_Pictographic}/u.test(e)))
+    assert.ok(s.label && s.cue && s.emoji.length && s.emoji.every(e => /\p{Extended_Pictographic}/u.test(e)))
   }
 })
 
@@ -65,6 +65,22 @@ test('a fully filled canvas must fail before creating an output directory', asyn
     .png().toFile(path.join(src, sample[1].id + '.png'))
   await assert.rejects(exportPack(sample, src, out), /透明静态/)
   await assert.rejects(fs.stat(out), { code: 'ENOENT' })
+})
+
+test('offline previews escape text, keep IDs and only embed the two verified formats on request', async t => {
+  const { src, out } = await fixture(t)
+  const items = sample.map(s => ({ ...s, cue: 'a </script> & $&', png: 'ignored' }))
+  await exportPack(items, src, out)
+  const page = await fs.readFile(await review(items, out), 'utf8')
+  assert.doesNotMatch(page, /ignored|a <\/script>|;base64,/)
+  assert.ok(page.includes(items[0].id))
+  await assert.rejects(review(items, out), /EEXIST/)
+  const single = await fs.readFile(await review(items, out, true), 'utf8')
+  const data = JSON.parse(single.match(/^const items = (.+)$/m)[1])
+  assert.equal(data[0].cue, items[0].cue)
+  for (const s of data) for (const ext of ['png', 'webp']) {
+    assert.deepEqual(Buffer.from(s[ext].split(',')[1], 'base64'), await fs.readFile(path.join(out, ext, s.id + '.' + ext)))
+  }
 })
 
 test('reject swapped, mislabeled, clipped, empty, oversize and incomplete exports', async t => {
