@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>苈文 · 离线试贴</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf7f1;color:#41251f;font:16px/1.5 system-ui,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{width:min(1020px,94%);margin:clamp(18px,5vh,52px) auto}
+header,nav,section,footer,.row,.group{display:flex;align-items:center;gap:12px}
+header,nav,footer{justify-content:space-between}
+header{border-bottom:1px solid #dfd6ca;padding:0 0 20px;margin-bottom:22px}
+h1{font:700 clamp(25px,4vw,39px)/1.3 "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.06em;margin:0}
+header span{color:#974431;font:bold 14px/1.2 system-ui;letter-spacing:.11em}
+button,a{font:inherit;text-decoration:none;cursor:pointer;color:inherit;border:none;background:none;touch-action:manipulation}
+button:focus-visible,a:focus-visible{outline:3px solid #347ac6;outline-offset:3px}
+.group{gap:1px;background:#eae4db;border-radius:12px;padding:4px}
+.group button{border-radius:9px;padding:7px 16px;font-size:14px;font-weight:600}
+button[aria-pressed=true]{background:#fff;color:#963e25;box-shadow:0 1px 3px #66331718}
+section{align-items:stretch;margin:16px 0 20px;gap:24px}
+#scene{--ink:#252927;--bubble:#fff;--size:160px;min-height:386px;flex:1;background:#d7e9df;display:flex;flex-direction:column;border-radius:20px;overflow:hidden;padding:22px;justify-content:space-between;align-items:stretch}
+#scene[data-tone=dark]{background:#182835;--ink:#f8fcff;--bubble:#334755}
+#scene[data-tone=paper]{background:#fff;--bubble:#ede7df}
+#cue{display:block;align-self:flex-start;margin:0;border-radius:18px 18px 18px 4px;background:var(--bubble);padding:11px 16px;color:var(--ink);max-width:93%;font-size:17px}
+#pic{display:block;align-self:flex-end;width:var(--size);max-width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+#tiles{width:46%;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#tiles button{border:2px solid transparent;border-radius:14px;padding:10px 2px;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#f7e8db}
+#tiles button[data-look="清楚系"]{background:#e3edf6}
+#tiles button[data-look="量产系"]{background:#f8e2e8}
+#tiles button[aria-pressed=true]{border-color:#9d442f;box-shadow:0 0 0 2px #faf7f1 inset}
+#tiles img{width:100%;max-width:115px;aspect-ratio:1;display:block}
+#tiles b{font-size:12px;font-variant-numeric:tabular-nums;letter-spacing:.08em}
+footer{padding:2px 0 12px}
+#info{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+#info strong{font-size:23px}
+#info small{color:#845446;font-size:15px}
+a{font-size:15px;border:1px solid #864230;color:#7d3422;border-radius:12px;padding:10px 18px;font-weight:600;white-space:nowrap}
+a:last-child{background:#803b2a;color:white}
+.hint{margin-top:12px;color:#705f56;font-size:13px}
+@media(max-width:800px){
+  main{width:min(94%,590px);margin-top:16px}
+  header{padding-bottom:12px;margin-bottom:14px}
+  section{flex-direction:column;gap:12px;margin:12px 0}
+  #scene{min-height:316px;padding:15px}
+  #cue{font-size:15px;padding:8px 12px}
+  #tiles{width:100%;gap:6px}
+  #tiles button{padding:4px;gap:1px}
+  #tiles img{width:min(85%,86px)}
+  nav{gap:6px;flex-wrap:wrap}
+  .group button{font-size:13px;padding:8px clamp(6px,2vw,16px)}
+  footer{align-items:flex-start;flex-direction:column;gap:8px}
+  a{padding:8px 14px}
+  .hint{display:none}
+}
+</style>
+<main>
+  <header><h1>苈文 · 离线试贴</h1><span>LIWEN &nbsp; 01</span></header>
+  <nav aria-label="预览选项">
+    <div class="group" id="tones" role="group" aria-label="背景">
+      <button value="light" aria-pressed="true">浅色</button><button value="dark" aria-pressed="false">深色</button><button value="paper" aria-pressed="false">白底</button>
+    </div>
+    <div class="group" id="sizes" role="group" aria-label="预览尺寸">
+      <button value="96" aria-pressed="false">96 px</button><button value="160" aria-pressed="true">160 px</button><button value="288" aria-pressed="false">放大</button>
+    </div>
+  </nav>
+  <section>
+    <div id="scene"><p id="cue"></p><img id="pic" alt=""></div>
+    <div id="tiles" role="group" aria-label="挑一张表情"></div>
+  </section>
+  <footer>
+    <div id="info" aria-live="polite"><strong id="name"></strong><small id="look"></small><span id="emoji"></span></div>
+    <div class="row"><a id="png">保存 PNG</a><a id="webp">保存 WebP</a></div>
+  </footer>
+  <p class="hint">点击表情或用左右方向键切换。对话为本地示例，保存的单张为 512 × 512 透明底。</p>
+</main>
+<script>
+const items = /* PACK */ []
+const byId = id => document.getElementById(id)
+const pathFor = (item, ext) => item[ext] || ext + '/' + item.id + '.' + ext
+const tiles = byId('tiles')
+let current = 0
+function select(index) {
+  current = (index + items.length) % items.length
+  const item = items[current]
+  for (const [i, button] of [...tiles.children].entries()) button.setAttribute('aria-pressed', i === current)
+  byId('cue').textContent = item.cue
+  byId('pic').src = pathFor(item, 'webp')
+  byId('pic').alt = item.label
+  byId('name').textContent = item.label
+  byId('look').textContent = item.id.slice(0,3) + ' · ' + item.look
+  byId('emoji').textContent = item.emoji.join(' ')
+  for (const ext of ['png', 'webp']) {
+    byId(ext).href = pathFor(item, ext)
+    byId(ext).download = item.id + '.' + ext
+  }
+}
+items.forEach((item, index) => {
+  const button = document.createElement('button')
+  const image = new Image()
+  image.src = pathFor(item, 'webp')
+  image.alt = item.label
+  button.dataset.look = item.look
+  const id = document.createElement('b')
+  id.textContent = item.id.slice(0,3)
+  button.append(image, id)
+  button.onclick = () => select(index)
+  tiles.append(button)
+})
+function choices(id, action) {
+  const buttons = [...byId(id).children]
+  for (const button of buttons) button.onclick = () => {
+    for (const other of buttons) other.setAttribute('aria-pressed', other === button)
+    action(button.value)
+  }
+}
+choices('tones', value => byId('scene').dataset.tone = value)
+choices('sizes', value => byId('scene').style.setProperty('--size', value + 'px'))
+document.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || !['ArrowLeft','ArrowRight'].includes(event.key)) return
+  event.preventDefault()
+  select(current + (event.key === 'ArrowRight' ? 1 : -1))
+  if (tiles.contains(document.activeElement)) tiles.children[current].focus()
+})
+if (items.length) select(0)
+</script>
+</html>

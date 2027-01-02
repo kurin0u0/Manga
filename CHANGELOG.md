@@ -2,6 +2,19 @@
 
 ## 未发布
 
+### 2027-01-02 · 苈文表情试画 · [#40](https://github.com/kurin0u0/Manga/issues/40)
+
+- [第九轮八张眼神](references/liwen-stickers/round-09/)沿用第六版的眼形和神态。黑眼珠填成纯黑，七种白色高光随表情变化，闭眼笑保留黑色眼弯。试贴页可以逐张切换三版。
+- [第八轮六张眼神](references/liwen-stickers/round-08/)沿用第六版的动作和精描线条。敬礼、疑惑、趴倒、递茶、合掌和侧眼各自换了笔触。加上第七版的「贴贴」和「哭哭」，八张可逐一切换新旧稿。
+- [第七轮眼神对照](references/liwen-stickers/round-07/)只调整「贴贴」和「哭哭」眼珠里的黑笔和留白。保留第六版的动作与轮廓，逐像素核对改动画面，整张与眼睛特写可以同步切换。
+- [第六轮八张试画](references/liwen-stickers/round-06/)按初版精描，保留黑眼珠。贴贴时歪头轻靠，哼时抱臂侧看，哭哭时用一只手揉眼。八张均可在同一句话下切换三版。
+- [第五轮人形试画](references/liwen-stickers/round-05/)重画清楚系「请喝茶」「拜托啦」和量产系「贴贴！」「哼！」。笑眼往上弯，合掌时眼珠上抬，扑抱时脸颊托住下眼皮，抱臂时往旁边偷看。四张都能与初版切换对照。
+- [第四轮赤狐试画](references/liwen-stickers/round-04/)补上「收到！」和「哇——」。眨眼时笔锋往外甩，哭时泪水把黑眼珠挤扁。与第三轮两张合看，四个反应都能和初版切换对照。
+- [第三轮赤狐试画](references/liwen-stickers/round-03/)把「啊？」画成瞪圆的黑眼珠，把「瘫了」画成眼皮盖住半个瞳仁。记录粉猫的取样范围、眼白位置和近黑像素占比，保留前两轮。
+- 另画[赤狐的「啊？」和「瘫了」](references/liwen-stickers/round-02/)。用一深一扁的两种眼弯试表情，在同一句对话下切换新旧版。初版八张保留。
+- 整理[赤狐、清楚系与量产系的八个反应](references/liwen-stickers/)，为每张保留复绘说明、文件编号和建议 emoji。
+- 增加[离线导出与试贴](tools/README.md#静态表情试贴)，核对透明边和两种格式的可见像素。图像与试贴成品仅作私人归档，未上传 Telegram。
+
 ### 2026-12-30 · 核心区 · [#28](https://github.com/kurin0u0/Manga/issues/28)
 
 - 汇集[工具维护流程](docs/core/README.md)、[立项模板](docs/core/template-astra.md)和[可复算的版本选择](docs/core/evaluation-astra.md)，保持已验收的创作包和历史试验不变。

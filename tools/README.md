@@ -1,4 +1,4 @@
-# 漫画水印与作品年表
+# 漫画水印、作品年表与表情试贴
 
 ## 从私有原稿到公开成图
 
@@ -58,3 +58,22 @@ node tools/watermark.cjs /path/to/clean /path/to/signed works/2026-12-27-my-year
 ```
 
 输入为 8 位 sRGB 或 RGBA PNG。脚本按配置逐张导出，拒绝覆盖同名文件。底图必须在仓库外，且尚未叠印。先核对放大后的商标、账号和裁掉边栏后的画面，再把成图放入当期 `artwork/`。
+
+## 静态表情试贴
+
+使用现有的 Node.js 与 sharp。先从私人图库回读透明 PNG，逐张核对原件，按[清单](../references/liwen-stickers/pack.json)的 `id` 命名，例如 `A01-salute.png`。下例在同一工作区内使用两个仓库外的目录。输出目录的父目录应已存在，输出目录本身须是新目录。
+
+```sh
+manifest=references/liwen-stickers/pack.json
+node tools/stickers.cjs export "$manifest" ../inputs ../stickers-01
+node tools/stickers.cjs check "$manifest" ../stickers-01
+node tools/stickers.cjs review "$manifest" ../stickers-01
+node tools/stickers.cjs standalone "$manifest" ../stickers-01
+node --test tools/stickers.test.cjs
+```
+
+- `export` 按原比例缩放，不裁切。画幅为 512 × 512，四边各留至少 12 像素透明区。先写 PNG，再从 PNG 编码无损 WebP。原画保持不变。
+- `check` 也会在导出完成后自动执行。核对 `png/` 和 `webp/` 文件清单、实际格式、尺寸、体积和透明边。逐对比较全部透明度与可见像素，完全透明处忽略隐藏的 RGB 值。512 KiB 是这批样张的单文件上限。
+- `review` 生成 `index.html`。把它和 `png/`、`webp/` 一起保留，解压后用浏览器打开。需要单独携带时用 `standalone` 生成内含图像的 `standalone.html`。两种页面都能切换背景、试贴尺寸和保存格式，聊天上文来自清单中的虚构例句。
+
+两种试贴页及导出文件全部留在仓库外，不能提交或附在 PR 中。公开仓库只保留[空模板](../templates/sticker-review.html)、清单、[脚本](stickers.cjs)与测试。脚本不连接 Telegram，也不替代正式发布前的署名流程。
