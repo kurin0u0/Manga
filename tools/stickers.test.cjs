@@ -18,14 +18,15 @@ test('Liwen has four fox reactions and two of each human outfit', () => {
   }
 })
 
-const foxRevisions = [
+const revisionsByRound = [
   [2, ['A02-huh', 'A04-flat']],
   [3, ['A02-huh', 'A04-flat']],
-  [4, ['A01-salute', 'A03-bawl']]
+  [4, ['A01-salute', 'A03-bawl']],
+  [5, ['B01-tea', 'B02-please', 'B03-hug', 'B04-hmph']]
 ]
 
-for (const [version, ids] of foxRevisions) {
-  test(`round ${version} keeps its fox reactions and uses its own filenames`, async () => {
+for (const [version, ids] of revisionsByRound) {
+  test(`round ${version} keeps its original reactions and uses its own filenames`, async () => {
     const dir = path.join(__dirname, `../references/liwen-stickers/round-${String(version).padStart(2, '0')}`)
     const revisions = require(path.join(dir, 'pack.json'))
     const originals = pack.filter(item => ids.includes(item.id))
