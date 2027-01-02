@@ -24,7 +24,8 @@ const revisionsByRound = [
   [4, ['A01-salute', 'A03-bawl']],
   [5, ['B01-tea', 'B02-please', 'B03-hug', 'B04-hmph']],
   [6, pack.map(item => item.id)],
-  [7, ['A03-bawl', 'B03-hug']]
+  [7, ['A03-bawl', 'B03-hug']],
+  [8, ['A01-salute', 'A02-huh', 'A04-flat', 'B01-tea', 'B02-please', 'B04-hmph']]
 ]
 
 for (const [version, ids] of revisionsByRound) {
@@ -48,6 +49,18 @@ test('rounds three and four supply exactly one revision for each of the four fox
   ]
   const foxes = pack.filter(item => item.look === '赤狐')
   assert.deepEqual(latest.map(item => item.id.replace(/-v[34]$/, '')).sort(), foxes.map(item => item.id).sort())
+})
+
+test('rounds seven and eight together cover the full sixth round exactly once', () => {
+  const sixth = require('../references/liwen-stickers/round-06/pack.json')
+  const latest = [
+    ...require('../references/liwen-stickers/round-07/pack.json'),
+    ...require('../references/liwen-stickers/round-08/pack.json')
+  ]
+  const reactions = items => items
+    .map(item => ({ ...item, id: item.id.replace(/-v[678]$/, '') }))
+    .sort((a, b) => a.id.localeCompare(b.id))
+  assert.deepEqual(reactions(latest), reactions(sixth))
 })
 
 // Only synthetic rectangles are used in the public tests.
