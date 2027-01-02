@@ -20,6 +20,8 @@
 
 [漫画立绘参考 · 俨凇、苈文、韵珊 · 三视图、冬夏校服与四季穿搭](references/fox-trio/) · [俨凇的人类形象](references/fox-trio/#俨凇的人类形象)
 
+[苈文的聊天表情 · 赤狐与人形试画手记](references/liwen-stickers/) · [离线试贴](tools/README.md#静态表情试贴)
+
 [默认提示词](templates/default-prompt.txt) · [矢量署名](templates/watermark.svg) · [水印与年表工具](tools/README.md)
 
 [核心区 · 需求、Spec 与迭代流程](docs/core/README.md) · [第二批资料复核](docs/fujimoto-study/recheck-v2-astra.md)

@@ -2,6 +2,11 @@
 
 ## 未发布
 
+### 2027-01-02 · 苈文表情试画 · [#40](https://github.com/kurin0u0/Manga/issues/40)
+
+- 整理[赤狐、清楚系与量产系的八个反应](references/liwen-stickers/)，为每张保留复绘说明、文件编号和建议 emoji。
+- 增加[离线导出与试贴](tools/README.md#静态表情试贴)，核对透明边和两种格式的可见像素。图像与试贴成品仅作私人归档，未上传 Telegram。
+
 ### 2026-12-30 · 核心区 · [#28](https://github.com/kurin0u0/Manga/issues/28)
 
 - 汇集[工具维护流程](docs/core/README.md)、[立项模板](docs/core/template-astra.md)和[可复算的版本选择](docs/core/evaluation-astra.md)，保持已验收的创作包和历史试验不变。
