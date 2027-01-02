@@ -4,6 +4,7 @@
 
 ### 2027-01-02 · 苈文表情试画 · [#40](https://github.com/kurin0u0/Manga/issues/40)
 
+- [第三轮赤狐试画](references/liwen-stickers/round-03/)把「啊？」画成瞪圆的黑眼珠，把「瘫了」画成眼皮盖住半个瞳仁。记录粉猫的取样范围、眼白位置和近黑像素占比，保留前两轮。
 - 另画[赤狐的「啊？」和「瘫了」](references/liwen-stickers/round-02/)。用一深一扁的两种眼弯试表情，在同一句对话下切换新旧版。初版八张保留。
 - 整理[赤狐、清楚系与量产系的八个反应](references/liwen-stickers/)，为每张保留复绘说明、文件编号和建议 emoji。
 - 增加[离线导出与试贴](tools/README.md#静态表情试贴)，核对透明边和两种格式的可见像素。图像与试贴成品仅作私人归档，未上传 Telegram。
