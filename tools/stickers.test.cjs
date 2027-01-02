@@ -18,12 +18,18 @@ test('Liwen has four fox reactions and two of each human outfit', () => {
   }
 })
 
-for (const version of [2, 3]) {
-  test(`round ${version} keeps the two fox reactions and uses its own filenames`, async () => {
-    const dir = path.join(__dirname, `../references/liwen-stickers/round-0${version}`)
+const foxRevisions = [
+  [2, ['A02-huh', 'A04-flat']],
+  [3, ['A02-huh', 'A04-flat']],
+  [4, ['A01-salute', 'A03-bawl']]
+]
+
+for (const [version, ids] of foxRevisions) {
+  test(`round ${version} keeps its fox reactions and uses its own filenames`, async () => {
+    const dir = path.join(__dirname, `../references/liwen-stickers/round-${String(version).padStart(2, '0')}`)
     const revisions = require(path.join(dir, 'pack.json'))
-    const originals = pack.filter(item => ['A02-huh', 'A04-flat'].includes(item.id))
-    assert.equal(originals.length, 2)
+    const originals = pack.filter(item => ids.includes(item.id))
+    assert.equal(originals.length, ids.length)
     assert.deepEqual(revisions, originals.map(item => ({ ...item, id: item.id + '-v' + version })))
     for (const item of revisions) {
       const file = path.join(dir, 'prompts', item.id + '.txt')
@@ -31,6 +37,15 @@ for (const version of [2, 3]) {
     }
   })
 }
+
+test('rounds three and four supply exactly one revision for each of the four fox reactions', () => {
+  const latest = [
+    ...require('../references/liwen-stickers/round-03/pack.json'),
+    ...require('../references/liwen-stickers/round-04/pack.json')
+  ]
+  const foxes = pack.filter(item => item.look === '赤狐')
+  assert.deepEqual(latest.map(item => item.id.replace(/-v[34]$/, '')).sort(), foxes.map(item => item.id).sort())
+})
 
 // Only synthetic rectangles are used in the public tests.
 async function fixture(t) {

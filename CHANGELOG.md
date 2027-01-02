@@ -4,6 +4,7 @@
 
 ### 2027-01-02 · 苈文表情试画 · [#40](https://github.com/kurin0u0/Manga/issues/40)
 
+- [第四轮赤狐试画](references/liwen-stickers/round-04/)补上「收到！」和「哇——」。眨眼时笔锋往外甩，哭时泪水把黑眼珠挤扁。与第三轮两张合看，四个反应都能和初版切换对照。
 - [第三轮赤狐试画](references/liwen-stickers/round-03/)把「啊？」画成瞪圆的黑眼珠，把「瘫了」画成眼皮盖住半个瞳仁。记录粉猫的取样范围、眼白位置和近黑像素占比，保留前两轮。
 - 另画[赤狐的「啊？」和「瘫了」](references/liwen-stickers/round-02/)。用一深一扁的两种眼弯试表情，在同一句对话下切换新旧版。初版八张保留。
 - 整理[赤狐、清楚系与量产系的八个反应](references/liwen-stickers/)，为每张保留复绘说明、文件编号和建议 emoji。
