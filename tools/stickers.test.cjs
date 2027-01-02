@@ -18,6 +18,17 @@ test('Liwen has four fox reactions and two of each human outfit', () => {
   }
 })
 
+test('round two keeps the same two reactions and gives each revision its own filename', async () => {
+  const revisions = require('../references/liwen-stickers/round-02/pack.json')
+  const originals = pack.filter(item => ['A02-huh', 'A04-flat'].includes(item.id))
+  assert.equal(originals.length, 2)
+  assert.deepEqual(revisions, originals.map(item => ({ ...item, id: item.id + '-v2' })))
+  for (const item of revisions) {
+    const file = path.join(__dirname, '../references/liwen-stickers/round-02/prompts', item.id + '.txt')
+    assert.ok((await fs.readFile(file, 'utf8')).includes(item.label))
+  }
+})
+
 // Only synthetic rectangles are used in the public tests.
 async function fixture(t) {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'liwen-'))
