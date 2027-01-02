@@ -25,7 +25,8 @@ const revisionsByRound = [
   [5, ['B01-tea', 'B02-please', 'B03-hug', 'B04-hmph']],
   [6, pack.map(item => item.id)],
   [7, ['A03-bawl', 'B03-hug']],
-  [8, ['A01-salute', 'A02-huh', 'A04-flat', 'B01-tea', 'B02-please', 'B04-hmph']]
+  [8, ['A01-salute', 'A02-huh', 'A04-flat', 'B01-tea', 'B02-please', 'B04-hmph']],
+  [9, pack.map(item => item.id)]
 ]
 
 for (const [version, ids] of revisionsByRound) {
