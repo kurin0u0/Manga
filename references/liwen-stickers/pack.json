@@ -1,0 +1,10 @@
+[
+  { "id": "A01-salute", "label": "收到！", "look": "赤狐", "emoji": ["🫡", "👌"] },
+  { "id": "A02-huh", "label": "啊？", "look": "赤狐", "emoji": ["🤨", "❓"] },
+  { "id": "A03-bawl", "label": "哇——", "look": "赤狐", "emoji": ["😭", "🥲"] },
+  { "id": "A04-flat", "label": "瘫了", "look": "赤狐", "emoji": ["🫠", "😮‍💨"] },
+  { "id": "B01-tea", "label": "请喝茶", "look": "清楚系", "emoji": ["🍵", "😊"] },
+  { "id": "B02-please", "label": "拜托啦", "look": "清楚系", "emoji": ["🥺", "🙏"] },
+  { "id": "B03-hug", "label": "贴贴！", "look": "量产系", "emoji": ["🤗", "😍"] },
+  { "id": "B04-hmph", "label": "哼！", "look": "量产系", "emoji": ["😤", "😒"] }
+]
